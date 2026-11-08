@@ -4,7 +4,11 @@ Every object has a set of properties: its layer, colour, linetype, lineweight, t
 
 ## The Layer Manager
 
-<img src="images/icons/layers/panel.svg" width="24" alt=""> `LAYER` (`LA`) opens the Layer Manager. Each row is a layer:
+<img src="images/icons/layers/panel.svg" width="24" alt=""> `LAYERS` (`LA`) opens the Layer Manager.
+
+![The Layer Manager](images/screens/layer-manager.png)
+
+(`LAYER` typed on its own works at the command line: it lists the layers and takes subcommands such as `NEW`, `ON`, `OFF` and `FREEZE`.) Each row is a layer:
 
 | Column | Meaning |
 |---|---|
@@ -76,7 +80,7 @@ Set the colour for new objects with `COLOR`, or in the **Properties** panel of t
 
 ## Linetypes
 
-<img src="images/icons/bylayer.svg" width="20" alt=""> `LINETYPE` (`LT`) loads linetypes (dashed, centre, hidden and many more, including linetypes with text and shapes) and sets the current one.
+<img src="images/icons/bylayer.svg" width="20" alt=""> `LINETYPE` (`LT`) lists the loaded linetypes, sets the current one and loads more from a linetype file (dashed, centre, hidden and many others, including linetypes with text and shapes).
 
 | Variable | Scales |
 |---|---|
@@ -84,7 +88,6 @@ Set the colour for new objects with `COLOR`, or in the **Properties** panel of t
 | `CELTSCALE` | New objects, on top of LTSCALE. |
 | `MSLTSCALE` | Model-space linetypes by the annotation scale. |
 | `PSLTSCALE` | Linetypes in layout viewports by the viewport scale, so dashes look the same on paper at every scale. |
-| `PLINEGEN` | Whether the pattern runs on around polyline corners or restarts at each vertex. |
 
 To add your own linetypes, put `.lin` files in the `linetypes` folder of your settings folder or in the support folder (**Options › Files**) and restart the program.
 

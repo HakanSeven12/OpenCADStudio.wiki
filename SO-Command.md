@@ -1,0 +1,20 @@
+# SO (Command)
+
+<img src="images/icons/line.svg" width="32" alt="">
+
+Same as `SOLID`.
+
+| | |
+|---|---|
+| **Command** | `SO` |
+| **Web app** | Available |
+| **Since** | 0.6.9 |
+
+`SO` runs [`SOLID`](SOLID-Command).
+
+## Related
+
+[`SOLID`](SOLID-Command)
+
+---
+[Command Reference](Command-Reference) · [System Variables](System-Variables)

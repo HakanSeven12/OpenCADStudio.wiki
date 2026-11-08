@@ -14,13 +14,16 @@ This wiki explains how to use it, from the first line you draw to plotting a set
 | <img src="images/icons/line.svg" width="24" alt=""> | **[Your First Drawing](Your-First-Drawing)**: a short walk-through from a new drawing to a saved file. |
 | <img src="images/icons/user_interface.svg" width="24" alt=""> | **[The User Interface](User-Interface)**: ribbon, command line, status bar, palettes and menus. |
 | <img src="images/icons/pan.svg" width="24" alt=""> | **[Navigating the Drawing](Navigating-the-Drawing)**: pan, zoom, orbit, views and viewports. |
+| <img src="images/icons/ui/list.svg" width="24" alt=""> | **[Tutorials](Tutorials)**: step-by-step lessons for 2D drafting, sheets and 3D. |
+| <img src="images/icons/user_interface.svg" width="24" alt=""> | **[Ribbon Reference](Ribbon-Reference)** and **[Workspaces and Toolbars](Workspaces-and-Toolbars)**: every tab and panel; the classic menu and toolbars. |
 
 ## Draw and edit
 
 | | |
 |---|---|
+| <img src="images/icons/ui/gear.svg" width="24" alt=""> | **[Drawing Setup and Units](Drawing-Setup-and-Units)**: units, limits, templates, drawing properties. |
 | <img src="images/icons/osnap/endpoint.svg" width="24" alt=""> | **[Precision Drawing](Precision-Drawing)**: coordinates, object snaps, tracking, ortho, grid and the UCS. |
-| <img src="images/icons/polyline.svg" width="24" alt=""> | **[Drawing Objects](Drawing-Objects)**: lines, polylines, circles, arcs, splines and other objects. |
+| <img src="images/icons/polyline.svg" width="24" alt=""> | **[Drawing Objects](Drawing-Objects)**: lines, polylines, circles, arcs, splines and other objects; [Multilines](Multilines); [Isometric Drafting](Isometric-Drafting). |
 | <img src="images/icons/blocks/select_objects.svg" width="24" alt=""> | **[Selecting Objects](Selecting-Objects)**: picking, windows, Quick Select and filters. |
 | <img src="images/icons/move.svg" width="24" alt=""> | **[Modifying Objects](Modifying-Objects)**: move, copy, trim, fillet, arrays, grips and more. |
 | <img src="images/icons/hatch/hatch_cross.svg" width="24" alt=""> | **[Hatches and Fills](Hatches-and-Fills)**: patterns, solid fills, gradients and your own patterns. |
@@ -69,7 +72,10 @@ This wiki explains how to use it, from the first line you draw to plotting a set
 
 - [Command Reference](Command-Reference): every command and its aliases.
 - [System Variables](System-Variables): every system variable with its default.
+- [Command Modifiers](Command-Modifiers): `'`, `-`, `_`, snap overrides and selection keywords.
 - [Keyboard Shortcuts](Keyboard-Shortcuts): function keys and key combinations.
+- [Web App and Desktop](Web-and-Desktop): what differs between the two.
+- [Glossary](Glossary) and [What's New](Whats-New).
 - [Troubleshooting](Troubleshooting): graphics problems, damaged files, reporting a bug.
 
 ---

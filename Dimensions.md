@@ -48,13 +48,16 @@ Before the last click you can type **Mtext** or **Text** to change the text, or 
 |---|---|---|---|
 | | Center Mark | `CENTERMARK` | An associative cross and lines through the centre of a circle or arc. |
 | | Centerline | `CENTERLINE` | An associative centre line between two lines. |
-| | Dimension center mark | `DIMCENTER` (`DCE`) | A centre mark using the dimension style. |
+| | Simple centre cross | `DIMCENTER` (`DCE`) | A plain cross of two lines at the centre; it does not follow later changes to the circle. |
 
 Associative centre marks and centre lines follow their circle or lines when those change.
 
 ## Dimension styles
 
-<img src="images/icons/dim_style.svg" width="24" alt=""> `DIMSTYLE` (`D`) opens the dimension style manager. A style controls every part of a dimension, in groups:
+<img src="images/icons/dim_style.svg" width="24" alt=""> `DIMSTYLE` (`D`) opens the dimension style manager.
+
+![The dimension style manager](images/screens/dimension-style.png)
+ A style controls every part of a dimension, in groups:
 
 | Group | Settings |
 |---|---|

@@ -4,6 +4,9 @@
 
 <img src="images/icons/options_tool.svg" width="24" alt=""> `OPTIONS` (`OP`, or **Cmd+,** on macOS) opens the program settings:
 
+![Options](images/screens/options.png)
+
+
 | Tab | What you set there |
 |---|---|
 | **General** | Interface language; shortcuts to plugins, keyboard shortcuts, command aliases and plot settings; the default save format. |
@@ -36,13 +39,14 @@ WALL,   *MLINE
 
 ## The ribbon and menus
 
-<img src="images/icons/user_interface.svg" width="24" alt=""> `CUI` opens **Customize User Interface**:
+<img src="images/icons/user_interface.svg" width="24" alt=""> `CUI` opens **Customize User Interface**, where you build **panels** of your own, shown on a **My Tools** ribbon tab. Give a panel a title and add commands or aliases to it; changes show at once. Its **Keyboard Shortcuts…** button opens the shortcut editor.
 
-- **Panels** of your own, shown on a **My Tools** ribbon tab. Give a panel a title and add commands or aliases to it. Changes show at once.
+Elsewhere:
+
 - **Quick Access Toolbar**: the arrow at its end adds or removes commands.
 - **Right-click menus**: **Customize…** at the bottom of a right-click menu hides rows you do not use and adds your own commands under **My commands**.
 
-<img src="images/icons/cui_export.svg" width="24" alt=""> `CUIEXPORT` and <img src="images/icons/cui_import.svg" width="24" alt=""> `CUIIMPORT` save your customisation to a file and load it on another computer.
+<img src="images/icons/cui_export.svg" width="24" alt=""> `CUIEXPORT` saves your keyboard shortcuts to a file and <img src="images/icons/cui_import.svg" width="24" alt=""> `CUIIMPORT` loads them, for example on another computer.
 
 ## Support files
 

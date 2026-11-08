@@ -1,6 +1,6 @@
 # The User Interface
 
-<img src="images/icons/user_interface.svg" width="32" align="right" alt="">
+![The main window](images/screens/main-window.png)
 
 The window has the same parts in the desktop program and in the web app:
 
@@ -18,15 +18,15 @@ The window has the same parts in the desktop program and in the web app:
 
 ## The ribbon
 
-The ribbon groups the tools in tabs. Each tab is divided into panels; a small arrow on a button opens a list of related tools, and the last tool you used from a list becomes its button.
+The ribbon groups the tools in tabs; [Ribbon Reference](Ribbon-Reference) lists every panel with pictures. Each tab is divided into panels; a small arrow on a button opens a list of related tools, and the last tool you used from a list becomes its button.
 
 | Tab | Panels |
 |---|---|
-| **Draw** | Draw · Modify · Annotation · Layers · Block · Properties · Groups · Clipboard · Measure |
+| **Draw** | Draw · Modify · Annotation · Layers · Block · Properties · Groups · Clipboard · Measurement |
+| **Parametric** | Geometric · Dimensional · Manage |
 | **Model** | Create · Boolean · Edges |
 | **Insert** | Block · Block Definition · Reference · Import · Data · Linking & Extraction · Content |
 | **Annotate** | Text · Dimensions · Centerlines · Leaders · Tables · Markup · Annotation Scaling |
-| **Parametric** | Geometric · Dimensional · Manage |
 | **View** | Viewport Tools · Navigate · Model Viewports · Preset · Palettes · Interface · Plot |
 | **Manage** | Customization · Cleanup · Application |
 | **Layout** | Viewport · Plot (shown while a sheet layout is active) |
@@ -50,6 +50,8 @@ Everything in the program is a command, and every command can be typed. The comm
 - **Remembers** what you typed: Up and Down walk through earlier input. **F2** opens the full command history.
 
 **Ctrl+9** hides or shows the command line.
+
+**Spaces in a line.** Space submits like Enter. To keep spaces in the line (for a command with its answers, or a text), start it with `>` or turn on the **>** button beside the command line.
 
 Press **Esc** to cancel a running command. Enter or Space ends commands that take a series of points.
 

@@ -74,7 +74,9 @@ Preset views are on the **View** tab:
 
 <img src="images/icons/vports_single.svg" width="20" alt=""> One · <img src="images/icons/vports_2v.svg" width="20" alt=""> Two vertical · <img src="images/icons/vports_2h.svg" width="20" alt=""> Two horizontal · <img src="images/icons/vports_3r.svg" width="20" alt=""> Three · <img src="images/icons/vports_4.svg" width="20" alt=""> Four
 
-Click in a viewport to make it current; **Ctrl+R** moves to the next one. <img src="images/icons/vports_join.svg" width="20" alt=""> `VPJOIN` merges two neighbouring viewports.
+<img src="images/icons/tile_horiz.svg" width="20" alt=""> `HORIZONTAL` and <img src="images/icons/tile_vert.svg" width="20" alt=""> `VERTICAL` split the view into two viewports in one step.
+
+Click in a viewport to make it current; **Ctrl+R** moves to the next one. <img src="images/icons/vports_join.svg" width="20" alt=""> `VPJOIN` goes back to a single viewport.
 
 Viewports on sheets are a different thing; see [Layouts and Viewports](Layouts-and-Viewports).
 
@@ -84,7 +86,7 @@ On Windows, a 3D mouse (6-axis navigation device) works through its vendor drive
 
 ## Several drawings
 
-Each open drawing has a tab above the drawing area. **Ctrl+Tab** and **Ctrl+Shift+Tab** move between them. <img src="images/icons/tile_horiz.svg" width="20" alt=""> `HORIZONTAL`, <img src="images/icons/tile_vert.svg" width="20" alt=""> `VERTICAL` and <img src="images/icons/cascade.svg" width="20" alt=""> `CASCADE` arrange the drawing windows.
+Each open drawing has a tab above the drawing area. **Ctrl+Tab** and **Ctrl+Shift+Tab** move between them.
 
 ## Redraw and regenerate
 

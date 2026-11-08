@@ -51,6 +51,9 @@ Double-click a text to edit it in place (`TEXTEDIT`, `ED`). Other text tools:
 
 <img src="images/icons/text_style.svg" width="24" alt=""> `STYLE` (`ST`) opens the text style manager. A style sets the font, height, width factor and oblique angle that texts use.
 
+![The text style manager](images/screens/text-style.png)
+
+
 - **Fonts** can be stroke fonts (SHX) or TrueType fonts. The font list shows where each font comes from: the drawing's folder, your font folders, or the system.
 - A **height of 0** means the height is asked each time you place text; any other value fixes it.
 - **Annotative** styles give text a paper height that is kept at every annotation scale; see [Annotation Scaling](Annotation-Scaling).

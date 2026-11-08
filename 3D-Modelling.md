@@ -39,7 +39,7 @@ Draw the base in the current UCS, then give the height. With [Dynamic UCS](Preci
 | <img src="images/icons/model/union.svg" width="24" alt=""> | Union | `UNION` (`UNI`) | One solid from several. |
 | <img src="images/icons/model/subtract.svg" width="24" alt=""> | Subtract | `SUBTRACT` (`SU`) | The first solids minus the second ones: holes, pockets, cut-outs. |
 | <img src="images/icons/model/intersect.svg" width="24" alt=""> | Intersect | `INTERSECT` (`IN`) | Only the volume the solids share. |
-| <img src="images/icons/model/interfere.svg" width="24" alt=""> | Interference | `INTERFERE` (`INF`) | Finds where solids overlap and can create the overlap as a solid. |
+| <img src="images/icons/model/interfere.svg" width="24" alt=""> | Interference | `INTERFERE` (`INF`) | Select two solids first: it creates their overlap as a new solid and keeps both originals. |
 
 The same commands combine 2D regions.
 
@@ -49,7 +49,7 @@ The same commands combine 2D regions.
 |---|---|---|---|
 | <img src="images/icons/model/fillet.svg" width="24" alt=""> | Fillet Edge | `FILLETEDGE` | Rounds edges of a solid, singly or as connected chains. |
 | <img src="images/icons/model/chamfer.svg" width="24" alt=""> | Chamfer Edge | `CHAMFEREDGE` | Bevels edges of a solid. |
-| <img src="images/icons/model/shell.svg" width="24" alt=""> | Shell | `SHELL` | Hollows a solid to a wall thickness, optionally leaving faces open. |
+| <img src="images/icons/model/shell.svg" width="24" alt=""> | Shell | `SHELL` | Hollows a box, cylinder or sphere to a wall thickness, optionally leaving faces open. |
 
 ## Cutting and sections
 
@@ -57,13 +57,13 @@ The same commands combine 2D regions.
 |---|---|---|---|
 | <img src="images/icons/model/slice.svg" width="24" alt=""> | Slice | `SLICE` (`SL`) | Cuts solids with a plane: by three points, an object, a surface, the Z axis, the view, or the XY, YZ or ZX plane. Keep one side or both. |
 | <img src="images/icons/model/sectionplane.svg" width="24" alt=""> | Section Plane | `SECTIONPLANE` | Places a section object that cuts the view of the model live. |
-| | Section | `SECTION` (`SEC`) | Creates the cross-section of solids on a plane as a region. |
-| <img src="images/icons/model/flatshot.svg" width="24" alt=""> | Flatshot | `FLATSHOT` (`FSHOT`) | Makes a flat 2D drawing of the 3D view, with visible and hidden lines. |
+| | Section | `SECTION` (`SEC`) | Draws the outline where a plane square to the X, Y or Z axis cuts a solid, as lines. |
+| <img src="images/icons/model/flatshot.svg" width="24" alt=""> | Flatshot | `FLATSHOT` (`FSHOT`) | Projects the edges of solids straight down onto the Z=0 plane as a flat top view. |
 
 ## Editing solids
 
-- Ctrl+click a face, edge or vertex of a solid to select just that part, then move it with its grip or the 3D gizmo.
-- `3DMOVE`, `3DROTATE`, `3DSCALE`, `3DMIRROR`, `3DALIGN` and <img src="images/icons/model/array3d.svg" width="24" alt=""> `3DARRAY` move and copy in 3D. The gizmo locks a move or a turn to an axis or a plane.
+- Ctrl+click a face, edge or vertex of a solid to select just that part, then move it with its grip.
+- `3DROTATE` turns objects about an axis through a base point. `3DMIRROR` adds a mirrored copy of a solid across its X, Y or Z plane. `3DALIGN` moves and turns one solid from three source points to three target points. <img src="images/icons/model/array3d.svg" width="24" alt=""> `3DARRAY` copies objects in rows, columns and levels. `3DMOVE` is the same as `MOVE`, which works in 3D with typed or snapped points.
 - `CONVTOSURFACE` turns objects into surfaces; `EXPLODE` turns a solid into its faces.
 
 ## Measuring

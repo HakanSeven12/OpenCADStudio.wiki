@@ -1,0 +1,23 @@
+# MSOLESCALE (System Variable)
+
+Stores the scale value for OLE objects in model space that is kept in the drawing file.
+
+| | |
+|---|---|
+| **Type** | Real |
+| **Saved in** | Drawing |
+| **Default** | 1.0 |
+| **Since** | 2026.44 |
+
+## Values
+Any number of 0 or more. A negative value is refused.
+
+## Notes
+- Stored with the drawing; it does not change anything in Open CAD Studio yet.
+
+## Related
+
+[`INSERTOBJ`](INSERTOBJ-Command) · [`OLEFRAME`](OLEFRAME-System-Variable) · [`OLEHIDE`](OLEHIDE-System-Variable)
+
+---
+[System Variables](System-Variables) · [Command Reference](Command-Reference)

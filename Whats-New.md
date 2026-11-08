@@ -1,0 +1,45 @@
+# What's New
+
+Each release in short, newest first. The full notes, with every change and its contributors, are in the linked release notes; `CHANGELOG` opens the releases page.
+
+## 2026.44 (2026-11-01)
+
+Moved the drawing database onto the shared OpenCADDocument model with IFCX open/save and converter-based interchange; overhauled dimensions, multileaders, text editing, tables and layer workflows; redesigned the ribbon and command search; expanded the plugin host, automation and MCP surfaces; and delivered broad plotting, import, snapping, localization and performance improvements.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.44.md)
+
+## 2026.43 (2026-10-25)
+
+Extended native dynamic block authoring and evaluation; introduced QuickCalc; expanded HATCH, MLINE, REGION, drafting, automation and plugin-grip workflows; substantially improved DGN, PDF, STEP, IGES, WMF and 3D Studio exchange; and fixed drawing, annotation, plotting, rendering and large-drawing performance issues.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.43.md)
+
+## 2026.42 (2026-10-18)
+
+Major release introducing native dynamic block authoring and evaluation; new DGN, PDF, and 3D model import workflows; a redesigned docking and Graphic Attributes workspace; broad web/PWA improvements; and extensive drafting, layout, automation, plugin, rendering, and file-compatibility work.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.42.md)
+
+## 2026.41 (2026-10-11)
+
+Major feature milestone introducing the Sheet Set Manager (`SHEETSET`) with `.dst` project support; the automated entity `COUNT` command and palette with dynamic table generation; network-integrated associative swept surfaces (`SWEEP`); complete right-to-left (RTL) text layout in `MTEXT`; independent dimension style per-end arrowheads (`DIMBLK1`/`DIMBLK2`); table cell style overrides; GPU hardware selection options (Metal/OpenGL); MCP differential capture payload optimizations; and extensive drafting, plotting, spatial indexing, and memory fixes.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.41.md)
+
+## 2026.40 (2026-10-05)
+
+Unified release notes for release week 2026.40. Release `v2026.40` was pulled shortly after release and replaced by `v2026.40.1`. This document merges the complete feature wave—introducing the interactive `FIELD` evaluation command and dialog, `ATTDEF` attribute definition workflow parity, a redesigned tabbed Blocks palette with drag-and-drop insertion, DWF/DGN and point cloud underlays, dynamic input control (`DYNMODE`), script engine upgrades (`.scr`), TrueType embedded font PDF export, and smooth exponential zoom navigation—along with the hotfixes that triggered the `v2026.40.1` replacement (instant GPU layer visibility toggling without CPU re-tessellation, 3D cylinder height input validation, load-time `BLOCK`/`ENDBLK` sentinel recovery, and MCP server request lifecycle & cancellation hardening).
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.40.md)
+
+## 2026.39 (2026-09-27)
+
+Milestone release featuring the initial Python Host Model plugin architecture, full dimensional and geometric parametric constraint parity (Linear, Aligned, Angular, Radial, Diameter), interactive Block Definition (`BLOCK`/`BMAKE`) and Write Block (`WBLOCK`) dialogs, command-line autocomplete execution on Enter, individual block attribute grips, the `XCLIP` boundary clipping tool, redesigned PDF/XREF underlay integration panels, interactive plugin command previews, trackpad gesture navigation (pan and pinch-to-zoom), major rendering & tessellation performance optimizations, and robust metric drawing template defaults.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.39.md)
+
+## 2026.38 (2026-09-20)
+
+Massive foundational release bringing the geometric 2D constraint engine (Horizontal, Vertical, Concentric, Smooth, Symmetric, Equal, Fixed, Autoconstrain), complete External References (XREF) Manager overhaul, independent 3D object-snap engine with 22.7x tracking speedup, modernized `DSETTINGS` dialog, `ALIASEDIT` command alias manager, polyline radius & parallel offset grip editing, Fusion Black & White UI themes, UCS Face/Object alignment, associative paper space viewport dimensions, 3Dconnexion SpaceMouse navigation on Windows, comprehensive Windows printing & CTB routing, context right-click menus, and 3D format fixes (STEP/OBJ).
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.38.md)

@@ -1,0 +1,25 @@
+# INSBASE (System Variable)
+
+Sets the base point of the current space, used as the insertion point when this drawing is inserted into another drawing.
+
+| | |
+|---|---|
+| **Type** | Point |
+| **Saved in** | Drawing |
+| **Default** | 0,0,0 |
+| **Since** | 2026.44 |
+
+## Values
+Any point. Pick a point or type its coordinates. Press Enter to keep the current one.
+
+## Notes
+- Model space and paper space each have their own base point. The value shown and set is the one of the current space.
+- [`BASE`](BASE-Command) sets the same point.
+- When you insert a drawing file as a block, its model space base point becomes the block's base point.
+
+## Related
+
+[`BASE`](BASE-Command) · [`INSERT`](INSERT-Command) · [`WBLOCK`](WBLOCK-Command)
+
+---
+[System Variables](System-Variables) · [Command Reference](Command-Reference)

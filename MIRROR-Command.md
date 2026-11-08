@@ -1,0 +1,36 @@
+# MIRROR (Command)
+
+<img src="images/icons/mirror.svg" width="32" alt="">
+
+Creates a mirrored copy of selected objects across a line defined by two points, optionally erasing the originals.
+
+| | |
+|---|---|
+| **Command** | `MIRROR` |
+| **Aliases** | `MI` |
+| **Ribbon** | Draw tab › Modify panel |
+| **Web app** | Available |
+| **Since** | 0.1.0 |
+
+## Usage
+1. Select objects, then press Enter. If objects are already selected, this step is skipped.
+2. Specify the first point of the mirror line.
+3. Specify the second point. A preview shows the mirrored objects.
+4. At `Erase source objects? [Yes/No] <No>`, type `Y` to remove the originals, or press Enter to keep them.
+
+## Options
+| Option | What it does |
+|---|---|
+| **Yes** (`Y`) | Mirrors the original objects in place; nothing is left behind. |
+| **No** (`N`) | Keeps the originals and adds mirrored copies. This is the default. |
+
+## Notes
+- [`MIRRTEXT`](MIRRTEXT-System-Variable) controls text: when it is on, text is reflected like other geometry; when it is off, text keeps reading left to right.
+- The mirror line lies in the current working plane.
+
+## Related
+
+[`3DMIRROR`](3DMIRROR-Command) · [`COPY`](COPY-Command) · [`ROTATE`](ROTATE-Command) · [`MOVE`](MOVE-Command)
+
+---
+[Command Reference](Command-Reference) · [System Variables](System-Variables)

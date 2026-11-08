@@ -32,4 +32,4 @@ Each scale representation can be moved on its own: an annotative text can sit at
 
 ## The scale list
 
-`SCALELISTEDIT` edits the list of scales offered for viewports, plotting and annotation: add your own, remove the ones you never use, change the order.
+`SCALELISTEDIT` adds scales to the list offered for viewports, plotting and annotation, deletes the ones you never use, and lists them. The status bar's scale menu opens the same list in a window.

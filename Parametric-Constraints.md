@@ -56,4 +56,4 @@ Double-click a dimensional constraint to change its value. A value can be a numb
 
 ## Settings
 
-`CONSTRAINTSETTINGS` chooses which constraint types show in the bars, how names and values are shown (`CONSTRAINTNAMEFORMAT`) and whether constraints are inferred while drawing.
+`CONSTRAINTSETTINGS` opens the settings that choose which constraint types `AUTOCONSTRAIN` applies. How dimensional constraint names and values are shown is set with `CONSTRAINTNAMEFORMAT`, and whether constraints are inferred while you draw with `CONSTRAINTINFER`.

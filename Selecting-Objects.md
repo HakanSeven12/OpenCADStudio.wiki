@@ -11,7 +11,7 @@ Most editing commands work on a set of selected objects. You can select first an
 | Click empty space, move **right**, click | A **window**: objects entirely inside the rectangle. |
 | Click empty space, move **left**, click | A **crossing** window: objects inside it or crossing its edge. |
 | Press and drag in empty space | A **lasso** around the objects. Dragging right or left gives window or crossing behaviour, as with the rectangle. |
-| **Ctrl+A** | Everything in the current space that is not on a locked or frozen layer. |
+| **Ctrl+A** | Everything in the current space, except objects on layers that are off or frozen. |
 | **Esc** | Clears the selection. |
 
 Set `PICKDRAG` to make a press-and-drag draw a rectangle instead of a lasso. With `PICKADD` set to 0 (**Options › Selection › Use Shift to add to selection**), a click replaces the selection instead of adding to it; Shift then adds.
@@ -48,6 +48,8 @@ When a command asks you to select objects, you can also type one of these:
 ## Selecting by property
 
 <img src="images/icons/blocks/quick_select.svg" width="20" alt=""> **Quick Select** (`QSELECT`) selects every object that matches a condition: all circles on layer `HOLES`, every text with a height of 2.5, all blocks named `DOOR`. Pick the object type, a property, an operator and a value; the result count updates while you choose. You can add to the current selection or select from inside it.
+
+![Quick Select](images/screens/quick-select.png)
 
 <img src="images/icons/status/filter.svg" width="20" alt=""> **Filter** (`FILTER`, `FI`) builds more complex conditions: several rules joined with AND and OR, grouped, saved under a name and reused. `FILTER <name>` applies a saved filter directly, which is handy in scripts.
 

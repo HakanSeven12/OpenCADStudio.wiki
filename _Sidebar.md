@@ -3,12 +3,18 @@
 **Get started**
 - [Installation](Installation)
 - [Your First Drawing](Your-First-Drawing)
+- [Tutorials](Tutorials)
 - [The User Interface](User-Interface)
+- [Ribbon Reference](Ribbon-Reference)
+- [Workspaces and Toolbars](Workspaces-and-Toolbars)
 - [Navigating the Drawing](Navigating-the-Drawing)
 
 **Draw and edit**
+- [Drawing Setup and Units](Drawing-Setup-and-Units)
 - [Precision Drawing](Precision-Drawing)
+- [Isometric Drafting](Isometric-Drafting)
 - [Drawing Objects](Drawing-Objects)
+- [Multilines](Multilines)
 - [Selecting Objects](Selecting-Objects)
 - [Modifying Objects](Modifying-Objects)
 - [Hatches and Fills](Hatches-and-Fills)
@@ -41,5 +47,9 @@
 **Reference**
 - [Command Reference](Command-Reference)
 - [System Variables](System-Variables)
+- [Command Modifiers](Command-Modifiers)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Web App and Desktop](Web-and-Desktop)
+- [Glossary](Glossary)
+- [What's New](Whats-New)
 - [Troubleshooting](Troubleshooting)

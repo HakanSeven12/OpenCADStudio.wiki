@@ -4,6 +4,8 @@
 
 ## The Plot dialog
 
+![The Plot dialog](images/screens/plot-dialog.png)
+
 | Setting | Choices |
 |---|---|
 | **Printer / plotter** | The printers of your system, or PDF output. The driver's own options are available where the printer reports them. |
@@ -24,7 +26,7 @@ Other ways to print:
 |---|---|
 | `QUICKPRINT` (`QP`) | Prints with the current settings, no dialog. |
 | `PLOTWINDOW` (`PW`) | Prints a window you pick, at once. |
-| `EXPORTPDF` (`EPDF`) | Saves the current layout, or all layouts, to PDF. |
+| `EXPORTPDF` (`EPDF`) | Saves a PDF with the last plot settings, without opening the Plot dialog. |
 | `-PLOT` | The command-line version, for scripts. |
 | `PRINTERS` | Lists the printers the system reports, for troubleshooting. |
 

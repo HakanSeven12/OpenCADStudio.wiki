@@ -1,210 +1,288 @@
 # System Variables
 
-System variables hold settings for the drawing and for the program. Type a variable's name at the command line to see its value and enter a new one, or use `SETVAR`. Most of them are also set through dialogs (Options, Drafting Settings, Units and so on).
+System variables hold settings for the drawing and for the program. Type a variable's name at the command line to see its value and enter a new one, or use `SETVAR`. Each name opens the variable's own page.
 
-| Variable | Default | Type | What it controls |
-|---|---|---|---|
-| `ANGBASE` | 0.0 (East) | Real Read/Write | Sets the direction of angle 0.0 relative to the current UCS (0=East, 90=North, 180=West, 270=South). |
-| `ANGDIR` | 0 (Counter- Clockwise) | Boolean Read/Write | Sets angle positive direction: 0=Counter-clockwise (mathematical standard), 1=Clockwise (survey standard). |
-| `APERTURE` | 10 (Pixels) | Integer Read/Write | Sets the display size of the Object Snap target aperture box in pixels. |
-| `AREA` | 0.0 | Real Read-Only | Stores the last calculated surface or perimeter area from AREA, MEASUREGEOM, or MASSPROP. |
-| `ATTDIA` | — | — | — |
-| `ATTMODE` | — | — | — |
-| `ATTREQ` | — | — | — |
-| `AUNITS` | 0 (Degrees) | Integer Read/Write | Sets angular units format: 0=Decimal degrees, 1=Degrees/minutes/seconds, 2=Gradians, 3=Radians, 4=Surveyor units (N 45d E). |
-| `AUPREC` | 0 | Integer Read/Write | Sets angular units display precision decimal places (0 to 8). |
-| `AUTOSNAP` | 63 | Bitmask Read/Write | Controls Osnap visual marker (1), tooltip (2), magnet (4), polar tracking (8), and extension paths (16/32). |
-| `BLIPMODE` | — | — | — |
-| `CAMERADISPLAY` | — | — | — |
-| `CCONSTRAINTFORM` | — | — | — |
-| `CDATE` | 20260912.0558 | Real Read-Only | Stores current calendar date and time in decimal format (YYYYMMDD.HHMMSSMSEC). |
-| `CELTSCALE` | 1.0 | Real Read/Write | Sets the current entity linetype scale multiplier for newly created objects. |
-| `CENTERCROSSGAP` | — | — | — |
-| `CENTERCROSSSIZE` | — | — | — |
-| `CENTEREXE` | — | — | — |
-| `CENTERLAYER` | — | — | — |
-| `CENTERLTSCALE` | — | — | — |
-| `CENTERLTYPE` | — | — | — |
-| `CENTERLTYPEFILE` | — | — | — |
-| `CENTERMARKEXE` | — | — | — |
-| `CLIPROMPTLINES` | — | — | — |
-| `CMDDIA` | 1 (On) | Boolean Read/Write | Controls display of command dialog boxes (e.g. |
-| `CMDECHO` | 1 (On) | Boolean Read/Write | Controls whether command prompts and echo outputs are printed to the command line during script execution. |
-| `CMLJUST` | — | — | — |
-| `CMLSCALE` | — | — | — |
-| `CMLSTYLE` | — | — | — |
-| `COLORTHEME` | — | — | — |
-| `COMMANDLINEFADETIME` | 2 (Seconds) | Integer Read/Write | Sets number of seconds floating semi-transparent command lines remain visible before fading out. |
-| `COMMANDLINEOPACITY` | — | — | — |
-| `CONSTRAINTBARDISPLAY` | — | — | — |
-| `CONSTRAINTBARMODE` | — | — | — |
-| `CONSTRAINTINFER` | — | — | — |
-| `CONSTRAINTNAMEFORMAT` | — | — | — |
-| `CONSTRAINTSOLVEMODE` | — | — | — |
-| `COORDS` | — | — | — |
-| `CROSSINGAREACOLOR` | 90 (Green) | Integer Read/Write | Specifies the color of the right-to-left crossing selection window. |
-| `CURSORSIZE` | 5 (Percent) | Integer Read/Write | Sets the size of the crosshairs as a percentage of the screen size (1 to 100). |
-| `CURSORTYPE` | — | — | — |
-| `DELOBJ` | 1 | Integer Read/Write | Controls whether source 2D profile linework is retained or deleted when creating 3D solids (0=retain all, 1=delete profiles/paths, 2=delete all source curves). |
-| `DGNFRAME` | 1 | Integer Read/Write | Controls underlay frame visibility for attached DGN files. |
-| `DGNIMPORTMODE` | — | — | — |
-| `DGNOSNAP` | — | — | — |
-| `DIMASO` | — | — | — |
-| `DIMASSOC` | 2 | Integer Read/Write | Controls dimension associativity: 0=exploded lines/text, 1=non-associative unified dimension, 2=associative (updates automatically when geometry moves or stretches). |
-| `DIMCLRD` | 0 (ByBlock) | Integer Read/Write | Assigns color to dimension lines, arrowheads, and leader lines. |
-| `DIMCLRE` | 0 (ByBlock) | Integer Read/Write | Assigns color to dimension extension lines. |
-| `DIMCLRT` | 0 (ByBlock) | Integer Read/Write | Assigns color to dimension annotation text. |
-| `DIMCONTINUEMODE` | — | — | — |
-| `DIMLFAC` | 1.0 | Real Read/Write | Sets a global linear scale factor multiplier for all measured dimension distances. |
-| `DIMSCALE` | 1.0 | Real Read/Write | Sets overall scale factor applied to dimension variables that specify sizes, distances, or offsets. |
-| `DIMSHO` | — | — | — |
-| `DIMTXT` | 0.18 | Real Read/Write | Sets the height of dimension text when the active text style does not have a fixed height. |
-| `DISPSILH` | 0 (Off) | Boolean Read/Write | Controls display of 3D solid silhouette outlines when in wireframe and hidden visual styles (0=Off, 1=On). |
-| `DONUTID` | — | — | — |
-| `DONUTOD` | — | — | — |
-| `DRAGMODE` | — | — | — |
-| `DWFFRAME` | 1 | Integer Read/Write | Controls underlay boundary frames for attached DWF/DWFx underlays. |
-| `DWFOSNAP` | — | — | — |
-| `DWGNAME` | Drawing1.dwg | String Read-Only | Stores the file name of the currently active drawing document. |
-| `DWGPREFIX` | C:\Drawings\ | String Read-Only | Stores the drive and directory folder path of the active drawing document. |
-| `DYNCONSTRAINTDISPLAY` | — | — | — |
-| `DYNMODE` | — | — | — |
-| `ELEVATION` | 0.0 | Real Read/Write | Sets default Z-elevation for newly drawn entities relative to the current UCS plane. |
-| `FACETRES` | 0.5 | Real Read/Write | Adjusts smoothness of shaded 3D solids, curves, and rendered views (0.01 to 10.0). |
-| `FIELDDISPLAY` | — | — | — |
-| `FILEDIA` | 1 (On) | Boolean Read/Write | Controls display of file navigation dialog boxes (1=GUI file picker dialog, 0=command-line prompts only). |
-| `FRAME` | 3 | Integer Read/Write | Master override variable that sets IMAGEFRAME, PDFFRAME, WIPEOUTFRAME, and XCLIPFRAME simultaneously in a single command. |
-| `GRIDDISPLAY` | 2 | Bitmask Read/Write | Controls grid visual behavior: 1=display beyond drawing limits, 2=adaptive grid, 4=subdivision beyond limits. |
-| `GRIDMODE` | 0 (Off) | Boolean Read/Write | Turns grid display on (1) or off (0) in the current viewport. |
-| `GRIDUNIT` | 0.5, 0.5 | 2D/3D Point Read/Write | Specifies the grid X and Y spacing for the active viewport. |
-| `GRIPCOLOR` | 160 (Blue) | Integer Read/Write | Controls the color of unselected (cold) grips (OCS ACI color index 1-255). |
-| `GRIPHOT` | 1 (Red) | Integer Read/Write | Controls the color of selected (hot) active grips. |
-| `GRIPHOVER` | 11 (Pink) | Integer Read/Write | Controls the color of a hovered grip before clicking. |
-| `GRIPOBJLIMIT` | — | — | — |
-| `GRIPS` | 2 | Integer Read/Write | Controls display of selection grips (0=No grips, 1=Grips displayed, 2=Midpoint grips on polyline segments). |
-| `GRIPSIZE` | 5 (Pixels) | Integer Read/Write | Sets the size of the unselected grip box in pixels (1 to 255). |
-| `HALOGAP` | — | — | — |
-| `HIGHLIGHT` | 1 (On) | Boolean Read/Write | Controls whether selected objects are highlighted on screen (0=no highlight, 1=highlighted). |
-| `HPASSOC` | — | — | — |
-| `HPGAPTOL` | — | — | — |
-| `IMAGEFRAME` | 1 | Integer Read/Write | Controls raster image border frames: 0=frame hidden & not plotted; 1=frame displayed & plotted; 2=frame displayed but NOT plotted. |
-| `INSUNITS` | 1 (Inches) | Integer Read/Write | Specifies drawing unit value for automatic scaling when inserting blocks or Xrefs (0=Unspecified, 1=Inches, 2=Feet, 4=Millimeters, 5=Centimeters, 6=Meters). |
-| `INSUNITSDEFSOURCE` | 1 | Integer Read/Write | Sets source content unit value when INSUNITS is set to 0 (unspecified). |
-| `INSUNITSDEFTARGET` | 1 | Integer Read/Write | Sets target drawing unit value when INSUNITS is set to 0 (unspecified). |
-| `ISOLINES` | 4 | Integer Read/Write | Specifies number of wireframe contour lines displayed on curved surfaces of 3D solids (0 to 2047). |
-| `LAYOUTCREATEVIEWPORT` | — | — | — |
-| `LIMCHECK` | — | — | — |
-| `LOGFILEMODE` | 0 (Off) | Boolean Read/Write | Writes the command line to a log file (LOGFILEON / LOGFILEOFF). |
-| `LOGFILEPATH` | (settings folder)/logs | String Read/Write | Folder the log files go to; `.` restores the default. |
-| `LOGINNAME` | (Windows User) | String Read-Only | Stores the operating-system login name. |
-| `LTSCALE` | 1.0 | Real Read/Write | Sets global linetype scale factor for all dotted, dashed, and patterned lines across the entire drawing. |
-| `LUNITS` | 2 (Decimal) | Integer Read/Write | Sets linear coordinate display unit format: 1=Scientific, 2=Decimal, 3=Engineering (feet & decimal inches), 4=Architectural (feet & fractional inches), 5=Fractional. |
-| `LUPREC` | 4 | Integer Read/Write | Sets linear units display precision (decimal places or fractional denominator 0 to 8). |
-| `LWDEFAULT` | 25 (0.25mm) | Integer Read/Write | Sets the default lineweight value in hundredths of a millimeter for objects on Default lineweight. |
-| `LWDISPLAY` | 0 (Off) | Boolean Read/Write | Controls whether real lineweights (thicknesses) are visually displayed in Model and Paper space. |
-| `MAXACTVP` | 64 | Integer Read/Write | Sets maximum number of layout viewports that can be simultaneously active and regenerated. |
-| `MENUBAR` | — | — | — |
-| `MIRRTEXT` | 0 (Off) | Boolean Read/Write | Controls how the MIRROR command reflects text: 0=retains text reading direction (left-to- right), 1=mirrors text backwards like a mirror image. |
-| `MSLTSCALE` | 1 (On) | Boolean Read/Write | Scales linetypes displayed on the model tab by the current annotation scale (CANNOSCALE). |
-| `ORTHOMODE` | 0 (Off) | Boolean Read/Write | Constrains cursor movement strictly to horizontal and vertical axes (F8 toggle). |
-| `OSMODE` | 4133 | Bitmask Read/Write | Sets running Object Snap (Osnap) modes using bitcode sum (1=Endpoint, 2=Midpoint, 4=Center, 8=Node, 16=Quadrant, 32=Intersection, 64=Insertion, 128=Perpendicular, 256=Tangent, 512=Nearest, 1024=Apparent, 2048=Extension, 4096=Parallel). |
-| `OSNAPZ` | — | — | — |
-| `PDFFRAME` | 1 | Integer Read/Write | Controls underlay boundary frame display for attached PDF documents (0=hidden, 1=plotted, 2=visible but not plotted). |
-| `PDFIMPORTFILTER` | — | — | — |
-| `PDFIMPORTIMAGEPATH` | — | — | — |
-| `PDFIMPORTLAYERS` | — | — | — |
-| `PDFIMPORTMODE` | — | — | — |
-| `PDFOSNAP` | — | — | — |
-| `PDFSHXBESTFONT` | — | — | — |
-| `PDFSHXLAYER` | — | — | — |
-| `PDFSHXTEXTSETTINGS` | — | — | — |
-| `PELLIPSE` | — | — | — |
-| `PERIMETER` | 0.0 | Real Read-Only | Stores the last calculated perimeter or boundary length computed by inquiry commands. |
-| `PICKADD` | 2 | Integer Read/Write | Controls whether subsequent object selections replace or add to the current selection set (0=replace, 1=add, 2=add and retain selection after command ends). |
-| `PICKAUTO` | 5 | Integer Read/Write | Controls automatic window selection when clicking open space (window, crossing, fence, lasso). |
-| `PICKBOX` | 3 (Pixels) | Integer Read/Write | Sets the object selection target pickbox height in device pixels (0 to 50). |
-| `PICKDRAG` | 2 | Boolean Read/Write | Controls how selection windows are drawn: 0=two clicks, 1=press and drag, 2=auto-detect both. |
-| `PICKFIRST` | 1 (On) | Boolean Read/Write | Controls whether you can select objects before starting a command (Noun/Verb selection). |
-| `PICKSTYLE` | — | — | — |
-| `PLIMCHECK` | — | — | — |
-| `PLINEGEN` | 1 (On) | Boolean Read/Write | Controls linetype dash generation around 2D polyline vertices: 1=continuous dash pattern throughout line, 0=restarts pattern at each vertex. |
-| `POINTCLOUD2DVSDISPLAY` | — | — | — |
-| `POINTCLOUDAUTOUPDATE` | — | — | — |
-| `POINTCLOUDBOUNDARY` | — | — | — |
-| `POINTCLOUDCACHESIZE` | — | — | — |
-| `POINTCLOUDCLIPFRAME` | — | — | — |
-| `POINTCLOUDDENSITY` | — | — | — |
-| `POINTCLOUDLIGHTING` | — | — | — |
-| `POINTCLOUDLIGHTSOURCE` | — | — | — |
-| `POINTCLOUDLOCK` | — | — | — |
-| `POINTCLOUDLOD` | — | — | — |
-| `POINTCLOUDPOINTMAX` | — | — | — |
-| `POINTCLOUDPOINTMAXLEGACY` | — | — | — |
-| `POINTCLOUDPOINTSIZE` | — | — | — |
-| `POINTCLOUDRTDENSITY` | — | — | — |
-| `POINTCLOUDSHADING` | — | — | — |
-| `POINTCLOUDVISRETAIN` | — | — | — |
-| `POLARANG` | 90.0 | Real Read/Write | Sets polar tracking angle increment in degrees (e.g. 15, 30, 45, 90). |
-| `POLARMODE` | 0 | Bitmask Read/Write | Controls polar and object snap tracking settings (relative vs. absolute angles). |
-| `PRODUCT` | OCS | String Read-Only | Returns the official product name of the active CAD platform. |
-| `PSLTSCALE` | 1 (On) | Boolean Read/Write | Controls Paper Space linetype scaling: 1=viewports scale dashed lines identical on paper regardless of zoom scale; 0=viewports show raw model scale. |
-| `QTEXTMODE` | — | — | — |
-| `REGENMODE` | 1 (On) | Boolean Read/Write | Controls automatic regeneration of drawings when zooming or panning beyond current display bounds. |
-| `SAVETIME` | 10 (Minutes) | Integer Read/Write | Sets automatic backup save interval in minutes (0 to 120). 0 disables autosave. |
-| `SDI` | — | — | — |
-| `SELECTIONAREA` | 1 (On) | Boolean Read/Write | Controls whether selection windows and crossing windows are shaded with translucent color. |
-| `SELECTIONAREAOPACITY` | 25 (Percent) | Integer Read/Write | Sets transparency percentage of selection area tint (0 to 100). |
-| `SELECTIONCYCLING` | — | — | — |
-| `SELECTIONEFFECT` | 1 (Glow) | Boolean Read/Write | Controls visual selection highlight style: 1=solid glowing line color, 0=classic dashed bounding highlight. |
-| `SELECTIONEFFECTCOLOR` | 0 | Integer Read/Write | Sets the custom color used for object selection glow highlighting. |
-| `SELECTIONPREVIEW` | 3 | Bitmask Read/Write | Controls object glow highlighting when cursor hovers over objects (1=when command active, 2=when no command active). |
-| `SELECTSIMILARMODE` | — | — | — |
-| `SHADEDGE` | — | — | — |
-| `SHORTCUTMENU` | — | — | — |
-| `SHORTCUTMENUDURATION` | — | — | — |
-| `SHOWHIST` | — | — | — |
-| `SKETCHINC` | — | — | — |
-| `SKPOLY` | — | — | — |
-| `SKTOLERANCE` | — | — | — |
-| `SNAPANG` | 0.0 | Real Read/Write | Sets the snap and grid rotation angle for the current viewport relative to the current UCS. |
-| `SNAPISOPAIR` | 0 (Left) | Integer Read/Write | Controls the current isometric plane when SNAPTYPE=1 (0=Left, 1=Top, 2=Right). |
-| `SNAPMODE` | 0 (Off) | Boolean Read/Write | Turns Snap mode on (1) or off (0) — locks cursor movement to discrete grid increments. |
-| `SNAPTYPE` | 0 (Standard) | Integer Read/Write | Sets snap style: 0 for standard rectangular grid, 1 for isometric snap. |
-| `SNAPUNIT` | 0.5, 0.5 | 2D/3D Point Read/Write | Sets the X and Y snap spacing intervals for the current viewport. |
-| `SOLIDHIST` | — | — | — |
-| `SORTENTS` | — | — | — |
-| `SPLFRAME` | — | — | — |
-| `SPLINESEGS` | — | — | — |
-| `SPLINETYPE` | — | — | — |
-| `STARTUP` | 3 | Integer Read/Write | Controls startup behavior when launching OCS (0=blank drawing, 1=Startup dialog box, 2=no drawing, 3=Start tab screen). |
-| `SURFACEASSOCIATIVITY` | — | — | — |
-| `SURFTYPE` | 6 (Cubic B- spline) | Integer Read/Write | Surface fitting type for smoothed polygon meshes: 5=Quadratic B-spline, 6=Cubic B- spline, 8=Bezier surface. |
-| `SURFU` | 6 | Integer Read/Write | Surface density in the M direction for 3D polygon meshes (2 to 200). |
-| `SURFV` | 6 | Integer Read/Write | Surface density in the N direction for 3D polygon meshes (2 to 200). |
-| `TEXTFILL` | 1 (Filled) | Boolean Read/Write | Controls whether TrueType (TTF) fonts are displayed and plotted as solid fills or hollow wireframe outlines. |
-| `TEXTQLTY` | 50 (Percent) | Integer Read/Write | Sets resolution and smoothness of TrueType text outlines (0 to 100). |
-| `THICKNESS` | 0.0 | Real Read/Write | Sets default 3D extrusion thickness applied to newly drawn 2D objects (lines, circles, arcs). |
-| `TRACEWID` | — | — | — |
-| `TRIMEXTENDMODE` | — | — | — |
-| `TXT2MTXTCOMBINEMTEXT` | — | — | — |
-| `TXT2MTXTLINESPACING` | — | — | — |
-| `TXT2MTXTTEXTORDER` | — | — | — |
-| `TXT2MTXTWORDWRAP` | — | — | — |
-| `UCSDETECT` | — | — | — |
-| `UCSICON` | 3 | Bitmask Read/Write | Controls coordinate system icon: 0=Off, 1=On, 2=Placed at Origin (0,0,0), 3=On at Origin. |
-| `UCSORTHO` | — | — | — |
-| `UCSVIEW` | — | — | — |
-| `UCSVP` | 1 (On) | Boolean Read/Write | Controls whether viewport UCS remains locked or updates when switching between layout viewports. |
-| `UOSNAP` | — | — | — |
-| `USRTIMER` | — | — | — |
-| `VIEWRES` | 1000 | Integer Read/Write | Sets resolution for circle, arc, and curve tessellation on screen (1 to 20000). |
-| `VISRETAIN` | 1 (On) | Boolean Read/Write | Controls Xref layer property retention: 1=keeps layer colors/visibility overrides set in host drawing; 0=resets to external file values every time drawing opens. |
-| `VSEDGECOLOR` | — | — | — |
-| `WINDOWAREACOLOR` | 150 (Blue) | Integer Read/Write | Specifies the color of the standard left-to-right selection window. |
-| `WINDOWSAREACOLOR` | — | — | — |
-| `WIPEOUTFRAME` | 1 | Integer Read/Write | Controls wipeout boundary frames: 0=hidden & not plotted; 1=displayed & plotted; 2=displayed on screen but NOT plotted. |
-| `WORLDVIEW` | — | — | — |
-| `XCLIPFRAME` | 0 | Integer Read/Write | Controls clipping boundary frame visibility for clipped Xrefs (0=hidden, 1=plotted, 2=displayed not plotted). |
-| `XDWGFADECTL` | — | — | — |
-| `ZOOMFACTOR` | 60 (Percent) | Integer Read/Write | Controls mouse wheel zoom increment sensitivity (3 to 100). |
-| `ZOOMWHEEL` | 0 | Boolean Read/Write | Toggles mouse wheel zoom direction: 0=forward zooms in, backward zooms out; 1=inverts wheel direction. |
+| Variable | Default | What it controls |
+|---|---|---|
+| [`AFLAGS`](AFLAGS-System-Variable) | 16 (Lock position) | Sets the modes that new attribute definitions start with. |
+| [`ANGBASE`](ANGBASE-System-Variable) | 0 (East) | Sets the direction of angle 0, which other directions are counted from. |
+| [`ANGDIR`](ANGDIR-System-Variable) | 0 (Counterclockwise) | Sets whether positive angles run counterclockwise or clockwise. |
+| [`ANNOALLVISIBLE`](ANNOALLVISIBLE-System-Variable) | 1 (On) in model space; 0 (Off) in a paper layout | Shows or hides annotative objects that do not support the current annotation scale. |
+| [`ANNOAUTOSCALE`](ANNOAUTOSCALE-System-Variable) | -4 (Off; mode 4 is remembered) | Adds a newly set annotation scale to existing annotative objects, and selects which objects get it. |
+| [`APERTURE`](APERTURE-System-Variable) | 25 (pixels) | Sets how close, in screen pixels, the cursor must be to a point for object snap to catch it. |
+| [`APSTATE`](APSTATE-System-Variable) | 0 (Not shown) | Tells whether the Block Authoring Palettes are shown. |
+| [`ATTDIA`](ATTDIA-System-Variable) | 1 (Dialog) | Sets whether inserting a block asks for attribute values in a dialog or on the command line. |
+| [`ATTDISP`](ATTDISP-System-Variable) | Normal | Command that sets how block attributes are displayed in the drawing. |
+| [`ATTMODE`](ATTMODE-System-Variable) | 1 (Normal) | Sets how block attributes are displayed in the drawing. |
+| [`ATTMODE0`](ATTMODE0-System-Variable) | Not applicable | Hides all block attributes; it sets ATTMODE to 0. |
+| [`ATTMODE1`](ATTMODE1-System-Variable) | Not applicable | Shows block attributes as defined (visible ones shown, invisible ones hidden); it sets ATTMODE to 1. |
+| [`ATTMODE2`](ATTMODE2-System-Variable) | Not applicable | Shows all block attributes, including invisible ones; it sets ATTMODE to 2. |
+| [`ATTREQ`](ATTREQ-System-Variable) | 1 (Ask) | Sets whether inserting a block asks for attribute values. |
+| [`AUNITS`](AUNITS-System-Variable) | 0 (Decimal degrees) | Sets the format used to show and read angles. |
+| [`AUPREC`](AUPREC-System-Variable) | 0 | Sets how many decimal places angles are shown with. |
+| [`BACKGROUNDPLOT`](BACKGROUNDPLOT-System-Variable) | 1 (Single plots in the background) | Sets whether plots run in the background while you keep working. |
+| [`BACTIONBARMODE`](BACTIONBARMODE-System-Variable) | 1 (Action bars) | Sets whether the Block Editor shows actions in action bars. |
+| [`BACTIONCOLOR`](BACTIONCOLOR-System-Variable) | 7 | Sets the color of actions in the Block Editor. |
+| [`BCONSTATUSMODE`](BCONSTATUSMODE-System-Variable) | 0 (Off) | Colors objects in the Block Editor by how far they are constrained. |
+| [`BDEPENDENCYHIGHLIGHT`](BDEPENDENCYHIGHLIGHT-System-Variable) | 1 (On) | Highlights the objects that depend on the selected parameter, grip or action in the Block Editor. |
+| [`BGRIPOBJCOLOR`](BGRIPOBJCOLOR-System-Variable) | 141 | Sets the color of parameter grips in the Block Editor. |
+| [`BGRIPOBJSIZE`](BGRIPOBJSIZE-System-Variable) | 8 (pixels) | Sets the size, in screen pixels, of parameter grips in the Block Editor. |
+| [`BLIPMODE`](BLIPMODE-System-Variable) | 0 (Off) | Stores the blip marker setting of the drawing. |
+| [`BLOCKEDITLOCK`](BLOCKEDITLOCK-System-Variable) | 0 (Unlocked) | Locks the Block Editor so that blocks cannot be opened for editing. |
+| [`BLOCKEDITOR`](BLOCKEDITOR-System-Variable) | 0 (Closed) | Tells whether the Block Editor is open in the current drawing. |
+| [`BLOCKMRULIST`](BLOCKMRULIST-System-Variable) | 50 | Sets how many recently used blocks the Blocks palette keeps on its Recent tab. |
+| [`BLOCKNAVIGATE`](BLOCKNAVIGATE-System-Variable) | . (None) | Sets the folder the Libraries tab of the Blocks palette opens first. |
+| [`BLOCKREDEFINEMODE`](BLOCKREDEFINEMODE-System-Variable) | 1 | Sets whether a block taken from a palette replaces a block of the same name in the drawing. |
+| [`BLOCKSTATE`](BLOCKSTATE-System-Variable) | 0 (No) | Tells whether a block or external reference is being edited in place. |
+| [`BLOCKTESTWINDOW`](BLOCKTESTWINDOW-System-Variable) | 0 (No) | Tells whether the current drawing window is a block test window. |
+| [`BPARAMETERCOLOR`](BPARAMETERCOLOR-System-Variable) | 170 | Sets the color of parameters in the Block Editor. |
+| [`BPARAMETERFONT`](BPARAMETERFONT-System-Variable) | Simplex.shx | Sets the font of parameter and action labels in the Block Editor. |
+| [`BPARAMETERSIZE`](BPARAMETERSIZE-System-Variable) | 12 (pixels) | Sets the size, in screen pixels, of parameter and action labels in the Block Editor. |
+| [`BPTEXTHORIZONTAL`](BPTEXTHORIZONTAL-System-Variable) | 1 (Horizontal) | Keeps parameter labels in the Block Editor horizontal instead of aligned with the parameter. |
+| [`BTMARKDISPLAY`](BTMARKDISPLAY-System-Variable) | 1 (On) | Shows value-set markers for the hovered or active parameter in the Block Editor. |
+| [`BVMODE`](BVMODE-System-Variable) | 0 (Hide) | Sets how the Block Editor shows objects that are hidden in the current visibility state. |
+| [`CAMERADISPLAY`](CAMERADISPLAY-System-Variable) | 0 (Hidden) | Shows or hides camera glyphs in the drawing. |
+| [`CANNOSCALE`](CANNOSCALE-System-Variable) | 1:1 | Sets the current annotation scale, which sizes annotative objects. |
+| [`CCONSTRAINTFORM`](CCONSTRAINTFORM-System-Variable) | 0 (Dynamic) | Sets whether new dimensional constraints are dynamic or annotational. |
+| [`CDIMSTY`](CDIMSTY-System-Variable) | Standard | Sets the current dimension style, used by new dimensions. |
+| [`CECOLOR`](CECOLOR-System-Variable) | ByLayer | Sets the color that new objects get. |
+| [`CELTSCALE`](CELTSCALE-System-Variable) | 1.0 | Sets the linetype scale that new objects get. |
+| [`CELTYPE`](CELTYPE-System-Variable) | ByLayer | Shows the linetype that new objects get. |
+| [`CENTERCROSSGAP`](CENTERCROSSGAP-System-Variable) | 0.05x | Sets the gap between the center cross and the extension lines of new center marks. |
+| [`CENTERCROSSSIZE`](CENTERCROSSSIZE-System-Variable) | 0.1x | Sets the size of the center cross of new center marks. |
+| [`CENTEREXE`](CENTEREXE-System-Variable) | 0.12 in imperial drawings; 3.5 in metric drawings | Sets how far new center lines and the extension lines of new center marks reach past the geometry. |
+| [`CENTERLAYER`](CENTERLAYER-System-Variable) | . (use the current layer) | Sets the layer that new center lines and center marks are placed on. |
+| [`CENTERLTSCALE`](CENTERLTSCALE-System-Variable) | 1.0 | Sets the linetype scale of new center lines and center marks. |
+| [`CENTERLTYPE`](CENTERLTYPE-System-Variable) | Empty (the CENTER2 linetype) | Sets the linetype of new center lines and center marks. |
+| [`CENTERLTYPEFILE`](CENTERLTYPEFILE-System-Variable) | the standard imperial linetype file in imperial drawings, the metric one in metric drawings | Sets the linetype file that center line and center mark linetypes are read from. |
+| [`CENTERMARKEXE`](CENTERMARKEXE-System-Variable) | 1 (On) | Controls whether new center marks get extension lines. |
+| [`CETRANSPARENCY`](CETRANSPARENCY-System-Variable) | ByLayer | Sets the transparency that new objects get. |
+| [`CLAYER`](CLAYER-System-Variable) | 0 | Sets the current layer, the layer that new objects are placed on. |
+| [`CLIPROMPTLINES`](CLIPROMPTLINES-System-Variable) | 3 | Sets how many temporary prompt lines of the running command are shown above the command line. |
+| [`CMLJUST`](CMLJUST-System-Variable) | 0 (Top) | Sets the justification that new multilines are drawn with. |
+| [`CMLSCALE`](CMLSCALE-System-Variable) | 1.0 | Sets the scale that new multilines are drawn with. |
+| [`CMLSTYLE`](CMLSTYLE-System-Variable) | Standard | Shows the multiline style that new multilines use. |
+| [`COLORSCHEME`](COLORSCHEME-System-Variable) | Oxocarbon | Sets the color theme of the program window. |
+| [`COLORTHEME`](COLORTHEME-System-Variable) | 0 (Dark) | Switches the program window between the dark and the light theme. |
+| [`COMMANDLINEFADETIME`](COMMANDLINEFADETIME-System-Variable) | 3000 (milliseconds) | Sets how long history lines stay visible above the command line before they fade out. |
+| [`COMMANDLINEOPACITY`](COMMANDLINEOPACITY-System-Variable) | 80 (percent) | Sets the opacity of the command line panel. |
+| [`COMPARECOLORADDED`](COMPARECOLORADDED-System-Variable) | 64,217,89 (green) | Sets the color that the drawing comparison uses to show added objects. |
+| [`COMPARECOLORMODIFIED`](COMPARECOLORMODIFIED-System-Variable) | 242,166,38 (orange) | Sets the color that the drawing comparison uses to show changed objects. |
+| [`COMPARECOLORREMOVED`](COMPARECOLORREMOVED-System-Variable) | 242,77,64 (red) | Sets the color that the drawing comparison uses to show removed objects. |
+| [`COMPARETOLERANCE`](COMPARETOLERANCE-System-Variable) | 0.0001 | Sets how close two points must be for the drawing comparison to treat them as the same. |
+| [`CONSTRAINTBARDISPLAY`](CONSTRAINTBARDISPLAY-System-Variable) | 3 (both) | Controls when constraint bars are shown for geometric constraints. |
+| [`CONSTRAINTBARMODE`](CONSTRAINTBARMODE-System-Variable) | 4095 (all kinds) | Sets which kinds of geometric constraints show in constraint bars. |
+| [`CONSTRAINTINFER`](CONSTRAINTINFER-System-Variable) | 0 (Off) | Controls whether geometric constraints are applied automatically while you draw and edit. |
+| [`CONSTRAINTNAMEFORMAT`](CONSTRAINTNAMEFORMAT-System-Variable) | 2 (Name and value) | Sets what the text of dynamic dimensional constraints shows. |
+| [`CONSTRAINTSOLVEMODE`](CONSTRAINTSOLVEMODE-System-Variable) | 1 (On) | Controls whether objects keep their size when constraints are solved after an edit. |
+| [`COORDS`](COORDS-System-Variable) | 2 (Polar while picking) | Controls how the coordinate display on the status bar is updated. |
+| [`CROSSINGAREACOLOR`](CROSSINGAREACOLOR-System-Variable) | 0 (Theme color) | Sets the color of the crossing selection area (dragged from right to left). |
+| [`CTAB`](CTAB-System-Variable) | Model | Names the current layout tab and switches to another one. |
+| [`CTABLESTYLE`](CTABLESTYLE-System-Variable) | Standard | Sets the table style that new tables use. |
+| [`CURSORSIZE`](CURSORSIZE-System-Variable) | 5 | Sets the length of the crosshair arms. |
+| [`CURSORTYPE`](CURSORTYPE-System-Variable) | 0 (Crosshair) | Sets the cursor shown over the drawing area. |
+| [`DELOBJ`](DELOBJ-System-Variable) | 1 | Controls whether the source objects are deleted when you create solids or surfaces from them. |
+| [`DGNFRAME`](DGNFRAME-System-Variable) | 0 (Hidden) | Controls whether the frame of attached DGN underlays is shown and plotted. |
+| [`DGNIMPORTMODE`](DGNIMPORTMODE-System-Variable) | 0 (New drawing) | Sets where DGN import puts the imported content. |
+| [`DGNOSNAP`](DGNOSNAP-System-Variable) | 1 (On) | Controls whether object snaps find the geometry inside attached DGN underlays. |
+| [`DIMASO`](DIMASO-System-Variable) | 1 (On) | Older switch for associative dimensions, kept for file compatibility. |
+| [`DIMASSOC`](DIMASSOC-System-Variable) | 2 (Associative) | Controls whether new dimensions are associative, plain dimension objects, or exploded into separate pieces. |
+| [`DIMCONTINUEMODE`](DIMCONTINUEMODE-System-Variable) | 1 (On) | Controls whether continued and baseline dimensions take the layer and dimension style of the dimension they start from. |
+| [`DIMLAYER`](DIMLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new dimensions are placed on. |
+| [`DIMSHO`](DIMSHO-System-Variable) | 1 (On) | Controls whether dimensions update while you drag them. |
+| [`DISPSILH`](DISPSILH-System-Variable) | 1 (On) | Controls whether silhouette edges of 3D solids are shown in wireframe and edge display modes. |
+| [`DONUTID`](DONUTID-System-Variable) | 0.5 | Sets the default inside diameter of new donuts. |
+| [`DONUTOD`](DONUTOD-System-Variable) | 1.0 | Sets the default outside diameter of new donuts. |
+| [`DRAGMODE`](DRAGMODE-System-Variable) | 2 (Auto) | Controls how objects are shown while you drag them. |
+| [`DWFFRAME`](DWFFRAME-System-Variable) | 2 (Shown, not plotted) | Controls whether the frames of DWF underlays are shown and plotted. |
+| [`DWFOSNAP`](DWFOSNAP-System-Variable) | 1 (On) | Controls whether object snaps find geometry inside attached DWF underlays. |
+| [`DXEVAL`](DXEVAL-System-Variable) | 12 (Plot and Publish) | Controls when data extraction tables are checked against the drawing, and whether outdated tables are updated without asking. |
+| [`DYNCONSTRAINTDISPLAY`](DYNCONSTRAINTDISPLAY-System-Variable) | 1 (On) | Controls whether dynamic dimensional constraints are shown. |
+| [`DYNMODE`](DYNMODE-System-Variable) | 3 (On) | Turns Dynamic Input on or off. |
+| [`ELEVATION`](ELEVATION-System-Variable) | 0.0 | Sets the current elevation, the height above the current UCS plane. |
+| [`ERSTATE`](ERSTATE-System-Variable) | 0 (Closed) | Shows whether the External References palette is open. |
+| [`EXPLMODE`](EXPLMODE-System-Variable) | 1 (On) | Controls whether EXPLODE and BURST break up block references that are not scaled evenly. |
+| [`FIELDDISPLAY`](FIELDDISPLAY-System-Variable) | 1 (On) | Controls whether fields are shown on a gray background. |
+| [`FIELDEVAL`](FIELDEVAL-System-Variable) | 31 (all events) | Controls which events update the fields in the drawing. |
+| [`FILEASSOC`](FILEASSOC-System-Variable) | 1 (On) | Controls whether Open CAD Studio is registered with the operating system as the program that opens DWG and DXF files. |
+| [`FILEDIA`](FILEDIA-System-Variable) | 1 (On) | Controls whether file commands show a file dialog or ask for the file name on the command line. |
+| [`FILETAB`](FILETAB-System-Variable) | File tabs shown | Shows or hides the file tabs at the top of the drawing area. |
+| [`FILLMODE`](FILLMODE-System-Variable) | 1 (On) | Controls whether hatches, solid fills and wide polylines are drawn filled. |
+| [`FRAME`](FRAME-System-Variable) | 3 (Mixed) in a new drawing | Sets the frame display of images, underlays, wipeouts, clipped references and point cloud clips all at once. |
+| [`FRAMES0`](FRAMES0-System-Variable) | None (it is an action) | Hides the frames of images, underlays, wipeouts, clipped references and point cloud clips. |
+| [`FRAMES1`](FRAMES1-System-Variable) | None (it is an action) | Shows and plots the frames of images, underlays, wipeouts, clipped references and point cloud clips. |
+| [`FRAMES2`](FRAMES2-System-Variable) | None (it is an action) | Shows the frames of images, underlays, wipeouts, clipped references and point cloud clips without plotting them. |
+| [`FRAMES3`](FRAMES3-System-Variable) | None (it is a state marker) | Marks the mixed state of the Frames list, when the frame variables have different values. |
+| [`GRIDMODE`](GRIDMODE-System-Variable) | 0 (Off) | Turns the grid on or off in the current viewport. |
+| [`GRIDUNIT`](GRIDUNIT-System-Variable) | 10,10 | Sets the X and Y spacing of the grid. |
+| [`GRIPCOLOR`](GRIPCOLOR-System-Variable) | 0 (Theme color) | Sets the color of grips that are not selected. |
+| [`GRIPDYNCOLOR`](GRIPDYNCOLOR-System-Variable) | 140 | Sets the color of the custom grips of dynamic blocks. |
+| [`GRIPHOT`](GRIPHOT-System-Variable) | 0 (Theme color) | Sets the color of a selected (hot) grip. |
+| [`GRIPHOVER`](GRIPHOVER-System-Variable) | 0 (Theme color) | Sets the color of a grip while the cursor is over it. |
+| [`GRIPOBJLIMIT`](GRIPOBJLIMIT-System-Variable) | 100 | Sets the largest number of selected objects that still show grips. |
+| [`GRIPSIZE`](GRIPSIZE-System-Variable) | 5 | Sets the size of grips in pixels. |
+| [`GRIPTIPS`](GRIPTIPS-System-Variable) | 1 (On) | Controls whether tips are shown when the cursor is over a grip of a dynamic block or an associative array. |
+| [`GROUPDISPLAYMODE`](GROUPDISPLAYMODE-System-Variable) | 2 (Center grip and box) | Controls how grips are shown when a whole group is selected. |
+| [`HALOGAP`](HALOGAP-System-Variable) | 0 | Sets the gap shown where one object passes behind another in 3D views, as a percentage. |
+| [`HATCHLAYER`](HATCHLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new hatches are placed on. |
+| [`HPASSOC`](HPASSOC-System-Variable) | 1 (On) | Controls whether new hatches are associative and follow their boundaries. |
+| [`HPDLGMODE`](HPDLGMODE-System-Variable) | 2 | Controls whether the Hatch settings panel is shown while HATCH runs. |
+| [`HPGAPTOL`](HPGAPTOL-System-Variable) | 0 (the boundary must be closed) | Sets the largest gap a hatch boundary may bridge when you pick a point inside an area that is not fully closed. |
+| [`HPNAME`](HPNAME-System-Variable) | _SOLID (solid fill) | Sets the pattern a new hatch starts with. |
+| [`HYPERLINKBASE`](HYPERLINKBASE-System-Variable) | "" (empty: the folder of the drawing itself) | Sets the base folder or address that relative hyperlinks in the drawing are resolved against. |
+| [`IMAGEFRAME`](IMAGEFRAME-System-Variable) | 1 (shown and plotted) | Controls whether the frames of raster images are shown and plotted. |
+| [`INSBASE`](INSBASE-System-Variable) | 0,0,0 | Sets the base point of the current space, used as the insertion point when this drawing is inserted into another drawing. |
+| [`INSNAME`](INSNAME-System-Variable) | "" (none) | Holds the default block name offered by the command line form of INSERT. |
+| [`INSUNITS`](INSUNITS-System-Variable) | 6 (Meters) for a new drawing; 0 (Unitless) for a file that does not store it | Sets the drawing units, used to scale blocks and drawings inserted from a drawing with other units. |
+| [`ISAVEBAK`](ISAVEBAK-System-Variable) | 1 (On) | Controls whether a backup copy (.bak) of a file is made when you save over it. |
+| [`ISOLINES`](ISOLINES-System-Variable) | 8 for a new drawing; 4 for a file that does not store it | Sets how many isolines are drawn on each curved face of 3D solids and surfaces in wireframe display. |
+| [`LAYOUTCREATEVIEWPORT`](LAYOUTCREATEVIEWPORT-System-Variable) | 1 (On) | Controls whether a layout gets a viewport the first time it is opened. |
+| [`LAYOUTTAB`](LAYOUTTAB-System-Variable) | 1 (tabs shown) | Shows or hides the Model and layout tabs. |
+| [`LIMCHECK`](LIMCHECK-System-Variable) | 0 (Off) | Controls whether points outside the model space drawing limits are refused. |
+| [`LOGFILEMODE`](LOGFILEMODE-System-Variable) | 0 (Off) | Controls whether everything the command line shows is also written to a log file. |
+| [`LOGFILEPATH`](LOGFILEPATH-System-Variable) | "" (the logs folder inside the settings folder) | Sets the folder that command line log files are written to. |
+| [`LTSCALE`](LTSCALE-System-Variable) | 1.0 | Sets the global linetype scale for all objects in the drawing. |
+| [`LUNITS`](LUNITS-System-Variable) | 2 (Decimal) | Sets the format used to show lengths and coordinates. |
+| [`LUPREC`](LUPREC-System-Variable) | 4 | Sets the number of decimal places shown for lengths and coordinates. |
+| [`LWDISPLAY`](LWDISPLAY-System-Variable) | 0 (Off) | Controls whether objects are drawn with their lineweights. |
+| [`MATCHMODE`](MATCHMODE-System-Variable) | 261631 (every property except the plot style) | Sets which properties MATCHPROP copies from the source object, one bit for each property. |
+| [`MAXACTVP`](MAXACTVP-System-Variable) | 64 | Sets the largest number of layout viewports that may be active at one time. |
+| [`MENUBAR`](MENUBAR-System-Variable) | 0 (hidden) | Shows or hides the menu bar. |
+| [`MIRRTEXT`](MIRRTEXT-System-Variable) | 0 (Off) | Controls whether MIRROR reverses text or keeps it readable. |
+| [`MLEADERLAYER`](MLEADERLAYER-System-Variable) | . (the current layer) | Sets the layer that new multileaders are placed on. |
+| [`MSLTSCALE`](MSLTSCALE-System-Variable) | 1 (On) | Controls whether linetypes in model space are scaled by the current annotation scale. |
+| [`MSOLESCALE`](MSOLESCALE-System-Variable) | 1.0 | Stores the scale value for OLE objects in model space that is kept in the drawing file. |
+| [`OFFSETGAPTYPE`](OFFSETGAPTYPE-System-Variable) | 0 (extend) | Sets how the corners are closed when a polyline is offset outward. |
+| [`OLEFRAME`](OLEFRAME-System-Variable) | 2 (shown but not plotted) | Controls whether the frames of OLE objects are shown and plotted. |
+| [`OLEHIDE`](OLEHIDE-System-Variable) | 0 (all shown) | Controls which OLE objects are shown. |
+| [`OLEQUALITY`](OLEQUALITY-System-Variable) | 3 (automatic) | Sets the plot quality that new OLE objects get. |
+| [`OLESTARTUP`](OLESTARTUP-System-Variable) | 0 (Off) | Stores the OLE startup switch that is kept in the drawing file. |
+| [`ORTHOMODE`](ORTHOMODE-System-Variable) | 0 (Off) | Controls whether the cursor is limited to horizontal and vertical directions. |
+| [`OSMODE`](OSMODE-System-Variable) | 63 (Endpoint, Midpoint, Center, Node, Quadrant and Intersection) | Sets the running object snap modes, one bit for each mode. |
+| [`OSNAPZ`](OSNAPZ-System-Variable) | 0 (Off) | Controls whether object snaps use the Z value of the snapped object or the current elevation. |
+| [`PAPERUPDATE`](PAPERUPDATE-System-Variable) | 0 (keep the sheet) | Controls what happens when the chosen printer does not support the paper size of the page setup. |
+| [`PDFFRAME`](PDFFRAME-System-Variable) | 1 (shown and plotted) | Controls whether the frames of PDF underlays are shown and plotted. |
+| [`PDFIMPORTFILTER`](PDFIMPORTFILTER-System-Variable) | 8 (raster images are left out) | Sets which kinds of PDF content PDFIMPORT leaves out, one bit for each kind. |
+| [`PDFIMPORTIMAGEPATH`](PDFIMPORTIMAGEPATH-System-Variable) | PDF Images (a folder next to the PDF file) | Sets the folder that PDFIMPORT saves extracted raster images to. |
+| [`PDFIMPORTLAYERS`](PDFIMPORTLAYERS-System-Variable) | 0 (PDF layers) | Sets which layers PDFIMPORT puts the imported objects on. |
+| [`PDFIMPORTMODE`](PDFIMPORTMODE-System-Variable) | 6 (apply lineweights, join segments) | Sets how PDFIMPORT builds the imported objects, one bit for each option. |
+| [`PDFOSNAP`](PDFOSNAP-System-Variable) | 1 (On) | Controls whether object snaps find the geometry inside PDF underlays. |
+| [`PDFSHXBESTFONT`](PDFSHXBESTFONT-System-Variable) | 0 (Off) | Controls whether PDFSHXTEXT compares every font and keeps the one that matches best. |
+| [`PDFSHXLAYER`](PDFSHXLAYER-System-Variable) | ON (1) | Sets which layer the text created by PDF text recognition goes on. |
+| [`PDFSHXTEXTSETTINGS`](PDFSHXTEXTSETTINGS-System-Variable) | 0 (Off) | Makes the next PDF text recognition open its settings first. |
+| [`PDMODE`](PDMODE-System-Variable) | 0 (Dot) | Sets the shape used to draw point objects. |
+| [`PDSIZE`](PDSIZE-System-Variable) | 0 (5% of the viewport height) | Sets the display size of point objects. |
+| [`PELLIPSE`](PELLIPSE-System-Variable) | 0 (True ellipse) | Sets whether the ELLIPSE command creates a true ellipse or a polyline. |
+| [`PICKADD`](PICKADD-System-Variable) | 1 (Add) | Sets whether clicking an object adds it to the selection or replaces the selection. |
+| [`PICKBOX`](PICKBOX-System-Variable) | 3 | Sets the size of the pick box at the cursor and how close a click must be to select an object. |
+| [`PICKDRAG`](PICKDRAG-System-Variable) | 0 (Lasso) | Sets what pressing and dragging in an empty area draws when you select objects. |
+| [`PICKSTYLE`](PICKSTYLE-System-Variable) | 1 (Group selection on) | Sets whether picking one member of a group selects the whole group. |
+| [`PLIMCHECK`](PLIMCHECK-System-Variable) | 0 (Off) | Turns limits checking on or off for the current paper space layout. |
+| [`PLINEGEN`](PLINEGEN-System-Variable) | 0 (Off) | Drawing default for how linetype patterns run around the vertices of 2D polylines. |
+| [`PLOTOFFSET`](PLOTOFFSET-System-Variable) | 0 (Printable area) | Sets where the plot offset is measured from. |
+| [`PLOTROTMODE`](PLOTROTMODE-System-Variable) | 2 | Plot rotation setting kept for page setups that use it. |
+| [`PLOTTRANSPARENCYOVERRIDE`](PLOTTRANSPARENCYOVERRIDE-System-Variable) | 1 (Use the plot setting) | Sets whether object transparency is used when you plot. |
+| [`POINTCLOUD2DVSDISPLAY`](POINTCLOUD2DVSDISPLAY-System-Variable) | 0 | Sets whether point clouds show a box and a message in the 2D Wireframe visual style. |
+| [`POINTCLOUDAUTOUPDATE`](POINTCLOUDAUTOUPDATE-System-Variable) | 0 (Off) | Point cloud setting for regenerating clouds automatically after changes. |
+| [`POINTCLOUDBOUNDARY`](POINTCLOUDBOUNDARY-System-Variable) | 1 | Point cloud setting for showing the cloud boundary. |
+| [`POINTCLOUDCACHESIZE`](POINTCLOUDCACHESIZE-System-Variable) | 512 | Point cloud setting for the memory cache size. |
+| [`POINTCLOUDCLIPFRAME`](POINTCLOUDCLIPFRAME-System-Variable) | 2 (Shown, not plotted) | Sets whether the crop boundary of point clouds is shown and plotted. |
+| [`POINTCLOUDDENSITY`](POINTCLOUDDENSITY-System-Variable) | 15 | Sets the percentage of the point limit that point clouds show. |
+| [`POINTCLOUDLIGHTING`](POINTCLOUDLIGHTING-System-Variable) | 0 (No lighting) | Sets how point clouds are lit in shaded visual styles. |
+| [`POINTCLOUDLIGHTSOURCE`](POINTCLOUDLIGHTSOURCE-System-Variable) | 0 (Key and fill light) | Sets the light used to shade point clouds. |
+| [`POINTCLOUDLOCK`](POINTCLOUDLOCK-System-Variable) | 0 (Unlocked) | Sets whether new point clouds are attached locked. |
+| [`POINTCLOUDLOD`](POINTCLOUDLOD-System-Variable) | 10 (Full detail) | Sets the level of detail of point clouds in tenths. |
+| [`POINTCLOUDPOINTMAX`](POINTCLOUDPOINTMAX-System-Variable) | 10000000 | Sets the largest number of points that a point cloud shows. |
+| [`POINTCLOUDPOINTMAXLEGACY`](POINTCLOUDPOINTMAXLEGACY-System-Variable) | 1500000 | Point cloud setting for the point limit of older point cloud formats. |
+| [`POINTCLOUDPOINTSIZE`](POINTCLOUDPOINTSIZE-System-Variable) | 2 | Sets the size in pixels of each point in a point cloud. |
+| [`POINTCLOUDRTDENSITY`](POINTCLOUDRTDENSITY-System-Variable) | 5 | Sets the percentage of points shown while you zoom, pan or orbit. |
+| [`POINTCLOUDSHADING`](POINTCLOUDSHADING-System-Variable) | 0 (Off) | Point cloud shading setting. |
+| [`POINTCLOUDVISRETAIN`](POINTCLOUDVISRETAIN-System-Variable) | 1 (On) | Point cloud setting for keeping scan and region visibility. |
+| [`PSLTSCALE`](PSLTSCALE-System-Variable) | 1 (On) | Sets whether linetypes in layout viewports keep the same dash size on the sheet at every viewport scale. |
+| [`QPLOCATION`](QPLOCATION-System-Variable) | 0 (Follows the cursor) | Sets where the Quick Properties panel appears. |
+| [`QPMODE`](QPMODE-System-Variable) | 0 (Off) | Turns the Quick Properties panel on or off for selected objects. |
+| [`QTEXTMODE`](QTEXTMODE-System-Variable) | 0 (Off) | Drawing setting for showing text as simple boxes. |
+| [`QUAD`](QUAD-System-Variable) | 0 (Off) | Turns the Quad cursor menu on or off. |
+| [`QUADCOMMANDLAUNCH`](QUADCOMMANDLAUNCH-System-Variable) | 0 (Off) | Sets whether a right-click over an object runs its default command at once. |
+| [`QUADWIDTH`](QUADWIDTH-System-Variable) | 6 | Sets the number of columns in the expanded Quad cursor menu. |
+| [`REFEDITNAME`](REFEDITNAME-System-Variable) | "" (empty) | Shows the name of the block or reference being edited in place. |
+| [`REGENMODE`](REGENMODE-System-Variable) | 1 (On) | Drawing setting for automatic regeneration of the drawing. |
+| [`REVCLOUDAPPROXARCLEN`](REVCLOUDAPPROXARCLEN-System-Variable) | 0 (Based on the view) | Sets the approximate arc length of new revision clouds. |
+| [`REVCLOUDARCVARIANCE`](REVCLOUDARCVARIANCE-System-Variable) | ON (1) | Sets whether the arcs of a revision cloud have different lengths. |
+| [`REVCLOUDCREATEMODE`](REVCLOUDCREATEMODE-System-Variable) | 1 (Rectangular) | Sets the shape a new revision cloud starts from in REVCLOUD. |
+| [`REVCLOUDGRIPS`](REVCLOUDGRIPS-System-Variable) | 1 (On) | Controls which grips a selected revision cloud shows. |
+| [`SAVEFILEPATH`](SAVEFILEPATH-System-Variable) | "" (empty: an autosave folder inside the program's settings folder) | Sets the folder where automatic save copies are written. |
+| [`SAVETIME`](SAVETIME-System-Variable) | 10 (minutes) | Sets the automatic save interval in minutes; 0 turns automatic save off. |
+| [`SDI`](SDI-System-Variable) | 0 (Off) | Controls whether one drawing or several drawings can be open at a time. |
+| [`SELECTIONAREA`](SELECTIONAREA-System-Variable) | 1 (On) | Controls whether selection windows are filled with a see-through color. |
+| [`SELECTIONAREAOPACITY`](SELECTIONAREAOPACITY-System-Variable) | 12 (percent) | Sets how strong the fill of selection windows is. |
+| [`SELECTIONCYCLING`](SELECTIONCYCLING-System-Variable) | 0 (Off) | Controls whether clicking where objects overlap opens a list to pick from. |
+| [`SELECTIONEFFECT`](SELECTIONEFFECT-System-Variable) | 1 (On) | Sets how selected objects are highlighted. |
+| [`SELECTIONEFFECTCOLOR`](SELECTIONEFFECTCOLOR-System-Variable) | 0 (theme color) | Sets the color of the highlight on selected objects. |
+| [`SELECTIONPREVIEW`](SELECTIONPREVIEW-System-Variable) | 3 (both) | Controls when objects light up as the cursor moves over them. |
+| [`SELECTSIMILARMODE`](SELECTSIMILARMODE-System-Variable) | 130 (layer and name) | Sets which properties, besides the object type, SELECTSIMILAR must match. |
+| [`SETBYLAYERMODE`](SETBYLAYERMODE-System-Variable) | 255 (all) | Sets which properties SETBYLAYER resets to ByLayer. |
+| [`SHADEDGE`](SHADEDGE-System-Variable) | 3 | Stores how faces and edges are shaded; kept for file exchange. |
+| [`SHADEMODE`](SHADEMODE-System-Variable) | — | Sets the visual style of the current view. |
+| [`SHORTCUTMENU`](SHORTCUTMENU-System-Variable) | 11 (shortcut menu) | Controls what a right-click in the drawing area does. |
+| [`SHORTCUTMENUDURATION`](SHORTCUTMENUDURATION-System-Variable) | 250 (milliseconds) | Sets how long the right mouse button must be held to open the shortcut menu with time-sensitive right-click. |
+| [`SHOWHIST`](SHOWHIST-System-Variable) | 1 (per solid) | Controls whether the original shapes stored in the history of 3D solids are shown. |
+| [`SKETCHINC`](SKETCHINC-System-Variable) | 0.1 | Sets the record increment of SKETCH, the smallest distance between recorded points. |
+| [`SKPOLY`](SKPOLY-System-Variable) | 0 (lines) | Sets the kind of object SKETCH creates. |
+| [`SKTOLERANCE`](SKTOLERANCE-System-Variable) | 0.5 | Sets how closely a sketched spline follows the sketched points. |
+| [`SNAPANG`](SNAPANG-System-Variable) | 0 (degrees) | Sets the rotation angle of snap, grid, crosshair and Ortho directions in the current UCS. |
+| [`SOLIDHIST`](SOLIDHIST-System-Variable) | 0 (Off) | Controls whether new 3D solids keep a history of the shapes they were built from. |
+| [`SORTENTS`](SORTENTS-System-Variable) | 127 | Stores which operations follow the draw order of objects; kept for file exchange. |
+| [`SPLFRAME`](SPLFRAME-System-Variable) | 0 (Off) | Controls whether the control frame of spline-fit 3D polylines is drawn. |
+| [`SPLINESEGS`](SPLINESEGS-System-Variable) | 8 | Sets how many segments each span of a spline-fit polyline is drawn with. |
+| [`SPLINETYPE`](SPLINETYPE-System-Variable) | 6 | Stores the spline kind for spline-fit polylines; kept for file exchange. |
+| [`SSFOUND`](SSFOUND-System-Variable) | "" (empty) | Shows the path of the sheet set found for the drawing that was opened last. |
+| [`SSLOCATE`](SSLOCATE-System-Variable) | 1 (On) | Controls whether the sheet set of a drawing is found and opened when the drawing is opened. |
+| [`SSMAUTOOPEN`](SSMAUTOOPEN-System-Variable) | 1 (On) | Controls whether the Sheet Set Manager opens when a drawing that belongs to a sheet set is opened. |
+| [`SSMPOLLTIME`](SSMPOLLTIME-System-Variable) | 60 (seconds) | Sets how often, in seconds, the status of sheets in the Sheet Set Manager is checked again. |
+| [`SSMSHEETSTATUS`](SSMSHEETSTATUS-System-Variable) | 2 (check regularly) | Controls how the Sheet Set Manager checks the status of sheets, such as a missing or already open drawing. |
+| [`SSMSTATE`](SSMSTATE-System-Variable) | 0 (closed) | Shows whether the Sheet Set Manager is open. |
+| [`SURFACEASSOCIATIVITY`](SURFACEASSOCIATIVITY-System-Variable) | 1 (On) | Controls whether new surfaces stay linked to the objects they were made from. |
+| [`SURFTYPE`](SURFTYPE-System-Variable) | 6 (cubic B-spline) | Sets the kind of smoothing PEDIT Smooth surface applies to polygon meshes. |
+| [`SURFU`](SURFU-System-Variable) | 6 | Sets the surface density in the M direction when PEDIT smooths a polygon mesh. |
+| [`SURFV`](SURFV-System-Variable) | 6 | Sets the surface density in the N direction when PEDIT smooths a polygon mesh. |
+| [`TEXTFILL`](TEXTFILL-System-Variable) | 1 (filled) | Controls whether TrueType text is drawn filled or as outlines. |
+| [`TEXTLAYER`](TEXTLAYER-System-Variable) | "" (empty: the current layer) | Sets the layer that new text and multiline text are placed on. |
+| [`TEXTQLTY`](TEXTQLTY-System-Variable) | 50 | Stores the smoothness of TrueType text outlines; kept for file exchange. |
+| [`TEXTSIZE`](TEXTSIZE-System-Variable) | 2.5 | Sets the default height of new text drawn with a text style that has no fixed height. |
+| [`TEXTSTYLE`](TEXTSTYLE-System-Variable) | Standard | Shows the name of the current text style. |
+| [`THICKNESS`](THICKNESS-System-Variable) | 0 | Holds the default 3D thickness of new objects. |
+| [`TILEMODE`](TILEMODE-System-Variable) | 1 (Model) | Switches between model space and the paper layouts. |
+| [`TRACEWID`](TRACEWID-System-Variable) | 0.05 | Holds the default width of traces. |
+| [`TRIMEXTENDMODE`](TRIMEXTENDMODE-System-Variable) | 1 (Quick) | Sets whether TRIM and EXTEND start in Quick or Standard mode. |
+| [`TXT2MTXTCOMBINEMTEXT`](TXT2MTXTCOMBINEMTEXT-System-Variable) | 1 (Combine) | Sets whether TXT2MTXT combines the selected text into one multiline text object. |
+| [`TXT2MTXTLINESPACING`](TXT2MTXTLINESPACING-System-Variable) | 1 (Uniform) | Sets whether TXT2MTXT gives the combined text uniform line spacing. |
+| [`TXT2MTXTTEXTORDER`](TXT2MTXTTEXTORDER-System-Variable) | 0 (Top down) | Sets the order in which TXT2MTXT joins the selected text. |
+| [`TXT2MTXTWORDWRAP`](TXT2MTXTWORDWRAP-System-Variable) | 1 (On) | Sets whether TXT2MTXT runs the combined lines on as one wrapped paragraph. |
+| [`UCSDETECT`](UCSDETECT-System-Variable) | 1 (On) | Turns the dynamic UCS on or off. |
+| [`UCSFOLLOW`](UCSFOLLOW-System-Variable) | 0 (Off) | Sets whether the view turns to the plan view of the UCS when the UCS changes. |
+| [`UCSORTHO`](UCSORTHO-System-Variable) | 1 (On) | Sets whether an orthographic view preset also sets the matching orthographic UCS. |
+| [`UCSVIEW`](UCSVIEW-System-Variable) | 1 (On) | Sets whether a saved named view keeps the current UCS. |
+| [`UOSNAP`](UOSNAP-System-Variable) | 1 (On) | Turns object snaps to the geometry inside PDF, DWF and DGN underlays on or off, all at once. |
+| [`UOSNAP0`](UOSNAP0-System-Variable) | Not applicable | Turns off object snaps to underlay geometry; it sets UOSNAP to 0. |
+| [`UOSNAP1`](UOSNAP1-System-Variable) | Not applicable | Turns on object snaps to underlay geometry; it sets UOSNAP to 1. |
+| [`USERI`](USERI-System-Variable) | 0 | Stores your own whole numbers in five registers, USERI1 to USERI5. |
+| [`USERR`](USERR-System-Variable) | 0 | Stores your own real numbers in five registers, USERR1 to USERR5. |
+| [`USRTIMER`](USRTIMER-System-Variable) | 1 (On) | Turns the user elapsed timer on or off. |
+| [`VISRETAIN`](VISRETAIN-System-Variable) | 1 (On) | Sets whether your changes to external reference layers survive a reload. |
+| [`VPHIGHLIGHT`](VPHIGHLIGHT-System-Variable) | 1 (On) | Turns on or off the outline around the Model viewport under the cursor. |
+| [`VPHIGHLIGHTOPACITY`](VPHIGHLIGHTOPACITY-System-Variable) | 50 | Sets how strong the hover outline of Model viewports is, in percent. |
+| [`VSCURRENT`](VSCURRENT-System-Variable) | Wireframe 2D | Sets the visual style of the current view. |
+| [`VSEDGECOLOR`](VSEDGECOLOR-System-Variable) | BLACK | Sets the edge color of the shaded-with-edges visual styles. |
+| [`VSEDGESMOOTH`](VSEDGESMOOTH-System-Variable) | 1 | Sets the crease angle below which mesh edges are not drawn in the shaded-with-edges visual styles. |
+| [`WINDOWAREACOLOR`](WINDOWAREACOLOR-System-Variable) | 0 (Theme color) | Sets the fill color of the window selection area (dragged left to right). |
+| [`WINDOWSAREACOLOR`](WINDOWSAREACOLOR-System-Variable) | 0 (Theme color) | Sets the fill color of the window selection area (dragged left to right). |
+| [`WIPEOUTFRAME`](WIPEOUTFRAME-System-Variable) | 1 (Shown and plotted) | Sets whether the frames of wipeouts are shown and plotted. |
+| [`WORLDVIEW`](WORLDVIEW-System-Variable) | 1 (World) | Sets whether 3D view input is taken relative to the world coordinate system or the current UCS. |
+| [`XCLIPFRAME`](XCLIPFRAME-System-Variable) | 2 (Shown, not plotted) | Sets whether the clip boundaries of clipped blocks and external references are shown and plotted. |
+| [`XDWGFADECTL`](XDWGFADECTL-System-Variable) | 50 | Sets how much external references fade toward the background, in percent. |
+| [`XEDIT`](XEDIT-System-Variable) | 1 (On) | Sets whether other drawings may edit this drawing in place when it is used as an external reference. |
+| [`XFADECTL`](XFADECTL-System-Variable) | 70 | Sets how much objects outside the reference being edited fade, in percent. |
+| [`XREFLAYER`](XREFLAYER-System-Variable) | . (Current layer) | Sets the layer that new external references go on. |
+| [`ZOOMFACTOR`](ZOOMFACTOR-System-Variable) | 60 | Sets how far one step of the mouse wheel zooms. |
+| [`ZOOMWHEEL`](ZOOMWHEEL-System-Variable) | 0 (Normal) | Sets the direction in which the mouse wheel zooms. |

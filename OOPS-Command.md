@@ -1,0 +1,24 @@
+# OOPS (Command)
+
+Restores the objects removed by the most recent erase, without undoing anything done since.
+
+| | |
+|---|---|
+| **Command** | `OOPS` |
+| **Web app** | Available |
+| **Since** | 0.7.0 |
+
+## Usage
+1. Run the command. The objects of the last erase come back, and the command line reports how many were restored.
+
+## Notes
+- Works after [`ERASE`](ERASE-Command) and after deleting a selection with the Delete key.
+- Only the most recent erase is remembered, and only once: running OOPS again says there is nothing to restore.
+- OOPS itself can be undone.
+
+## Related
+
+[`ERASE`](ERASE-Command) · [`UNDO`](UNDO-Command) · [`U`](U-Command)
+
+---
+[Command Reference](Command-Reference) · [System Variables](System-Variables)
