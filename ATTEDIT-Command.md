@@ -36,7 +36,7 @@ You can also give the work on one line:
 
 ## Related
 
-[`ATTDEF`](ATTDEF-Command) · `EATTEDIT` · [`ATTMAN`](ATTMAN-Command) · [`ATTSYNC`](ATTSYNC-Command) · [`ATTDISP`](ATTDISP-System-Variable)
+[`ATTDEF`](ATTDEF-Command) · [`EATTEDIT`](EATTEDIT-Command) · [`ATTMAN`](ATTMAN-Command) · [`ATTSYNC`](ATTSYNC-Command) · [`ATTDISP`](ATTDISP-System-Variable)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

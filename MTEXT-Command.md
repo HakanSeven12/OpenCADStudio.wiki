@@ -5,7 +5,7 @@ Creates a multiline text object in a text box, with paragraphs, columns and rich
 | | |
 |---|---|
 | **Command** | `MTEXT` |
-| **Aliases** | `MT` |
+| **Aliases** | `MT` · `T` |
 | **Ribbon** | Annotate tab › Text panel; Draw tab › Annotation panel |
 | **Web app** | Available |
 | **Since** | 0.1.0 |

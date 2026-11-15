@@ -4,7 +4,7 @@ Removes duplicate and overlapping objects from a selection and merges overlappin
 
 | | |
 |---|---|
-| **Command** | `OVERKILL` · `-OVERKILL` |
+| **Command** | `-OVERKILL` |
 | **Ribbon** | Manage tab › Cleanup panel |
 | **Web app** | Available |
 | **Since** | 0.1.4 |

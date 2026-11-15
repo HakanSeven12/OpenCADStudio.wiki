@@ -1,7 +1,5 @@
 # BVHIDE (Command)
 
-<img src="images/icons/constrain/hide_all.svg" width="32" alt="">
-
 In the Block Editor, makes the selected objects invisible in the current visibility state.
 
 | | |

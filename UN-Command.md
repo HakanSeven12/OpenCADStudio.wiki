@@ -1,7 +1,5 @@
 # UN (Command)
 
-<img src="images/icons/options_tool.svg" width="32" alt="">
-
 Same as `UNITS`.
 
 | | |

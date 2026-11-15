@@ -1,7 +1,5 @@
 # DWGUNITS (Command)
 
-<img src="images/icons/options_tool.svg" width="32" alt="">
-
 Changes the unit the drawing is measured in and scales model space so every object keeps its real size.
 
 | | |

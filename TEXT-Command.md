@@ -5,7 +5,7 @@ Creates single-line text; each line you type becomes a separate text object.
 | | |
 |---|---|
 | **Command** | `TEXT` |
-| **Aliases** | `DT` · `T` |
+| **Aliases** | `DT` |
 | **Ribbon** | Draw tab › Annotation panel; Annotate tab › Text panel |
 | **Web app** | Available |
 | **Since** | 0.1.0 |

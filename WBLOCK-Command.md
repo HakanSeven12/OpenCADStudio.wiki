@@ -6,7 +6,7 @@ Writes selected objects, a block definition or the whole drawing to a new drawin
 
 | | |
 |---|---|
-| **Command** | `WBLOCK` · `-WBLOCK` |
+| **Command** | `-WBLOCK` |
 | **Aliases** | `W` |
 | **Ribbon** | Insert tab › Block Definition panel (Create Block drop-down › Write Block) |
 | **Web app** | In the web app the new drawing is downloaded by the browser. |

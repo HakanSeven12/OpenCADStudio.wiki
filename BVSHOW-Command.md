@@ -1,7 +1,5 @@
 # BVSHOW (Command)
 
-<img src="images/icons/constrain/show.svg" width="32" alt="">
-
 In the Block Editor, makes the selected objects visible in the current visibility state.
 
 | | |

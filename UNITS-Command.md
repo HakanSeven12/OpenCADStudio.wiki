@@ -1,7 +1,5 @@
 # UNITS (Command)
 
-<img src="images/icons/options_tool.svg" width="32" alt="">
-
 Opens the Drawing Units dialog, where you set how lengths and angles are written and what one drawing unit measures.
 
 | | |

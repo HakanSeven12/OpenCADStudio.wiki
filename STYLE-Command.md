@@ -4,7 +4,7 @@ Opens the text style manager, where you create, edit, copy, import and delete te
 
 | | |
 |---|---|
-| **Command** | `STYLE` · `-STYLE` |
+| **Command** | `-STYLE` |
 | **Aliases** | `ST` |
 | **Ribbon** | Annotate tab › Text panel |
 | **Web app** | Available |

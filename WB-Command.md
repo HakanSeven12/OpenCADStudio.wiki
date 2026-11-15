@@ -6,7 +6,7 @@ Same as `WBLOCK`; `-WB` is the same as `-WBLOCK`.
 
 | | |
 |---|---|
-| **Command** | `WB` · `-WB` |
+| **Command** | `-WB` |
 | **Web app** | Available |
 | **Since** | 0.1.4 |
 

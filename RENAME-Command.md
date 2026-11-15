@@ -4,7 +4,7 @@ Renames layers, blocks, text styles, dimension styles, linetypes, UCSs and views
 
 | | |
 |---|---|
-| **Command** | `RENAME` · `-RENAME` |
+| **Command** | `-RENAME` |
 | **Aliases** | `REN` |
 | **Web app** | Available |
 | **Since** | 0.1.3 |

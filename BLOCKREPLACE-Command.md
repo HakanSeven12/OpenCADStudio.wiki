@@ -4,7 +4,7 @@
 |---|---|
 | **Command** | `BLOCKREPLACE` |
 | **Web app** | Available |
-| **Since** | next release |
+| **Since** | 2026.46.0 |
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

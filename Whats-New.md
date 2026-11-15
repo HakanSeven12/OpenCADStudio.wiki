@@ -2,6 +2,12 @@
 
 Each release in short, newest first. The full notes, with every change and its contributors, are in the linked release notes; `CHANGELOG` opens the releases page.
 
+## 2026.45 (2026-11-08)
+
+Rebuilt the Layer Manager with in-drawing layer filters and a shared selection-filter engine; overhauled tables with cell styles, in-place editing and fill grips; added the Quad cursor menu with a plugin quad surface; expanded dynamic block authoring with Flip parameters, ordered action follow-ups and a Parameters Manager; advanced HATCH island/boundary handling, annotative scale and complex linetypes; added `BLOCKREPLACE`, `XPLODE`, `COMPARE`, `BURST`, `XBIND`, `PREVIEW`/`PUBLISH` and SVG import; and delivered broad performance work on TRIM, OSNAP/OTRACK, viewports and large drawings.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.45.md)
+
 ## 2026.44 (2026-11-01)
 
 Moved the drawing database onto the shared OpenCADDocument model with IFCX open/save and converter-based interchange; overhauled dimensions, multileaders, text editing, tables and layer workflows; redesigned the ribbon and command search; expanded the plugin host, automation and MCP surfaces; and delivered broad plotting, import, snapping, localization and performance improvements.

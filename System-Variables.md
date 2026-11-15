@@ -9,6 +9,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`ANGDIR`](ANGDIR-System-Variable) | 0 (Counterclockwise) | Sets whether positive angles run counterclockwise or clockwise. |
 | [`ANNOALLVISIBLE`](ANNOALLVISIBLE-System-Variable) | 1 (On) in model space; 0 (Off) in a paper layout | Shows or hides annotative objects that do not support the current annotation scale. |
 | [`ANNOAUTOSCALE`](ANNOAUTOSCALE-System-Variable) | -4 (Off; mode 4 is remembered) | Adds a newly set annotation scale to existing annotative objects, and selects which objects get it. |
+| [`ANNOMONITOR`](ANNOMONITOR-System-Variable) | — | — |
 | [`APERTURE`](APERTURE-System-Variable) | 25 (pixels) | Sets how close, in screen pixels, the cursor must be to a point for object snap to catch it. |
 | [`APSTATE`](APSTATE-System-Variable) | 0 (Not shown) | Tells whether the Block Authoring Palettes are shown. |
 | [`ATTDIA`](ATTDIA-System-Variable) | 1 (Dialog) | Sets whether inserting a block asks for attribute values in a dialog or on the command line. |
@@ -43,6 +44,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`BVMODE`](BVMODE-System-Variable) | 0 (Hide) | Sets how the Block Editor shows objects that are hidden in the current visibility state. |
 | [`CAMERADISPLAY`](CAMERADISPLAY-System-Variable) | 0 (Hidden) | Shows or hides camera glyphs in the drawing. |
 | [`CANNOSCALE`](CANNOSCALE-System-Variable) | 1:1 | Sets the current annotation scale, which sizes annotative objects. |
+| [`CANNOSCALEVALUE`](CANNOSCALEVALUE-System-Variable) | — | — |
 | [`CCONSTRAINTFORM`](CCONSTRAINTFORM-System-Variable) | 0 (Dynamic) | Sets whether new dimensional constraints are dynamic or annotational. |
 | [`CDIMSTY`](CDIMSTY-System-Variable) | Standard | Sets the current dimension style, used by new dimensions. |
 | [`CECOLOR`](CECOLOR-System-Variable) | ByLayer | Sets the color that new objects get. |
@@ -147,6 +149,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`LWDISPLAY`](LWDISPLAY-System-Variable) | 0 (Off) | Controls whether objects are drawn with their lineweights. |
 | [`MATCHMODE`](MATCHMODE-System-Variable) | 261631 (every property except the plot style) | Sets which properties MATCHPROP copies from the source object, one bit for each property. |
 | [`MAXACTVP`](MAXACTVP-System-Variable) | 64 | Sets the largest number of layout viewports that may be active at one time. |
+| [`MEASUREMODE`](MEASUREMODE-System-Variable) | — | — |
 | [`MENUBAR`](MENUBAR-System-Variable) | 0 (hidden) | Shows or hides the menu bar. |
 | [`MIRRTEXT`](MIRRTEXT-System-Variable) | 0 (Off) | Controls whether MIRROR reverses text or keeps it readable. |
 | [`MLEADERLAYER`](MLEADERLAYER-System-Variable) | . (the current layer) | Sets the layer that new multileaders are placed on. |
@@ -214,6 +217,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`SAVEFILEPATH`](SAVEFILEPATH-System-Variable) | "" (empty: an autosave folder inside the program's settings folder) | Sets the folder where automatic save copies are written. |
 | [`SAVETIME`](SAVETIME-System-Variable) | 10 (minutes) | Sets the automatic save interval in minutes; 0 turns automatic save off. |
 | [`SDI`](SDI-System-Variable) | 0 (Off) | Controls whether one drawing or several drawings can be open at a time. |
+| [`SELECTIONANNODISPLAY`](SELECTIONANNODISPLAY-System-Variable) | — | — |
 | [`SELECTIONAREA`](SELECTIONAREA-System-Variable) | 1 (On) | Controls whether selection windows are filled with a see-through color. |
 | [`SELECTIONAREAOPACITY`](SELECTIONAREAOPACITY-System-Variable) | 12 (percent) | Sets how strong the fill of selection windows is. |
 | [`SELECTIONCYCLING`](SELECTIONCYCLING-System-Variable) | 0 (Off) | Controls whether clicking where objects overlap opens a list to pick from. |
@@ -270,6 +274,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`USERR`](USERR-System-Variable) | 0 | Stores your own real numbers in five registers, USERR1 to USERR5. |
 | [`USRTIMER`](USRTIMER-System-Variable) | 1 (On) | Turns the user elapsed timer on or off. |
 | [`VISRETAIN`](VISRETAIN-System-Variable) | 1 (On) | Sets whether your changes to external reference layers survive a reload. |
+| [`VPCONTROL`](VPCONTROL-System-Variable) | — | — |
 | [`VPHIGHLIGHT`](VPHIGHLIGHT-System-Variable) | 1 (On) | Turns on or off the outline around the Model viewport under the cursor. |
 | [`VPHIGHLIGHTOPACITY`](VPHIGHLIGHTOPACITY-System-Variable) | 50 | Sets how strong the hover outline of Model viewports is, in percent. |
 | [`VSCURRENT`](VSCURRENT-System-Variable) | Wireframe 2D | Sets the visual style of the current view. |
