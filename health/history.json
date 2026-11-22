@@ -1,0 +1,33 @@
+[
+ {
+  "release": "v2026.47",
+  "commit": "8e5f39f6ee0468a7e29260d57b5390d7d01207e8",
+  "date": "2026-11-22",
+  "values": {
+   "upward_pairs": 32,
+   "upward_files": 196,
+   "mutual_pairs": 26,
+   "large_files": 60,
+   "long_functions": 553,
+   "message_variants": null,
+   "panic_sites": 663,
+   "panic_sites_file_load": 15,
+   "unsafe_undocumented": 108,
+   "test_functions": 7830,
+   "clippy_warnings": 29,
+   "compiler_warnings": 3,
+   "rustfmt_files": 394,
+   "tests": 7783,
+   "dependencies_direct": 94,
+   "dependencies_total": 809,
+   "advisories": 36,
+   "coverage_core": 62.1,
+   "coverage_all": 55.5,
+   "coverage_layer_0": 61.3,
+   "coverage_layer_1": 53.8,
+   "coverage_layer_2": 73.4,
+   "coverage_layer_3": 63.6,
+   "coverage_layer_4": 49.8
+  }
+ }
+]
