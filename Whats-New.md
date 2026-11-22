@@ -2,6 +2,18 @@
 
 Each release in short, newest first. The full notes, with every change and its contributors, are in the linked release notes; `CHANGELOG` opens the releases page.
 
+## 2026.47 (2026-11-22)
+
+Added the contextual Text Editor ribbon tab with paragraph formatting and background mask controls, the `POPMENU` custom cursor menu, `ADDVERTEX` and `DELVERTEX` polyline vertex editing, `PanelStyle::Form` plugin panels, localized command-line command names, annotation scale prompting for dimensions/multileaders/blocks, smooth curve export for hatch boundary arcs in PDF/SVG plots, and fixes across Text Style Apply/Discard, TrueType glyph widths, DGN V8/WMF/3DS/PDF readers, undo granularity, and WASM linking.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.47.md)
+
+## 2026.46 (2026-11-15)
+
+Redesigned the UI kit, icons, menus, dropdowns, document tabs, Start page and added the Studio Dark theme; delivered `GEOGRAPHICLOCATION`, automatic `PDFATTACH` GeoPDF placement, Geospatial PDF export and complete `ETRANSMIT` ZIP packaging; overhauled annotation scaling (`OBJECTSCALE`) and the Dimension, Multileader and Text Style managers alongside Big5 SHX decoding and `EATTEDIT`/`ATTSYNC`; deepened Civil 3D object decoding, dynamic block parameter grip workflows and table formulas/`PASTESPEC` data links; added the `LINETYPE` manager, `ASSISTANT` AI chat pallet, `?embed=1` web bridge, Linux SpaceMouse, built-in `HELP` command wiki and Plugin API v19–v23 with batched Python `ocs` primitives; and shipped broad performance, LRU cache-budget, selection and `mimalloc` improvements across the engine.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.46.md)
+
 ## 2026.45 (2026-11-08)
 
 Rebuilt the Layer Manager with in-drawing layer filters and a shared selection-filter engine; overhauled tables with cell styles, in-place editing and fill grips; added the Quad cursor menu with a plugin quad surface; expanded dynamic block authoring with Flip parameters, ordered action follow-ups and a Parameters Manager; advanced HATCH island/boundary handling, annotative scale and complex linetypes; added `BLOCKREPLACE`, `XPLODE`, `COMPARE`, `BURST`, `XBIND`, `PREVIEW`/`PUBLISH` and SVG import; and delivered broad performance work on TRIM, OSNAP/OTRACK, viewports and large drawings.

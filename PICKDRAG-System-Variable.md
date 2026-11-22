@@ -1,27 +1,26 @@
 # PICKDRAG (System Variable)
 
-Sets what pressing and dragging in an empty area draws when you select objects.
+Chooses how to start and finish an automatic selection area.
 
 | | |
 |---|---|
-| **Type** | On/Off (0/1) |
+| **Type** | Integer (0–2) |
 | **Saved in** | Program settings |
-| **Default** | 0 (Lasso) |
+| **Default** | 2 |
 | **Since** | 0.8.6-watchdog-test |
 
 ## Values
 | Value | Meaning |
 |---|---|
-| 0 | Press and drag draws a freeform lasso. |
-| 1 | Press and drag draws a rectangle. |
+| 0 | Pick two corners with separate clicks. |
+| 1 | Press, drag and release to select an area. |
+| 2 | Allow both gestures, according to PICKAUTO. |
 
-## Notes
-- Set it in [`OPTIONS`](OPTIONS-Command), Selection Modes: "Press and drag draws a rectangle instead of a lasso".
-- Only 0 and 1 are accepted.
+With PICKAUTO bit 4 set, dragging from empty space draws a lasso. With PICKAUTO set to 1 and PICKDRAG set to 2, click both corners for classic Window or Crossing selection.
 
 ## Related
 
-[`PICKADD`](PICKADD-System-Variable) · [`PICKBOX`](PICKBOX-System-Variable)
+[`PICKADD`](PICKADD-System-Variable) · [`PICKAUTO`](PICKAUTO-System-Variable) · [`PICKBOX`](PICKBOX-System-Variable)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

@@ -25,7 +25,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |---|---|---|---|
 | <img src="images/icons/constrain/angle.svg" width="20" alt=""> | [`ACONSTRAINT`](ACONSTRAINT-Command) | — | Adds an angular dimensional constraint between two lines, to an arc, or from three points. |
 |  | [`ADC`](ADC-Command) | — | Same as `ADCENTER`. |
-|  | [`ADCENTER`](ADCENTER-Command) | `ADC` | Lists the block and layer names of the current drawing on the command line. |
+|  | [`ADCENTER`](ADCENTER-Command) | `ADC` | Browses the blocks, layers, linetypes and styles of an open or saved drawing and adds the picked ones to the current drawing. |
 |  | [`ADJUST`](ADJUST-Command) | — | Changes the brightness, contrast or fade of raster images, or the fade, contrast or monochrome display of PDF, DWF and DGN underlays. |
 |  | [`AIMLEADEREDITADD`](AIMLEADEREDITADD-Command) | — | Adds leader lines to an existing multileader. |
 |  | [`AIMLEADEREDITREMOVE`](AIMLEADEREDITREMOVE-Command) | — | Removes leader lines from an existing multileader. |
@@ -131,7 +131,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`CONSTRAINTBAR`](CONSTRAINTBAR-Command) | — | Shows, hides or resets the geometric constraint bars of the selected objects. |
 |  | [`CONSTRAINTSETTINGS`](CONSTRAINTSETTINGS-Command) | — | Opens the Auto Constrain settings, which set the constraint types AUTOCONSTRAIN applies, their order and the tolerances. |
 |  | [`CONSTRUCTIONLINE`](CONSTRUCTIONLINE-Command) | — | Same as `XLINE`. |
-|  | [`CONTENTBROWSER`](CONTENTBROWSER-Command) | — | Lists the blocks and layers of the current drawing on the command line. |
+|  | [`CONTENTBROWSER`](CONTENTBROWSER-Command) | — | Opens the Design Center, the same window as ADCENTER. |
 |  | [`CONVTOSURFACE`](CONVTOSURFACE-Command) | — | Converts the selected 3D solids to surface objects. |
 | <img src="images/icons/copy.svg" width="20" alt=""> | [`COPY`](COPY-Command) | `CO`, `CP` | Copies the selected objects to one or more new places, measured from a base point. |
 | <img src="images/icons/copy_clip.svg" width="20" alt=""> | [`COPYBASE`](COPYBASE-Command) | — | Copies the selected objects to the clipboard with a base point you pick. |
@@ -206,7 +206,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`DIMRADIUS`](DIMRADIUS-Command) | `DRA` | Creates a radius dimension for a circle or an arc. |
 |  | [`DIMREASSOCIATE`](DIMREASSOCIATE-Command) | — | Ties selected dimensions to points or objects in the drawing, so they update when that geometry changes. |
 |  | [`DIMSPACE`](DIMSPACE-Command) | — | Spaces linear and aligned dimensions evenly from a base dimension, or lines them up. |
-|  | [`DIMSTYLE`](DIMSTYLE-Command) | `D` | Opens the Dimension Style Manager, where you create, edit, compare and set the current dimension style. |
+|  | [`DIMSTYLE`](DIMSTYLE-Command) | `D`, `DDIM`, `DIMSTY`, `DST` | Opens the Dimension Style Manager, where you create, edit, compare and set the current dimension style. |
 |  | [`DIMTED`](DIMTED-Command) | — | Same as `DIMTEDIT`. |
 |  | [`DIMTEDIT`](DIMTEDIT-Command) | — | Moves, justifies, resets or rotates the text of a dimension. |
 |  | [`DIST`](DIST-Command) | `DI` | Measures the distance and angles between two points, and their X, Y and Z offsets. |
@@ -233,6 +233,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 | <img src="images/icons/erase.svg" width="20" alt=""> | [`ERASE`](ERASE-Command) | `E` | Removes the selected objects from the drawing. |
 |  | [`ETRANSMIT`](ETRANSMIT-Command) | `ZIP` | Packages the drawing and its external dependencies into one ZIP file. |
 | <img src="images/icons/explode.svg" width="20" alt=""> | [`EXPLODE`](EXPLODE-Command) | `X` | Breaks compound objects such as polylines, blocks, dimensions and hatches into simple objects. |
+|  | [`EXPORTDWF`](EXPORTDWF-Command) | — | Exports the current layout or model space straight to a DWF file, using the current plot settings. |
 |  | [`EXPORTPDF`](EXPORTPDF-Command) | `EPDF` | Exports the current layout or model space straight to a PDF file, using the current plot settings. |
 |  | [`EXPORTSVG`](EXPORTSVG-Command) | — | Exports the current layout or model space straight to an SVG file, using the current plot settings. |
 |  | [`EXTEND`](EXTEND-Command) | `EX` | Extends lines, arcs, open polylines and other open curves to meet boundary edges. |
@@ -257,6 +258,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 
 | | Command | Aliases | What it does |
 |---|---|---|---|
+|  | [`GAPCHECK`](GAPCHECK-Command) | — | Finds small openings between the loose ends of selected curves and lets you step through them, without changing the drawing. |
 | <img src="images/icons/constrain/coincident.svg" width="20" alt=""> | [`GCCOINCIDENT`](GCCOINCIDENT-Command) | — | Applies a coincident constraint that keeps two points together, or keeps a point on a curve. |
 | <img src="images/icons/constrain/colinear.svg" width="20" alt=""> | [`GCCOLLINEAR`](GCCOLLINEAR-Command) | — | Applies a collinear constraint that makes two lines lie on the same infinite line. |
 | <img src="images/icons/constrain/concentric.svg" width="20" alt=""> | [`GCCONCENTRIC`](GCCONCENTRIC-Command) | — | Makes two circles, arcs, ellipses or polyline arc segments share the same center. |
@@ -280,7 +282,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`GRAPHICATTRIBUTES`](GRAPHICATTRIBUTES-Command) | — | Shows or hides the Graphic Attributes palette, which sets the line attributes and fill of the selected objects. |
 |  | [`GRID`](GRID-Command) | — | Turns the reference grid on or off in the drawing area. |
 | <img src="images/icons/group.svg" width="20" alt=""> | [`GROUP`](GROUP-Command) | `G` | Creates a named group from the selected objects, or lists, renames and edits groups. |
-|  | [`GROUPEDIT`](GROUPEDIT-Command) | — | — |
+| <img src="images/icons/group_edit.svg" width="20" alt=""> | [`GROUPEDIT`](GROUPEDIT-Command) | — | — |
 
 ## H
 
@@ -304,6 +306,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`ID`](ID-Command) | — | Shows the X, Y and Z coordinates of a point you pick. |
 |  | [`IMAGEADJUST`](IMAGEADJUST-Command) | `IAD` | Sets the brightness, contrast and fade of the selected raster images in a window with a preview. |
 |  | [`IMAGECLIP`](IMAGECLIP-Command) | `ICL` | Clips a raster image to a rectangular or polygonal boundary, or turns its clipping on, off or removes it. |
+|  | [`IMPRINT`](IMPRINT-Command) | — | — |
 |  | [`INF`](INF-Command) | — | Same as `INTERFERE`. |
 |  | [`INSERT`](INSERT-Command) | `I` | Inserts a block into the drawing from the Blocks palette. |
 | <img src="images/icons/paste.svg" width="20" alt=""> | [`INSERTOBJ`](INSERTOBJ-Command) | `IO` | Embeds a picture from a file in the drawing as an OLE object. |
@@ -373,6 +376,9 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 | <img src="images/icons/move.svg" width="20" alt=""> | [`MOVE`](MOVE-Command) | `M` | Moves selected objects by a distance and direction you give with two points or a displacement. |
 | <img src="images/icons/constrain/midpoint.svg" width="20" alt=""> | [`MPCONSTRAINT`](MPCONSTRAINT-Command) | — | Adds a geometric constraint that keeps a point at the midpoint of a line or arc. |
 |  | [`MTEXT`](MTEXT-Command) | `MT`, `T` | Creates a multiline text object in a text box, with paragraphs, columns and rich formatting. |
+|  | [`MTEXTAUTOSTACK`](MTEXTAUTOSTACK-Command) | — | — |
+|  | [`MTEXTFIXED`](MTEXTFIXED-Command) | — | — |
+|  | [`MTEXTTOOLBAR`](MTEXTTOOLBAR-Command) | — | — |
 |  | [`MTP`](MTP-Command) | — | Point-entry modifier that finds the point midway between two points you pick. |
 |  | [`MULTIPLE`](MULTIPLE-Command) | `MUL` | Repeats the next command you start until you cancel it. |
 |  | [`MULTIPOINT`](MULTIPOINT-Command) | — | Places point objects one after another until you press Enter or Esc. |
@@ -581,7 +587,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |---|---|---|---|
 | <img src="images/icons/constrain/vertical.svg" width="20" alt=""> | [`VCONSTRAINT`](VCONSTRAINT-Command) | — | Same as `GCVERTICAL`. |
 |  | [`VERTICAL`](VERTICAL-Command) | — | Splits the drawing area into two viewports. |
-|  | [`VISUALSTYLES`](VISUALSTYLES-Command) | `VSM` | Asks for one of the seven visual styles and applies it to the current viewport. |
+|  | [`VISUALSTYLES`](VISUALSTYLES-Command) | `VSM` | Opens the Visual Styles Manager, where you pick the current viewport's visual style and set the edge settings. |
 |  | [`VPCLIP`](VPCLIP-Command) | — | Clips a layout viewport to a closed object or to a polygon you draw, or removes its clip. |
 |  | [`VPJOIN`](VPJOIN-Command) | — | Joins the tiled viewports back into a single viewport. |
 |  | [`VPLAYER`](VPLAYER-Command) | — | Freezes or thaws layers in the current layout viewport only, or in all viewports of the layout. |
@@ -602,5 +608,6 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 | | Command | Aliases | What it does |
 |---|---|---|---|
 |  | [`XCLIP`](XCLIP-Command) | `XC` | Clips block references and external references to a boundary, or changes or removes an existing clip. |
+|  | [`XEDGES`](XEDGES-Command) | — | — |
 |  | [`XLINE`](XLINE-Command) | `XL` | Creates construction lines that run to infinity in both directions. |
 |  | [`XOPEN`](XOPEN-Command) | — | Opens the drawing file of a selected external reference in a new tab. |

@@ -6,7 +6,7 @@ Sets the root drawing coordinate reference system stored in GEODATA.
 |---|---|
 | **Command** | `GEOGRAPHICLOCATION` |
 | **Web app** | Available |
-| **Since** | 2026.46.0 |
+| **Since** | 2026.47.0 |
 
 ## Usage
 1. Run `GEOGRAPHICLOCATION`, or choose **Geographic Location…** from the Edit menu.

@@ -5,7 +5,7 @@ Opens the Dimension Style Manager, where you create, edit, compare and set the c
 | | |
 |---|---|
 | **Command** | `-DIMSTYLE` |
-| **Aliases** | `D` |
+| **Aliases** | `D` · `DDIM` · `DIMSTY` · `DST` |
 | **Ribbon** | Annotate tab › Dimensions panel |
 | **Web app** | Available |
 | **Since** | 0.1.3 |

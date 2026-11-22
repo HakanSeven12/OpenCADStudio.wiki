@@ -6,7 +6,7 @@ Same as `PLUGINMANAGER`.
 |---|---|
 | **Command** | `APPLOAD` |
 | **Web app** | Not available in the web app; it shows a notice with a link to download the desktop app. |
-| **Since** | 2026.46.0 |
+| **Since** | 2026.47.0 |
 
 `APPLOAD` runs [`PLUGINMANAGER`](PLUGINMANAGER-Command).
 

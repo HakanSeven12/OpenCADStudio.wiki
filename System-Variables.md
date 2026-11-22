@@ -101,6 +101,9 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`DXEVAL`](DXEVAL-System-Variable) | 12 (Plot and Publish) | Controls when data extraction tables are checked against the drawing, and whether outdated tables are updated without asking. |
 | [`DYNCONSTRAINTDISPLAY`](DYNCONSTRAINTDISPLAY-System-Variable) | 1 (On) | Controls whether dynamic dimensional constraints are shown. |
 | [`DYNMODE`](DYNMODE-System-Variable) | 3 (On) | Turns Dynamic Input on or off. |
+| [`DYNPICOORDS`](DYNPICOORDS-System-Variable) | — | — |
+| [`DYNPIFORMAT`](DYNPIFORMAT-System-Variable) | — | — |
+| [`DYNPIVIS`](DYNPIVIS-System-Variable) | — | — |
 | [`ELEVATION`](ELEVATION-System-Variable) | 0.0 | Sets the current elevation, the height above the current UCS plane. |
 | [`ERSTATE`](ERSTATE-System-Variable) | 0 (Closed) | Shows whether the External References palette is open. |
 | [`EXPLMODE`](EXPLMODE-System-Variable) | 1 (On) | Controls whether EXPLODE and BURST break up block references that are not scaled evenly. |
@@ -138,6 +141,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`INSUNITS`](INSUNITS-System-Variable) | 6 (Meters) for a new drawing; 0 (Unitless) for a file that does not store it | Sets the drawing units, used to scale blocks and drawings inserted from a drawing with other units. |
 | [`ISAVEBAK`](ISAVEBAK-System-Variable) | 1 (On) | Controls whether a backup copy (.bak) of a file is made when you save over it. |
 | [`ISOLINES`](ISOLINES-System-Variable) | 8 for a new drawing; 4 for a file that does not store it | Sets how many isolines are drawn on each curved face of 3D solids and surfaces in wireframe display. |
+| [`LAYLOCKFADECTL`](LAYLOCKFADECTL-System-Variable) | — | — |
 | [`LAYOUTCREATEVIEWPORT`](LAYOUTCREATEVIEWPORT-System-Variable) | 1 (On) | Controls whether a layout gets a viewport the first time it is opened. |
 | [`LAYOUTTAB`](LAYOUTTAB-System-Variable) | 1 (tabs shown) | Shows or hides the Model and layout tabs. |
 | [`LIMCHECK`](LIMCHECK-System-Variable) | 0 (Off) | Controls whether points outside the model space drawing limits are refused. |
@@ -155,6 +159,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`MLEADERLAYER`](MLEADERLAYER-System-Variable) | . (the current layer) | Sets the layer that new multileaders are placed on. |
 | [`MSLTSCALE`](MSLTSCALE-System-Variable) | 1 (On) | Controls whether linetypes in model space are scaled by the current annotation scale. |
 | [`MSOLESCALE`](MSOLESCALE-System-Variable) | 1.0 | Stores the scale value for OLE objects in model space that is kept in the drawing file. |
+| [`NAVVCUBEOPACITY`](NAVVCUBEOPACITY-System-Variable) | 50 (percent) | Sets how opaque the ViewCube is while the cursor is away from it. |
 | [`OFFSETGAPTYPE`](OFFSETGAPTYPE-System-Variable) | 0 (extend) | Sets how the corners are closed when a polyline is offset outward. |
 | [`OLEFRAME`](OLEFRAME-System-Variable) | 2 (shown but not plotted) | Controls whether the frames of OLE objects are shown and plotted. |
 | [`OLEHIDE`](OLEHIDE-System-Variable) | 0 (all shown) | Controls which OLE objects are shown. |
@@ -176,9 +181,12 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`PDMODE`](PDMODE-System-Variable) | 0 (Dot) | Sets the shape used to draw point objects. |
 | [`PDSIZE`](PDSIZE-System-Variable) | 0 (5% of the viewport height) | Sets the display size of point objects. |
 | [`PELLIPSE`](PELLIPSE-System-Variable) | 0 (True ellipse) | Sets whether the ELLIPSE command creates a true ellipse or a polyline. |
-| [`PICKADD`](PICKADD-System-Variable) | 1 (Add) | Sets whether clicking an object adds it to the selection or replaces the selection. |
+| [`PICKADD`](PICKADD-System-Variable) | 2 (Add) | Sets whether clicking an object adds it to the selection or replaces the selection. |
+| [`PICKAUTO`](PICKAUTO-System-Variable) | — | — |
 | [`PICKBOX`](PICKBOX-System-Variable) | 3 | Sets the size of the pick box at the cursor and how close a click must be to select an object. |
-| [`PICKDRAG`](PICKDRAG-System-Variable) | 0 (Lasso) | Sets what pressing and dragging in an empty area draws when you select objects. |
+| [`PICKDRAG`](PICKDRAG-System-Variable) | 2 | Chooses how to start and finish an automatic selection area. |
+| [`PICKFIRST`](PICKFIRST-System-Variable) | — | — |
+| [`PICKLOCKED`](PICKLOCKED-System-Variable) | — | — |
 | [`PICKSTYLE`](PICKSTYLE-System-Variable) | 1 (Group selection on) | Sets whether picking one member of a group selects the whole group. |
 | [`PLIMCHECK`](PLIMCHECK-System-Variable) | 0 (Off) | Turns limits checking on or off for the current paper space layout. |
 | [`PLINEGEN`](PLINEGEN-System-Variable) | 0 (Off) | Drawing default for how linetype patterns run around the vertices of 2D polylines. |
@@ -280,6 +288,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`VSCURRENT`](VSCURRENT-System-Variable) | Wireframe 2D | Sets the visual style of the current view. |
 | [`VSEDGECOLOR`](VSEDGECOLOR-System-Variable) | BLACK | Sets the edge color of the shaded-with-edges visual styles. |
 | [`VSEDGESMOOTH`](VSEDGESMOOTH-System-Variable) | 1 | Sets the crease angle below which mesh edges are not drawn in the shaded-with-edges visual styles. |
+| [`VSOCCLUDEDEDGES`](VSOCCLUDEDEDGES-System-Variable) | 0 | Shows the edges of 3D solids that faces hide as dashed lines in the Hidden visual style. |
 | [`WINDOWAREACOLOR`](WINDOWAREACOLOR-System-Variable) | 0 (Theme color) | Sets the fill color of the window selection area (dragged left to right). |
 | [`WINDOWSAREACOLOR`](WINDOWSAREACOLOR-System-Variable) | 0 (Theme color) | Sets the fill color of the window selection area (dragged left to right). |
 | [`WIPEOUTFRAME`](WIPEOUTFRAME-System-Variable) | 1 (Shown and plotted) | Sets whether the frames of wipeouts are shown and plotted. |

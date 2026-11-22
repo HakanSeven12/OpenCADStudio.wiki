@@ -7,7 +7,7 @@ Repeats the next command you start until you cancel it.
 | **Command** | `MULTIPLE` |
 | **Aliases** | `MUL` |
 | **Web app** | Available |
-| **Since** | 2026.46.0 |
+| **Since** | 2026.47.0 |
 
 ## Usage
 1. Run the command (alias `MUL`).
