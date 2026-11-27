@@ -132,7 +132,8 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`CONSTRAINTSETTINGS`](CONSTRAINTSETTINGS-Command) | — | Opens the Auto Constrain settings, which set the constraint types AUTOCONSTRAIN applies, their order and the tolerances. |
 |  | [`CONSTRUCTIONLINE`](CONSTRUCTIONLINE-Command) | — | Same as `XLINE`. |
 |  | [`CONTENTBROWSER`](CONTENTBROWSER-Command) | — | Opens the Design Center, the same window as ADCENTER. |
-|  | [`CONVTOSURFACE`](CONVTOSURFACE-Command) | — | Converts the selected 3D solids to surface objects. |
+|  | [`CONVERTCADPOINTS`](CONVERTCADPOINTS-Command) | — | Converts POINT objects into COGO points, asking a description for each. |
+|  | [`CONVTOSURFACE`](CONVTOSURFACE-Command) | — | Converts meshes, polygon meshes, polyface meshes, 3D solids and regions to surface objects. |
 | <img src="images/icons/copy.svg" width="20" alt=""> | [`COPY`](COPY-Command) | `CO`, `CP` | Copies the selected objects to one or more new places, measured from a base point. |
 | <img src="images/icons/copy_clip.svg" width="20" alt=""> | [`COPYBASE`](COPYBASE-Command) | — | Copies the selected objects to the clipboard with a base point you pick. |
 | <img src="images/icons/copy_clip.svg" width="20" alt=""> | [`COPYCLIP`](COPYCLIP-Command) | `CC` | Copies the selected objects to the clipboard, with the lower-left corner of the selection as the base point. |
@@ -145,6 +146,59 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`COUNTLISTCLOSE`](COUNTLISTCLOSE-Command) | — | Closes the Count palette. |
 |  | [`COUNTTABLE`](COUNTTABLE-Command) | — | Inserts a table that lists blocks and their counts, with each count kept up to date by a field. |
 | <img src="images/icons/constrain/center_point.svg" width="20" alt=""> | [`CPCONSTRAINT`](CPCONSTRAINT-Command) | — | Constrains a point to stay at the center of a circle or arc. |
+|  | [`CREATEBLOCKSFROMPOINTS`](CREATEBLOCKSFROMPOINTS-Command) | — | Turns COGO points into block references carrying their number, elevation and description as attributes. |
+|  | [`CREATEPOINTALIGNALIGN`](CREATEPOINTALIGNALIGN-Command) | — | — |
+|  | [`CREATEPOINTANGLE`](CREATEPOINTANGLE-Command) | — | — |
+|  | [`CREATEPOINTATGEOMETRYPOINTS`](CREATEPOINTATGEOMETRYPOINTS-Command) | — | — |
+|  | [`CREATEPOINTAUTOMATIC`](CREATEPOINTAUTOMATIC-Command) | — | — |
+|  | [`CREATEPOINTAZIMUTH`](CREATEPOINTAZIMUTH-Command) | — | — |
+|  | [`CREATEPOINTBEARING`](CREATEPOINTBEARING-Command) | — | — |
+|  | [`CREATEPOINTBYRELELEV`](CREATEPOINTBYRELELEV-Command) | — | — |
+|  | [`CREATEPOINTBYRELLOCATION`](CREATEPOINTBYRELLOCATION-Command) | — | — |
+|  | [`CREATEPOINTDEFLECTION`](CREATEPOINTDEFLECTION-Command) | — | — |
+|  | [`CREATEPOINTDIRECTIONALIGN`](CREATEPOINTDIRECTIONALIGN-Command) | — | — |
+|  | [`CREATEPOINTDIRECTIONDIR`](CREATEPOINTDIRECTIONDIR-Command) | — | — |
+|  | [`CREATEPOINTDIRECTIONDIST`](CREATEPOINTDIRECTIONDIST-Command) | — | — |
+|  | [`CREATEPOINTDIRECTIONOBJ`](CREATEPOINTDIRECTIONOBJ-Command) | — | — |
+|  | [`CREATEPOINTDIRECTIONPERP`](CREATEPOINTDIRECTIONPERP-Command) | — | — |
+|  | [`CREATEPOINTDISTANCEALIGN`](CREATEPOINTDISTANCEALIGN-Command) | — | — |
+|  | [`CREATEPOINTDISTANCEDIST`](CREATEPOINTDISTANCEDIST-Command) | — | — |
+|  | [`CREATEPOINTDISTANCEOBJECT`](CREATEPOINTDISTANCEOBJECT-Command) | — | — |
+|  | [`CREATEPOINTDISTANCEPERP`](CREATEPOINTDISTANCEPERP-Command) | — | — |
+|  | [`CREATEPOINTDIVIDEALIGN`](CREATEPOINTDIVIDEALIGN-Command) | — | — |
+|  | [`CREATEPOINTDIVIDEOBJECT`](CREATEPOINTDIVIDEOBJECT-Command) | — | — |
+|  | [`CREATEPOINTGROUP`](CREATEPOINTGROUP-Command) | — | Opens the Point Group Properties window to make a point group from point numbers, elevations, names, descriptions, other groups or a query. |
+|  | [`CREATEPOINTHIGHLOWPOINT`](CREATEPOINTHIGHLOWPOINT-Command) | — | — |
+|  | [`CREATEPOINTIMPORTFROMFILE`](CREATEPOINTIMPORTFROMFILE-Command) | — | — |
+|  | [`CREATEPOINTINTERPOLATE`](CREATEPOINTINTERPOLATE-Command) | — | — |
+|  | [`CREATEPOINTMANUAL`](CREATEPOINTMANUAL-Command) | — | — |
+|  | [`CREATEPOINTMEASUREALIGN`](CREATEPOINTMEASUREALIGN-Command) | — | — |
+|  | [`CREATEPOINTMEASUREOBJECT`](CREATEPOINTMEASUREOBJECT-Command) | — | — |
+|  | [`CREATEPOINTNORTHINGEASTING`](CREATEPOINTNORTHINGEASTING-Command) | — | — |
+|  | [`CREATEPOINTNUMBYDIST`](CREATEPOINTNUMBYDIST-Command) | — | — |
+|  | [`CREATEPOINTOBJECTALIGN`](CREATEPOINTOBJECTALIGN-Command) | — | — |
+|  | [`CREATEPOINTOBJECTOBJECT`](CREATEPOINTOBJECTOBJECT-Command) | — | — |
+|  | [`CREATEPOINTONGRID`](CREATEPOINTONGRID-Command) | — | — |
+|  | [`CREATEPOINTRADIALORPERP`](CREATEPOINTRADIALORPERP-Command) | — | — |
+|  | [`CREATEPOINTRANDOMPOINTS`](CREATEPOINTRANDOMPOINTS-Command) | — | — |
+|  | [`CREATEPOINTRESECTION`](CREATEPOINTRESECTION-Command) | — | — |
+|  | [`CREATEPOINTSFROMCORRIDOR`](CREATEPOINTSFROMCORRIDOR-Command) | — | Creates COGO points at the corridor's stations for the point codes you choose, in a new point group. |
+|  | [`CREATEPOINTSLOPEGRADEDIST`](CREATEPOINTSLOPEGRADEDIST-Command) | — | — |
+|  | [`CREATEPOINTSLOPEGRADEELEV`](CREATEPOINTSLOPEGRADEELEV-Command) | — | — |
+|  | [`CREATEPOINTSTATIONOFFSET`](CREATEPOINTSTATIONOFFSET-Command) | — | — |
+|  | [`CREATEPROFILEGEOMPOINTS`](CREATEPROFILEGEOMPOINTS-Command) | — | — |
+|  | [`CREATEPTALONGLNCURVESPIR`](CREATEPTALONGLNCURVESPIR-Command) | — | — |
+|  | [`CREATEPTALONGPOLYCONTOUR`](CREATEPTALONGPOLYCONTOUR-Command) | — | — |
+|  | [`CREATEPTINCREMENTALDIST`](CREATEPTINCREMENTALDIST-Command) | — | — |
+|  | [`CREATEPTINCRMNTLELEV`](CREATEPTINCRMNTLELEV-Command) | — | — |
+|  | [`CREATEPTINTERPOLINTERSEC`](CREATEPTINTERPOLINTERSEC-Command) | — | — |
+|  | [`CREATEPTINTERPPERPENDIC`](CREATEPTINTERPPERPENDIC-Command) | — | — |
+|  | [`CREATEPTINTERSECTPERP`](CREATEPTINTERSECTPERP-Command) | — | — |
+|  | [`CREATEPTONLINECURVESPIRAL`](CREATEPTONLINECURVESPIRAL-Command) | — | — |
+|  | [`CREATEPTPLYLINECTRVERTMAN`](CREATEPTPLYLINECTRVERTMAN-Command) | — | — |
+|  | [`CREATEPTPLYLNCTRVERTAUTO`](CREATEPTPLYLNCTRVERTAUTO-Command) | — | — |
+|  | [`CREATEPTPOLYCONTOURVERT`](CREATEPTPOLYCONTOURVERT-Command) | — | — |
+|  | [`CREATEPTSTATIONOFFSETOBJ`](CREATEPTSTATIONOFFSETOBJ-Command) | — | — |
 |  | [`CUI`](CUI-Command) | — | Opens the Customize User Interface dialog, where you build your own ribbon panels and reach the keyboard shortcuts. |
 |  | [`CUIEXPORT`](CUIEXPORT-Command) | — | Saves your keyboard shortcuts to a text file. |
 |  | [`CUIIMPORT`](CUIIMPORT-Command) | — | Loads keyboard shortcuts from a text file into your shortcut list. |
@@ -246,6 +300,8 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |---|---|---|---|
 |  | [`FI`](FI-Command) | — | Same as `FILTER`. |
 | <img src="images/icons/text.svg" width="20" alt=""> | [`FIELD`](FIELD-Command) | — | Opens the Field dialog and places the chosen field as multiline text that updates itself. |
+|  | [`FILESPALETTE`](FILESPALETTE-Command) | — | Opens the Files palette, which lists a folder's sub-folders and drawings to open a drawing with a double-click or drag it onto the drawing area as a block. |
+|  | [`FILESPALETTECLOSE`](FILESPALETTECLOSE-Command) | — | Closes the Files palette. |
 |  | [`FILLET`](FILLET-Command) | `F` | Rounds the corner between two objects with an arc of a set radius, or rounds every corner of a polyline. |
 |  | [`FILLETEDGE`](FILLETEDGE-Command) | — | Rounds the edges of a 3D solid with a fillet of a set radius. |
 |  | [`FILTER`](FILTER-Command) | `FI` | Opens the Filter dialog to select objects that match a set of conditions, combined with all/any logic and groups. |
@@ -278,6 +334,9 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 | <img src="images/icons/constrain/vertical.svg" width="20" alt=""> | [`GCVERTICAL`](GCVERTICAL-Command) | — | Makes a line, polyline segment, text or ellipse axis, or the line through two points, parallel to the Y axis of the current coordinate system. |
 |  | [`GEOGRAPHICLOCATION`](GEOGRAPHICLOCATION-Command) | — | Sets the root drawing coordinate reference system stored in GEODATA. |
 |  | [`GEOMCONSTRAINT`](GEOMCONSTRAINT-Command) | — | Asks which geometric constraint to apply, then runs that constraint command. |
+|  | [`GEOMETRYCLEANUPCLOSE`](GEOMETRYCLEANUPCLOSE-Command) | — | Closes the Geometry Cleanup palette. |
+|  | [`GEOMETRYCLEANUPOPEN`](GEOMETRYCLEANUPOPEN-Command) | — | Opens the Geometry Cleanup palette, which finds line, arc, elliptical arc and polyline ends that almost meet other geometry and repairs them one by one. |
+|  | [`GEOMETRYERRORREVIEWCLOSE`](GEOMETRYERRORREVIEWCLOSE-Command) | — | Ends the review mode of Geometry Cleanup. |
 |  | [`GRADIENT`](GRADIENT-Command) | `GD` | Fills enclosed areas or selected closed objects with a one-color or two-color gradient. |
 |  | [`GRAPHICATTRIBUTES`](GRAPHICATTRIBUTES-Command) | — | Shows or hides the Graphic Attributes palette, which sets the line attributes and fill of the selected objects. |
 |  | [`GRID`](GRID-Command) | — | Turns the reference grid on or off in the drawing area. |
@@ -389,6 +448,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 
 | | Command | Aliases | What it does |
 |---|---|---|---|
+|  | [`NAMEDSEL`](NAMEDSEL-Command) | — | — |
 |  | [`NCOPY`](NCOPY-Command) | — | Copies objects that are nested inside block references or xrefs into the current drawing, without exploding the reference. |
 |  | [`NCOPYALL`](NCOPYALL-Command) | — | Same as `NCOPY`. |
 | <img src="images/icons/constrain/normal.svg" width="20" alt=""> | [`NRCONSTRAINT`](NRCONSTRAINT-Command) | — | Adds a normal constraint that keeps a line at right angles to a circle or arc, so the line passes through its center. |
@@ -451,7 +511,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 | <img src="images/icons/plot.svg" width="20" alt=""> | [`PRINTALL`](PRINTALL-Command) | — | Opens the Print All dialog, which outputs several paper layouts at once to one multi-page PDF or to the printer. |
 | <img src="images/icons/pagesetup.svg" width="20" alt=""> | [`PSETUPIN`](PSETUPIN-Command) | — | Imports named page setups from another drawing or template into the current drawing. |
 |  | [`PTYPE`](PTYPE-Command) | — | Same as `DDPTYPE`. |
-|  | [`PUBLISH`](PUBLISH-Command) | — | Same as `PRINTALL`: outputs several paper layouts at once to one multi-page PDF or to the printer. |
+|  | [`PUBLISH`](PUBLISH-Command) | — | Same as `PRINTALL`: outputs several paper layouts at once to one multi-page PDF or to the printer. With a sheet list (.dsd) it publishes the sheets of many drawings into one PDF with a bookmark per sheet. |
 |  | [`PURGE`](PURGE-Command) | `PU` | Removes unused blocks, layers, linetypes and styles, empty groups, zero-length geometry and empty text from the drawing. |
 |  | [`PYR`](PYR-Command) | — | Same as `PYRAMID`. |
 |  | [`PYRAMID`](PYRAMID-Command) | — | Creates a 3D solid pyramid with 3 to 32 sides, pointed or with a flat top. |
@@ -487,6 +547,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`REGENALL`](REGENALL-Command) | `REA` | Regenerates the drawing; currently does the same as `REGEN`. |
 |  | [`REGION`](REGION-Command) | — | Turns closed planar shapes, or connected planar edges that form closed loops, into region objects. |
 |  | [`RENAME`](RENAME-Command) | `REN` | Renames layers, blocks, text styles, dimension styles, linetypes, UCSs and views. |
+|  | [`REPLACELEGACYPOINTBLOCKS`](REPLACELEGACYPOINTBLOCKS-Command) | — | Replaces block references that carry a POINT attribute with COGO points. |
 |  | [`RESETBLOCK`](RESETBLOCK-Command) | — | Resets selected dynamic block references to the default state of their block definition. |
 |  | [`REVCLOUD`](REVCLOUD-Command) | — | Draws a revision cloud along a rectangle, a polygon or a freehand path, turns an existing object into a cloud, or reshapes part of a cloud. |
 | <img src="images/icons/line.svg" width="20" alt=""> | [`REVERSE`](REVERSE-Command) | — | Reverses the direction of lines, polylines, splines and helices. |
@@ -587,6 +648,9 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |---|---|---|---|
 | <img src="images/icons/constrain/vertical.svg" width="20" alt=""> | [`VCONSTRAINT`](VCONSTRAINT-Command) | — | Same as `GCVERTICAL`. |
 |  | [`VERTICAL`](VERTICAL-Command) | — | Splits the drawing area into two viewports. |
+|  | [`VISIBILITYSTATES`](VISIBILITYSTATES-Command) | — | Creates and edits the visibility states of a BricsCAD parametric block in model space of the block's own drawing, stored the way BricsCAD stores them. |
+|  | [`VISIBILITYSTATESPANELCLOSE`](VISIBILITYSTATESPANELCLOSE-Command) | — | Closes the Visibility States palette. |
+|  | [`VISIBILITYSTATESPANELOPEN`](VISIBILITYSTATESPANELOPEN-Command) | — | Opens the Visibility States palette, where the visibility states of a BricsCAD parametric block are shown, switched, ordered and edited in model space of the block's own drawing. |
 |  | [`VISUALSTYLES`](VISUALSTYLES-Command) | `VSM` | Opens the Visual Styles Manager, where you pick the current viewport's visual style and set the edge settings. |
 |  | [`VPCLIP`](VPCLIP-Command) | — | Clips a layout viewport to a closed object or to a polygon you draw, or removes its clip. |
 |  | [`VPJOIN`](VPJOIN-Command) | — | Joins the tiled viewports back into a single viewport. |

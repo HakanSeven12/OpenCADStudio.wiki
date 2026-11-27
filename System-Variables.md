@@ -93,6 +93,26 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`DIMLAYER`](DIMLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new dimensions are placed on. |
 | [`DIMSHO`](DIMSHO-System-Variable) | 1 (On) | Controls whether dimensions update while you drag them. |
 | [`DISPSILH`](DISPSILH-System-Variable) | 1 (On) | Controls whether silhouette edges of 3D solids are shown in wireframe and edge display modes. |
+| [`DIVMESHBOXHEIGHT`](DIVMESHBOXHEIGHT-System-Variable) | 3 | Sets the number of divisions along the height of a mesh box. |
+| [`DIVMESHBOXLENGTH`](DIVMESHBOXLENGTH-System-Variable) | 3 | Sets the number of divisions along the length of a mesh box. |
+| [`DIVMESHBOXWIDTH`](DIVMESHBOXWIDTH-System-Variable) | 3 | Sets the number of divisions along the width of a mesh box. |
+| [`DIVMESHCONEAXIS`](DIVMESHCONEAXIS-System-Variable) | 8 | Sets the number of divisions around the base of a mesh cone. |
+| [`DIVMESHCONEBASE`](DIVMESHCONEBASE-System-Variable) | 3 | Sets the number of divisions from the centre of a mesh cone's base to its edge. |
+| [`DIVMESHCONEHEIGHT`](DIVMESHCONEHEIGHT-System-Variable) | 3 | Sets the number of divisions along the height of a mesh cone. |
+| [`DIVMESHCYLAXIS`](DIVMESHCYLAXIS-System-Variable) | 8 | Sets the number of divisions around the base of a mesh cylinder. |
+| [`DIVMESHCYLBASE`](DIVMESHCYLBASE-System-Variable) | 3 | Sets the number of divisions from the centre of a mesh cylinder's base to its edge. |
+| [`DIVMESHCYLHEIGHT`](DIVMESHCYLHEIGHT-System-Variable) | 3 | Sets the number of divisions along the height of a mesh cylinder. |
+| [`DIVMESHPYRBASE`](DIVMESHPYRBASE-System-Variable) | 3 | Sets the number of divisions from the centre of a mesh pyramid's base to its edge. |
+| [`DIVMESHPYRHEIGHT`](DIVMESHPYRHEIGHT-System-Variable) | 3 | Sets the number of divisions along the height of a mesh pyramid. |
+| [`DIVMESHPYRLENGTH`](DIVMESHPYRLENGTH-System-Variable) | 3 | Sets the number of divisions along each base side of a mesh pyramid. |
+| [`DIVMESHSPHEREAXIS`](DIVMESHSPHEREAXIS-System-Variable) | 12 | Sets the number of divisions around the axis of a mesh sphere. |
+| [`DIVMESHSPHEREHEIGHT`](DIVMESHSPHEREHEIGHT-System-Variable) | 6 | Sets the number of divisions from pole to pole of a mesh sphere. |
+| [`DIVMESHTORUSPATH`](DIVMESHTORUSPATH-System-Variable) | 8 | Sets the number of divisions along the sweep path of a mesh torus. |
+| [`DIVMESHTORUSSECTION`](DIVMESHTORUSSECTION-System-Variable) | 8 | Sets the number of divisions around the tube of a mesh torus. |
+| [`DIVMESHWEDGEHEIGHT`](DIVMESHWEDGEHEIGHT-System-Variable) | 3 | Sets the number of divisions along the height of a mesh wedge. |
+| [`DIVMESHWEDGELENGTH`](DIVMESHWEDGELENGTH-System-Variable) | 4 | Sets the number of divisions along the length of a mesh wedge. |
+| [`DIVMESHWEDGESLOPE`](DIVMESHWEDGESLOPE-System-Variable) | 3 | Sets the number of divisions along the slope of a mesh wedge. |
+| [`DIVMESHWEDGEWIDTH`](DIVMESHWEDGEWIDTH-System-Variable) | 3 | Sets the number of divisions along the width of a mesh wedge. |
 | [`DONUTID`](DONUTID-System-Variable) | 0.5 | Sets the default inside diameter of new donuts. |
 | [`DONUTOD`](DONUTOD-System-Variable) | 1.0 | Sets the default outside diameter of new donuts. |
 | [`DRAGMODE`](DRAGMODE-System-Variable) | 2 (Auto) | Controls how objects are shown while you drag them. |
@@ -107,6 +127,10 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`ELEVATION`](ELEVATION-System-Variable) | 0.0 | Sets the current elevation, the height above the current UCS plane. |
 | [`ERSTATE`](ERSTATE-System-Variable) | 0 (Closed) | Shows whether the External References palette is open. |
 | [`EXPLMODE`](EXPLMODE-System-Variable) | 1 (On) | Controls whether EXPLODE and BURST break up block references that are not scaled evenly. |
+| [`FACETERDEVNORMAL`](FACETERDEVNORMAL-System-Variable) | 40 | Sets the largest angle, in degrees, between neighbouring faces when MESHSMOOTH tessellates a solid, surface or region. |
+| [`FACETERDEVSURFACE`](FACETERDEVSURFACE-System-Variable) | 0.001 | Sets how far a mesh made by MESHSMOOTH may stand off the original surface. |
+| [`FACETERMESHTYPE`](FACETERMESHTYPE-System-Variable) | 0 | Sets the kind of faces MESHSMOOTH makes from solids, surfaces and regions. |
+| [`FACETERSMOOTHLEV`](FACETERSMOOTHLEV-System-Variable) | 1 | Sets the smoothness level of meshes MESHSMOOTH makes. |
 | [`FIELDDISPLAY`](FIELDDISPLAY-System-Variable) | 1 (On) | Controls whether fields are shown on a gray background. |
 | [`FIELDEVAL`](FIELDEVAL-System-Variable) | 31 (all events) | Controls which events update the fields in the drawing. |
 | [`FILEASSOC`](FILEASSOC-System-Variable) | 1 (On) | Controls whether Open CAD Studio is registered with the operating system as the program that opens DWG and DXF files. |
@@ -157,6 +181,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`MENUBAR`](MENUBAR-System-Variable) | 0 (hidden) | Shows or hides the menu bar. |
 | [`MIRRTEXT`](MIRRTEXT-System-Variable) | 0 (Off) | Controls whether MIRROR reverses text or keeps it readable. |
 | [`MLEADERLAYER`](MLEADERLAYER-System-Variable) | . (the current layer) | Sets the layer that new multileaders are placed on. |
+| [`MODEMACRO`](MODEMACRO-System-Variable) | "" (nothing shown) | Shows your own text, worked out by a DIESEL string, at the left end of the status bar. |
 | [`MSLTSCALE`](MSLTSCALE-System-Variable) | 1 (On) | Controls whether linetypes in model space are scaled by the current annotation scale. |
 | [`MSOLESCALE`](MSOLESCALE-System-Variable) | 1.0 | Stores the scale value for OLE objects in model space that is kept in the drawing file. |
 | [`NAVVCUBEOPACITY`](NAVVCUBEOPACITY-System-Variable) | 50 (percent) | Sets how opaque the ViewCube is while the cursor is away from it. |
@@ -222,6 +247,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`REVCLOUDARCVARIANCE`](REVCLOUDARCVARIANCE-System-Variable) | ON (1) | Sets whether the arcs of a revision cloud have different lengths. |
 | [`REVCLOUDCREATEMODE`](REVCLOUDCREATEMODE-System-Variable) | 1 (Rectangular) | Sets the shape a new revision cloud starts from in REVCLOUD. |
 | [`REVCLOUDGRIPS`](REVCLOUDGRIPS-System-Variable) | 1 (On) | Controls which grips a selected revision cloud shows. |
+| [`REVCLOUDLAYER`](REVCLOUDLAYER-System-Variable) | — | — |
 | [`SAVEFILEPATH`](SAVEFILEPATH-System-Variable) | "" (empty: an autosave folder inside the program's settings folder) | Sets the folder where automatic save copies are written. |
 | [`SAVETIME`](SAVETIME-System-Variable) | 10 (minutes) | Sets the automatic save interval in minutes; 0 turns automatic save off. |
 | [`SDI`](SDI-System-Variable) | 0 (Off) | Controls whether one drawing or several drawings can be open at a time. |
@@ -242,6 +268,8 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`SKETCHINC`](SKETCHINC-System-Variable) | 0.1 | Sets the record increment of SKETCH, the smallest distance between recorded points. |
 | [`SKPOLY`](SKPOLY-System-Variable) | 0 (lines) | Sets the kind of object SKETCH creates. |
 | [`SKTOLERANCE`](SKTOLERANCE-System-Variable) | 0.5 | Sets how closely a sketched spline follows the sketched points. |
+| [`SMOOTHMESHCONVERT`](SMOOTHMESHCONVERT-System-Variable) | 0 | Sets whether meshes converted to solids or surfaces are smooth or faceted, and whether flat faces are merged. |
+| [`SMOOTHMESHMAXLEV`](SMOOTHMESHMAXLEV-System-Variable) | 4 | Sets the highest smoothness level MESHSMOOTHMORE goes to. |
 | [`SNAPANG`](SNAPANG-System-Variable) | 0 (degrees) | Sets the rotation angle of snap, grid, crosshair and Ortho directions in the current UCS. |
 | [`SOLIDHIST`](SOLIDHIST-System-Variable) | 0 (Off) | Controls whether new 3D solids keep a history of the shapes they were built from. |
 | [`SORTENTS`](SORTENTS-System-Variable) | 127 | Stores which operations follow the draw order of objects; kept for file exchange. |
@@ -255,9 +283,14 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`SSMSHEETSTATUS`](SSMSHEETSTATUS-System-Variable) | 2 (check regularly) | Controls how the Sheet Set Manager checks the status of sheets, such as a missing or already open drawing. |
 | [`SSMSTATE`](SSMSTATE-System-Variable) | 0 (closed) | Shows whether the Sheet Set Manager is open. |
 | [`SURFACEASSOCIATIVITY`](SURFACEASSOCIATIVITY-System-Variable) | 1 (On) | Controls whether new surfaces stay linked to the objects they were made from. |
+| [`SURFACEAUTOTRIM`](SURFACEAUTOTRIM-System-Variable) | 0 | Sets whether PROJECTGEOMETRY trims a surface with the curves it projects onto it. |
+| [`SURFACEMODELINGMODE`](SURFACEMODELINGMODE-System-Variable) | 0 | Sets whether new surfaces are procedural or NURBS surfaces. |
+| [`SURFTAB1`](SURFTAB1-System-Variable) | 6 | Sets the number of divisions in the M direction of meshes made by REVSURF, RULESURF, TABSURF and EDGESURF. |
+| [`SURFTAB2`](SURFTAB2-System-Variable) | 6 | Sets the number of divisions in the N direction of meshes made by REVSURF and EDGESURF. |
 | [`SURFTYPE`](SURFTYPE-System-Variable) | 6 (cubic B-spline) | Sets the kind of smoothing PEDIT Smooth surface applies to polygon meshes. |
 | [`SURFU`](SURFU-System-Variable) | 6 | Sets the surface density in the M direction when PEDIT smooths a polygon mesh. |
 | [`SURFV`](SURFV-System-Variable) | 6 | Sets the surface density in the N direction when PEDIT smooths a polygon mesh. |
+| [`TABLELAYER`](TABLELAYER-System-Variable) | — | — |
 | [`TEXTFILL`](TEXTFILL-System-Variable) | 1 (filled) | Controls whether TrueType text is drawn filled or as outlines. |
 | [`TEXTLAYER`](TEXTLAYER-System-Variable) | "" (empty: the current layer) | Sets the layer that new text and multiline text are placed on. |
 | [`TEXTQLTY`](TEXTQLTY-System-Variable) | 50 | Stores the smoothness of TrueType text outlines; kept for file exchange. |
@@ -281,6 +314,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`USERI`](USERI-System-Variable) | 0 | Stores your own whole numbers in five registers, USERI1 to USERI5. |
 | [`USERR`](USERR-System-Variable) | 0 | Stores your own real numbers in five registers, USERR1 to USERR5. |
 | [`USRTIMER`](USRTIMER-System-Variable) | 1 (On) | Turns the user elapsed timer on or off. |
+| [`VIEWPORTLAYER`](VIEWPORTLAYER-System-Variable) | — | — |
 | [`VISRETAIN`](VISRETAIN-System-Variable) | 1 (On) | Sets whether your changes to external reference layers survive a reload. |
 | [`VPCONTROL`](VPCONTROL-System-Variable) | — | — |
 | [`VPHIGHLIGHT`](VPHIGHLIGHT-System-Variable) | 1 (On) | Turns on or off the outline around the Model viewport under the cursor. |

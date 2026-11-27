@@ -1,0 +1,19 @@
+# DIVMESHCONEAXIS (System Variable)
+
+Sets the number of divisions around the base of a mesh cone.
+
+| | |
+|---|---|
+| **Type** | Integer |
+| **Saved in** | Not saved |
+| **Default** | 8 |
+| **Since** | 2026.47.0 |
+
+Set it with `MESHPRIMITIVEOPTIONS` or by name.
+
+## Related
+
+`MESH` · `MESHPRIMITIVEOPTIONS`
+
+---
+[System Variables](System-Variables) · [Command Reference](Command-Reference)
