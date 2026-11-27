@@ -1,5 +1,6 @@
 [
 "src/entities/leader_blocks.rs",
+"src/entities/mesh_edit.rs",
 "src/entities/view_symbol.rs",
 "src/modules/annotate/annotation_scale.rs",
 "src/modules/annotate/count_cmd.rs",
@@ -12,6 +13,8 @@
 "src/modules/annotate/textedit.rs",
 "src/modules/annotate/tolerance_cmd.rs",
 "src/modules/annotate/txt2mtxt.rs",
+"src/modules/civil/point_convert.rs",
+"src/modules/civil/point_pick.rs",
 "src/modules/draw/clipboard/copy_base.rs",
 "src/modules/draw/draw/face3d.rs",
 "src/modules/draw/draw/mesh3d.rs",

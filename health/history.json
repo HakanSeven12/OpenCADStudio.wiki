@@ -29,5 +29,36 @@
    "coverage_layer_3": 63.6,
    "coverage_layer_4": 49.8
   }
+ },
+ {
+  "release": "main@8bed4f27f",
+  "commit": "8bed4f27f7b1c7d24434fcd2167428254d968f59",
+  "date": "2026-11-27",
+  "values": {
+   "upward_pairs": 32,
+   "upward_files": 199,
+   "mutual_pairs": 26,
+   "large_files": 62,
+   "long_functions": 586,
+   "message_variants": null,
+   "panic_sites": 671,
+   "panic_sites_file_load": 25,
+   "unsafe_undocumented": 109,
+   "test_functions": 8617,
+   "clippy_warnings": 1152,
+   "compiler_warnings": 203,
+   "rustfmt_files": 546,
+   "tests": 8632,
+   "dependencies_direct": 106,
+   "dependencies_total": 851,
+   "advisories": 19,
+   "coverage_core": 62.8,
+   "coverage_all": 58.0,
+   "coverage_layer_0": 58.8,
+   "coverage_layer_1": 54.2,
+   "coverage_layer_2": 74.9,
+   "coverage_layer_3": 64.1,
+   "coverage_layer_4": 49.3
+  }
  }
 ]
