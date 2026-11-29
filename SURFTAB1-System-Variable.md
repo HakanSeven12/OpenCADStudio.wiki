@@ -7,7 +7,7 @@ Sets the number of divisions in the M direction of meshes made by REVSURF, RULES
 | **Type** | Integer |
 | **Saved in** | Drawing |
 | **Default** | 6 |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 The accepted range is 2 to 32766.
 

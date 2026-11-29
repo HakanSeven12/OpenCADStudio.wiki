@@ -6,7 +6,7 @@ Replaces block references that carry a POINT attribute with COGO points.
 |---|---|
 | **Command** | `REPLACELEGACYPOINTBLOCKS` |
 | **Web app** | Available |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 ## Usage
 1. Select the point blocks and press Enter.

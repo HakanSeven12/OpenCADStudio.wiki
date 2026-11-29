@@ -7,7 +7,7 @@ Sets the largest angle, in degrees, between neighbouring faces when MESHSMOOTH t
 | **Type** | Real |
 | **Saved in** | Not saved |
 | **Default** | 40 |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 The accepted range is 0 to 91.
 

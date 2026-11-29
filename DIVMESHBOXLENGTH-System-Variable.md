@@ -7,7 +7,7 @@ Sets the number of divisions along the length of a mesh box.
 | **Type** | Integer |
 | **Saved in** | Not saved |
 | **Default** | 3 |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 Set it with `MESHPRIMITIVEOPTIONS` or by name.
 

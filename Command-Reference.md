@@ -203,6 +203,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`CUIEXPORT`](CUIEXPORT-Command) | — | Saves your keyboard shortcuts to a text file. |
 |  | [`CUIIMPORT`](CUIIMPORT-Command) | — | Loads keyboard shortcuts from a text file into your shortcut list. |
 |  | [`CUILOAD`](CUILOAD-Command) | — | Same as `CUIIMPORT`. |
+| <img src="images/icons/cut.svg" width="20" alt=""> | [`CUTBASE`](CUTBASE-Command) | — | Copies the selected objects to the clipboard with a base point you pick, and removes them from the drawing. |
 | <img src="images/icons/cut.svg" width="20" alt=""> | [`CUTCLIP`](CUTCLIP-Command) | `CX` | Copies the selected objects to the clipboard and removes them from the drawing. |
 | <img src="images/icons/cylinder3d.svg" width="20" alt=""> | [`CYLINDER`](CYLINDER-Command) | `CYL` | Creates a 3D solid cylinder with a circular or elliptical base. |
 
@@ -369,6 +370,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`INF`](INF-Command) | — | Same as `INTERFERE`. |
 |  | [`INSERT`](INSERT-Command) | `I` | Inserts a block into the drawing from the Blocks palette. |
 | <img src="images/icons/paste.svg" width="20" alt=""> | [`INSERTOBJ`](INSERTOBJ-Command) | `IO` | Embeds a picture from a file in the drawing as an OLE object. |
+|  | [`INTERFACESETTINGS`](INTERFACESETTINGS-Command) | — | — |
 |  | [`INTERFERE`](INTERFERE-Command) | `INF` | Creates a new solid from the overlap of two selected solids and keeps both originals. |
 |  | [`INTERSECT`](INTERSECT-Command) | `IN` | Replaces two or more overlapping solids, regions or coplanar surfaces with the shape they have in common. |
 |  | [`ISODRAFT`](ISODRAFT-Command) | — | Turns isometric drafting on or off. |
@@ -398,7 +400,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 | <img src="images/icons/layers/laymcur.svg" width="20" alt=""> | [`LAYMCUR`](LAYMCUR-Command) | — | Makes the layer of an object you pick the current layer. |
 | <img src="images/icons/layers/panel.svg" width="20" alt=""> | [`LAYMRG`](LAYMRG-Command) | — | Moves every object on the layers you choose onto a target layer, then deletes the emptied layers. |
 | <img src="images/icons/layers/layoff.svg" width="20" alt=""> | [`LAYOFF`](LAYOFF-Command) | — | Turns off the layer of each object you pick. |
-|  | [`LAYOUT`](LAYOUT-Command) | — | Creates, copies, renames, deletes, lists or switches layouts from the command line. |
+|  | [`LAYOUT`](LAYOUT-Command) | — | Creates, copies, renames, deletes, lists or switches layouts from the command line, and inserts layouts from another drawing. |
 | <img src="images/icons/layers/panel.svg" width="20" alt=""> | [`LAYTRANS`](LAYTRANS-Command) | — | Translates the drawing's layers onto the layers of another drawing or standards file, moving every object across. |
 | <img src="images/icons/layers/layulk.svg" width="20" alt=""> | [`LAYULK`](LAYULK-Command) | — | Unlocks the layers of the objects you select. |
 | <img src="images/icons/constrain/colinear.svg" width="20" alt=""> | [`LCONSTRAINT`](LCONSTRAINT-Command) | — | Adds a collinear constraint, which makes a second object lie on the same line as the first. |
@@ -622,7 +624,7 @@ Jump to: [3](#3) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#
 |  | [`TEXTTOFRONT`](TEXTTOFRONT-Command) | — | Brings all text, multiline text and dimensions in the current space to the front of the draw order. |
 |  | [`THICKEN`](THICKEN-Command) | — | Turns surfaces into 3D solids by giving them a thickness. |
 |  | [`TOLERANCE`](TOLERANCE-Command) | `TOL` | Opens the Geometric Tolerance dialog and places a feature control frame in the drawing. |
-|  | [`TOOLBAR`](TOOLBAR-Command) | — | Lists the ribbon panels you can show as floating toolbars, and shows or hides one by name. |
+|  | [`TOOLBAR`](TOOLBAR-Command) | — | Lists the ribbon panels you can show as toolbars, and shows, docks or hides one by name. |
 | <img src="images/icons/tool_palettes.svg" width="20" alt=""> | [`TOOLPALETTES`](TOOLPALETTES-Command) | `TP` | Opens the Tool Palettes panel, where you keep blocks on palette tabs and insert them with one click. |
 | <img src="images/icons/tool_palettes.svg" width="20" alt=""> | [`TOOLPALETTESCLOSE`](TOOLPALETTESCLOSE-Command) | — | Closes the Tool Palettes panel. |
 |  | [`TORIENT`](TORIENT-Command) | — | Rotates text, multiline text, attribute definitions and block attributes to an angle you give, or flips them so they read upright. |

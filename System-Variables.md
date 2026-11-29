@@ -282,6 +282,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`SSMPOLLTIME`](SSMPOLLTIME-System-Variable) | 60 (seconds) | Sets how often, in seconds, the status of sheets in the Sheet Set Manager is checked again. |
 | [`SSMSHEETSTATUS`](SSMSHEETSTATUS-System-Variable) | 2 (check regularly) | Controls how the Sheet Set Manager checks the status of sheets, such as a missing or already open drawing. |
 | [`SSMSTATE`](SSMSTATE-System-Variable) | 0 (closed) | Shows whether the Sheet Set Manager is open. |
+| [`STATUSBAR`](STATUSBAR-System-Variable) | — | — |
 | [`SURFACEASSOCIATIVITY`](SURFACEASSOCIATIVITY-System-Variable) | 1 (On) | Controls whether new surfaces stay linked to the objects they were made from. |
 | [`SURFACEAUTOTRIM`](SURFACEAUTOTRIM-System-Variable) | 0 | Sets whether PROJECTGEOMETRY trims a surface with the curves it projects onto it. |
 | [`SURFACEMODELINGMODE`](SURFACEMODELINGMODE-System-Variable) | 0 | Sets whether new surfaces are procedural or NURBS surfaces. |

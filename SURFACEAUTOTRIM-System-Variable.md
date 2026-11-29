@@ -7,7 +7,7 @@ Sets whether PROJECTGEOMETRY trims a surface with the curves it projects onto it
 | **Type** | Integer |
 | **Saved in** | Not saved |
 | **Default** | 0 |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 ## Values
 | Value | Meaning |

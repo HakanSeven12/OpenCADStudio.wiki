@@ -5,7 +5,7 @@
 | **Type** | — |
 | **Saved in** | — |
 | **Default** | — |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

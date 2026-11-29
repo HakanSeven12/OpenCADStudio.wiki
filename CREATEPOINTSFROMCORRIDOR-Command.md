@@ -6,7 +6,7 @@ Creates COGO points at the corridor's stations for the point codes you choose, i
 |---|---|
 | **Command** | `CREATEPOINTSFROMCORRIDOR` |
 | **Web app** | Available |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 ## Usage
 1. Run the command. With several corridors, select one.

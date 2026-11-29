@@ -7,7 +7,7 @@ Sets the number of divisions around the base of a mesh cone.
 | **Type** | Integer |
 | **Saved in** | Not saved |
 | **Default** | 8 |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 Set it with `MESHPRIMITIVEOPTIONS` or by name.
 

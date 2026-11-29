@@ -7,7 +7,7 @@ Sets whether meshes converted to solids or surfaces are smooth or faceted, and w
 | **Type** | Integer |
 | **Saved in** | Not saved |
 | **Default** | 0 |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 ## Values
 | Value | Meaning |

@@ -6,7 +6,7 @@ Turns COGO points into block references carrying their number, elevation and des
 |---|---|
 | **Command** | `CREATEBLOCKSFROMPOINTS` |
 | **Web app** | Available |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 ## Usage
 1. Run the command; a window opens.

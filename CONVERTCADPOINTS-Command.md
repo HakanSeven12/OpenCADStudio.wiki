@@ -6,7 +6,7 @@ Converts POINT objects into COGO points, asking a description for each.
 |---|---|
 | **Command** | `CONVERTCADPOINTS` |
 | **Web app** | Available |
-| **Since** | 2026.47.0 |
+| **Since** | 2026.48.0 |
 
 ## Usage
 1. Select POINT objects and press Enter.

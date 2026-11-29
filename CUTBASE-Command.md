@@ -1,0 +1,31 @@
+# CUTBASE (Command)
+
+<img src="images/icons/cut.svg" width="32" alt="">
+
+Copies the selected objects to the clipboard with a base point you pick, and removes them from the drawing.
+
+| | |
+|---|---|
+| **Command** | `CUTBASE` |
+| **Shortcut** | Ctrl+Shift+X |
+| **Web app** | Available |
+| **Since** | 2026.47 |
+
+## Usage
+1. Specify the base point.
+2. Select objects and press Enter. If you selected objects first, this step is skipped.
+3. The objects are copied and erased. The command line reports how many objects were cut and the base point.
+
+## Notes
+- When you paste, the objects are placed relative to this base point.
+- [`CUTCLIP`](CUTCLIP-Command) does the same but uses the lower-left corner of the selection as the base point.
+- Objects on locked layers are not cut.
+- [`UNDO`](UNDO-Command) restores the cut objects in one step.
+- A picture of the objects in SVG form is also put on the system clipboard as text, so other programs can paste it.
+
+## Related
+
+[`CUTCLIP`](CUTCLIP-Command) · [`COPYBASE`](COPYBASE-Command) · [`PASTECLIP`](PASTECLIP-Command) · [`PASTEBLOCK`](PASTEBLOCK-Command)
+
+---
+[Command Reference](Command-Reference) · [System Variables](System-Variables)

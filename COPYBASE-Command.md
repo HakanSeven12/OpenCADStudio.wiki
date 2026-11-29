@@ -23,7 +23,7 @@ Copies the selected objects to the clipboard with a base point you pick.
 
 ## Related
 
-[`COPYCLIP`](COPYCLIP-Command) · [`PASTECLIP`](PASTECLIP-Command) · [`PASTEBLOCK`](PASTEBLOCK-Command) · [`CUTCLIP`](CUTCLIP-Command)
+[`COPYCLIP`](COPYCLIP-Command) · [`PASTECLIP`](PASTECLIP-Command) · [`PASTEBLOCK`](PASTEBLOCK-Command) · [`CUTCLIP`](CUTCLIP-Command) · [`CUTBASE`](CUTBASE-Command)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

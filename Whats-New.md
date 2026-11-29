@@ -2,6 +2,12 @@
 
 Each release in short, newest first. The full notes, with every change and its contributors, are in the linked release notes; `CHANGELOG` opens the releases page.
 
+## 2026.48 (2026-11-29)
+
+Faster polygon fills, polyline area calculations, and concave XCLIP hatch clipping.
+
+[Release notes](https://github.com/HakanSeven12/OpenCADStudio/blob/main/changelogs/v2026.48.md)
+
 ## 2026.47 (2026-11-22)
 
 Migrated 3D modeling onto Solidcore (`solidcore_record` / `solidcore-ops`) with the new **Surface** ribbon tab, `SOLIDEDIT`/`IMPRINT`/`XEDGES`, exact `STEPOUT` B-rep export, display LODs (½ and ¼), `VISUALSTYLES` Manager and shaded/hidden-line 3D plotting; added `EXPORTDWF` and DWF raster image/draw-order support, `ADCENTER` Design Center, `INSERTOBJ` document OLE packaging, `PNGOUT`/`JPGOUT`/`BMPOUT`/`TIFOUT`, `POPMENU`, `ADDVERTEX`/`DELVERTEX`, `GAPCHECK`, `ALIGNSPACE`, and clicked-box `Fence`/`WPolygon`/`CPolygon` selection; expanded Civil 3D authoring (`CREATEPOINTS`, `CREATEALIGNMENT`, `CREATESURFACE`, `CREATEPROFILE`, `CREATECORRIDOR`, `CREATEPARCEL`, `CREATEPIPENETWORK`, `CREATEASSEMBLY`, `CREATEINTERSECTION`, `CREATECURBRETURN`) and read ops; added the contextual **Text Editor** ribbon tab, `FIND` & `EATTEDIT` overhauls, formula operand chips, and `Table Style`/`Text Style` card layouts; shipped Plugin API v24–v27 (`on_undo_step`, plugin AI tools via MCP `plugin_call`, `CustomPropertiesSet`, `DocumentChangedDelta`, `InteractiveInputKind::TextInput`, `PanelScene` S01, `PanelStyle::Form`, Python `request_drag`); offloaded 15+ blocking/panic-prone file-read paths to background workers with a `update_root` panic guard; and delivered major performance and memory gains across `--low-memory`, `mimalloc` on Linux/macOS, 2D rollover highlight caching, instanced solid outlines, resident wire reaper/sharing/orbit culling, incremental block/undo-budget invalidation, and layout viewport LRU caps.
