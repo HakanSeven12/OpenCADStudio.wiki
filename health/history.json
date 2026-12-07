@@ -97,7 +97,7 @@
  {
   "release": "v2026.49",
   "commit": "b261dd3cec12fae011c9560deeac9fa09ecbc1a7",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "values": {
    "upward_pairs": 0,
    "upward_files": 0,
@@ -111,8 +111,8 @@
    "process_statics": 304,
    "thread_local_blocks": 112,
    "test_functions": 9424,
-   "clippy_warnings": 620,
-   "compiler_warnings": 4,
+   "clippy_warnings": 30,
+   "compiler_warnings": 0,
    "rustfmt_files": 1418,
    "tests": 9438,
    "dependencies_direct": 109,

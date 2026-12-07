@@ -1,6 +1,6 @@
 # Code Health
 
-Measured at v2026.49 (`b261dd3ce`), 2026-12-06. Rebuilt on every release from the code; nothing here is edited by hand.
+Measured at v2026.49 (`b261dd3ce`), 2026-12-07. Rebuilt on every release from the code; nothing here is edited by hand.
 
 **How to help:** pick a task under *Pick up a cleanup*; check the *Code health* section in your pull request's checks summary, which shows what your change improves; read [how this is measured](https://github.com/HakanSeven12/OpenCADStudio/blob/main/docs/architecture/HEALTH.md).
 
@@ -37,8 +37,8 @@ Measured at v2026.49 (`b261dd3ce`), 2026-12-06. Rebuilt on every release from th
 
 | Measure | Now | Since last release | Next milestone | Trend | Long-term |
 | --- | ---: | --- | --- | --- | ---: |
-| [Clippy warnings](https://doc.rust-lang.org/clippy/) | 620 | better (-562) | worse than the baseline (29) | ▁██▅ | 0 |
-| [Compiler warnings](https://github.com/HakanSeven12/OpenCADStudio/blob/main/docs/architecture/HEALTH.md#hygiene) | 4 | better (-210) | worse than the baseline (3) | ▁██▁ | 0 |
+| [Clippy warnings](https://doc.rust-lang.org/clippy/) | 30 | better (-1,152) | worse than the baseline (29) | ▁██▁ | 0 |
+| [Compiler warnings](https://github.com/HakanSeven12/OpenCADStudio/blob/main/docs/architecture/HEALTH.md#hygiene) | 0 | better (-214) | reached the target | ▁██▁ | 0 |
 | [Files rustfmt would change](https://github.com/rust-lang/rustfmt) | 1,418 | worse (+702) | worse than the baseline (394) | ▁▂▃█ | 0 |
 
 ### Tests & dependencies
@@ -58,9 +58,9 @@ Line coverage of production code in each core layer (test code, generated files 
 
 | Layer | Coverage | Lines not run by tests | Since last release | Trend |
 | --- | ---: | ---: | --- | --- |
-| 0 Foundations | 65.7% | 13,425 | better (+4.7) | ▄▁▃█ |
-| 1 Drawing model and geometry | 58.0% | 27,960 | better (+0.9) | ▁▂▇█ |
-| 2 File formats and rendering | 76.8% | 29,176 | better (+0.9) | ▁▄▆█ |
+| 0 Foundations | 65.7% | 13,432 | better (+4.7) | ▄▁▃█ |
+| 1 Drawing model and geometry | 58.0% | 27,959 | better (+0.9) | ▁▂▇█ |
+| 2 File formats and rendering | 76.8% | 29,173 | better (+0.9) | ▁▄▆█ |
 | 3 Tool contract and plugin runtime | 76.4% | 2,420 | worse (-0.7) | ▁▁██ |
 | 4 Features (modules) | 54.1% | 43,022 | better (+5.0) | ▂▁▁█ |
 
@@ -172,16 +172,14 @@ These warnings have a fix clippy can apply. One lint per pull request keeps the 
 
 | Lint | Fixable warnings |
 | --- | ---: |
-| `clippy::chunks_exact_to_as_chunks` | 89 |
-| `clippy::unnecessary_cast` | 10 |
-| `clippy::items_after_test_module` | 8 |
-| `clippy::collapsible_match` | 6 |
-| `clippy::unnecessary_lazy_evaluations` | 5 |
-| `clippy::needless_return` | 4 |
-| `clippy::manual_is_multiple_of` | 4 |
-| `clippy::new_without_default` | 4 |
-| `clippy::clone_on_copy` | 4 |
-| `clippy::needless_borrows_for_generic_args` | 4 |
+| `clippy::manual_is_multiple_of` | 2 |
+| `clippy::chunks_exact_to_as_chunks` | 2 |
+| `clippy::unnecessary_map_or` | 2 |
+| `clippy::excessive_precision` | 1 |
+| `clippy::needless_return` | 1 |
+| `clippy::bind_instead_of_map` | 1 |
+| `clippy::manual_contains` | 1 |
+| `clippy::items_after_test_module` | 1 |
 
 ### Add tests here
 
@@ -236,8 +234,8 @@ Larger work: propose a split in a discussion first.
 | unwrap/expect/panic! in production code | 655 | 670 | 671 | 663 |
 | unwrap/expect/panic! in file import and export (io module) | 10 | 0 | 25 | 15 |
 | unsafe without a SAFETY note | 106 | 101 | 109 | 108 |
-| Clippy warnings | 620 | 1,182 | 1,152 | 29 |
-| Compiler warnings | 4 | 214 | 203 | 3 |
+| Clippy warnings | 30 | 1,182 | 1,152 | 29 |
+| Compiler warnings | 0 | 214 | 203 | 3 |
 | Files rustfmt would change | 1,418 | 716 | 546 | 394 |
 | Line coverage of the core layers (%) | 65.4 | 63.3 | 62.8 | 62.1 |
 | Test functions (#[test]) | 9,424 | 8,810 | 8,617 | 7,830 |
