@@ -1,11 +1,9 @@
 [
 "crates/ocs_commands/src/modules/annotate/count_cmd.rs",
-"crates/ocs_commands/src/modules/annotate/dim_cmd.rs",
 "crates/ocs_commands/src/modules/annotate/dim_inspect.rs",
 "crates/ocs_commands/src/modules/annotate/tolerance_cmd.rs",
 "crates/ocs_commands/src/modules/civil/surface_pick.rs",
 "crates/ocs_commands/src/modules/draw/layers/color.rs",
-"crates/ocs_commands/src/modules/draw/modify/spline_ops.rs",
 "crates/ocs_commands/src/modules/draw/modify/txtexp.rs",
 "crates/ocs_commands/src/modules/insert/bscale.rs",
 "crates/ocs_commands/src/modules/insert/pc_stylize.rs",
@@ -14,10 +12,10 @@
 "crates/ocs_geom/src/geom2d/constrained.rs",
 "crates/ocs_geom/src/geom2d/gradient.rs",
 "crates/ocs_io/src/io/gltf.rs",
-"crates/ocs_model/src/entities/leader_blocks.rs",
 "crates/ocs_model/src/entities/view_symbol.rs",
 "crates/ocs_plugin_api/src/lib.rs",
 "crates/ocs_render/src/scene/model/gdi/text.rs",
 "crates/ocs_solid/src/surfacing.rs",
+"crates/ocs_tin/src/definition.rs",
 "crates/rfd_android/src/lib.rs"
 ]
