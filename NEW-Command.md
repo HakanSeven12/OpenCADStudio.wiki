@@ -5,6 +5,7 @@ Starts a new drawing from a template file that you choose.
 | | |
 |---|---|
 | **Command** | `NEW` |
+| **Shortcut** | Ctrl+N |
 | **Web app** | The web app cannot start from a template; it opens a blank drawing. |
 | **Since** | 0.1.0 |
 

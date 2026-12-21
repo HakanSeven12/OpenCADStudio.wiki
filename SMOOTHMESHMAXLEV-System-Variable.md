@@ -13,7 +13,7 @@ The accepted range is 1 to 255; levels above 4 are shown as 4.
 
 ## Related
 
-`MESHSMOOTHMORE`
+[`MESHSMOOTHMORE`](MESHSMOOTHMORE-Command)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

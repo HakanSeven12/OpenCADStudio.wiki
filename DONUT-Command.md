@@ -21,6 +21,7 @@ Draws filled rings or filled circles from an inside and an outside diameter.
 - If the inside diameter is larger than the outside one, the two are swapped.
 - Each donut is a closed polyline with width, so you can edit it like any polyline.
 - The diameters you used are remembered for the next time (`DONUTID`, `DONUTOD`).
+- The diameters in angle brackets use the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)).
 - Donuts lie in the current UCS.
 - The tool is in the slide-out of the Draw panel.
 

@@ -39,13 +39,13 @@ Sets the drawing units, used to scale blocks and drawings inserted from a drawin
 | 24 | US survey miles |
 
 ## Notes
-- When you insert a block or drawing, it is scaled by the ratio of its units to this drawing's units. No scaling happens when either side is unitless.
+- When you insert a block or drawing, it is scaled by the ratio of its units to this drawing's units. No scaling happens when either side is unitless, unless [`INSUNITSDEFSOURCE`](INSUNITSDEFSOURCE-System-Variable) or [`INSUNITSDEFTARGET`](INSUNITSDEFTARGET-System-Variable) gives that side units.
 - The units also choose between metric and imperial scale lists, and they affect the annotation scale.
 - Setting this variable does not rescale existing objects. Use [`DWGUNITS`](DWGUNITS-Command) to convert the drawing.
 
 ## Related
 
-[`UNITS`](UNITS-Command) · [`DWGUNITS`](DWGUNITS-Command) · [`LUNITS`](LUNITS-System-Variable) · [`CANNOSCALE`](CANNOSCALE-System-Variable)
+[`UNITS`](UNITS-Command) · [`DWGUNITS`](DWGUNITS-Command) · [`LUNITS`](LUNITS-System-Variable) · [`CANNOSCALE`](CANNOSCALE-System-Variable) · [`INSUNITSDEFSOURCE`](INSUNITSDEFSOURCE-System-Variable) · [`INSUNITSDEFTARGET`](INSUNITSDEFTARGET-System-Variable)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

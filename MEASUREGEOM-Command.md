@@ -32,6 +32,7 @@ Measures distance, radius, angle, area or volume, or shows live measurements as 
 ## Notes
 - While you pick points, a live readout shows the current distance or area.
 - In multiple-point and boundary modes, a first arc or length segment continues in the direction the last drawn line or arc ended.
+- The default chord direction of an arc in an area uses the drawing's angle format ([`AUNITS`](AUNITS-System-Variable), [`AUPREC`](AUPREC-System-Variable)).
 
 ## Related
 

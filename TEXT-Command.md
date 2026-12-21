@@ -5,7 +5,7 @@ Creates single-line text; each line you type becomes a separate text object.
 | | |
 |---|---|
 | **Command** | `TEXT` |
-| **Aliases** | `DT` |
+| **Aliases** | `-TEXT` · `DT` |
 | **Ribbon** | Draw tab › Annotation panel; Annotate tab › Text panel |
 | **Web app** | Available |
 | **Since** | 0.1.0 |
@@ -30,6 +30,8 @@ Creates single-line text; each line you type becomes a separate text object.
 - Pressing Enter at the first prompt (without picking a point) continues one line below the last line you wrote in this drawing.
 - The rotation you type is remembered for the next `TEXT`.
 - With an annotative text style, the height prompt asks for the paper text height.
+- The default height and rotation in angle brackets use the drawing's units: the height uses the length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)), and the rotation uses the angle format ([`AUNITS`](AUNITS-System-Variable), [`AUPREC`](AUPREC-System-Variable)) from [`ANGBASE`](ANGBASE-System-Variable).
+- The height in the settings line, and the style list, use the same formats.
 
 ## Related
 

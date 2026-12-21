@@ -4,7 +4,7 @@ Puts a wipeout mask behind selected text so lines under the text are hidden, or 
 
 | | |
 |---|---|
-| **Command** | `TEXTMASK` |
+| **Command** | `TEXTMASK` · `-TEXTMASK` |
 | **Web app** | Available |
 | **Since** | 0.7.0 |
 

@@ -1,0 +1,32 @@
+# VIEWSECTION (Command)
+
+Cuts a full section through a drawing view along a line and places the hatched section view.
+
+| | |
+|---|---|
+| **Command** | `VIEWSECTION` |
+| **Ribbon** | Model tab › Drawing Views panel |
+| **Web app** | Available |
+| **Since** | 2026.52 |
+
+## Usage
+1. Select the parent view (or select it first).
+2. Pick the start and the end point of the cutting line on the view (object snaps work on the view's edges).
+3. `Specify location of section view`: move to the side the section should go and click. The view stays in projection with its parent.
+
+## Result
+- A section view of the solids beyond the cutting plane, its cut faces hatched ANSI31 (about 3 mm between lines on paper) and labelled **SECTION A-A** with its scale.
+- On the parent view: the cutting line with thick ends, arrows that point the way the section looks, and the letter at each end.
+- Letters are handed out A, B, C, … (I, O, Q, S, X and Z are skipped).
+
+## Notes
+- The section has the scale and the projection type of its parent. Hidden lines are not shown in a section.
+- The cutting line may run at any angle; the section then looks square to it.
+- VIEWUPDATE draws the section, its hatch and its cutting line again after the model changes.
+
+## Related
+
+[`VIEWBASE`](VIEWBASE-Command) · [`VIEWPROJ`](VIEWPROJ-Command) · [`VIEWDETAIL`](VIEWDETAIL-Command) · [`VIEWUPDATE`](VIEWUPDATE-Command) · [`SECTIONPLANE`](SECTIONPLANE-Command)
+
+---
+[Command Reference](Command-Reference) · [System Variables](System-Variables)

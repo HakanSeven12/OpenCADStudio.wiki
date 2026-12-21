@@ -4,7 +4,7 @@ Removes unused blocks, layers, linetypes and styles, empty groups, zero-length g
 
 | | |
 |---|---|
-| **Command** | `-PURGE` |
+| **Command** | `PURGE` · `-PURGE` |
 | **Aliases** | `PU` |
 | **Ribbon** | Manage tab › Cleanup panel |
 | **Web app** | Available |

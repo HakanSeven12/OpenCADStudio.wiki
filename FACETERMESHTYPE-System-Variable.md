@@ -18,7 +18,7 @@ Sets the kind of faces MESHSMOOTH makes from solids, surfaces and regions.
 
 ## Related
 
-`MESHSMOOTH` · `MESHOPTIONS`
+[`MESHSMOOTH`](MESHSMOOTH-Command) · [`MESHOPTIONS`](MESHOPTIONS-Command)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

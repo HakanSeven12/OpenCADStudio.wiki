@@ -1,6 +1,6 @@
 # CENTERDISASSOCIATE (Command)
 
-<img src="images/icons/line.svg" width="32" alt="">
+<img src="images/icons/centerline.svg" width="32" alt="">
 
 Detaches center marks and centerlines from the objects they were created on, so they no longer follow them.
 

@@ -19,7 +19,7 @@ Converts POINT objects into COGO points, asking a description for each.
 
 ## Related
 
-`CREATEPOINTS` · [`CREATEBLOCKSFROMPOINTS`](CREATEBLOCKSFROMPOINTS-Command)
+[`CREATEPOINTS`](CREATEPOINTS-Command) · [`CREATEBLOCKSFROMPOINTS`](CREATEBLOCKSFROMPOINTS-Command)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

@@ -13,7 +13,7 @@ Copies the selected objects around a center point, as an associative array or as
 1. Select objects and press Enter, or select them before you start the command.
 2. Specify center point.
 3. Enter item count. Press Enter to keep the value shown in angle brackets.
-4. Enter the total angle in degrees.
+4. Enter the total angle, in the drawing's angle unit ([`AUNITS`](AUNITS-System-Variable)).
 
 A preview of the copies follows the cursor and each value you enter. The array is created after the angle.
 
@@ -29,6 +29,7 @@ A preview of the copies follows the cursor and each value you enter. The array i
 - An associative array is one object. Select it to change the item count, angle and radius with its grips or in the Properties palette, and use [`ARRAYEDIT`](ARRAYEDIT-Command) to edit its source objects or single items.
 - When the UCS is rotated, separate copies are made even if Associative is on.
 - One array can hold at most 100,000 items.
+- The default fill angle in angle brackets uses the drawing's angle format ([`AUNITS`](AUNITS-System-Variable), [`AUPREC`](AUPREC-System-Variable)).
 
 ## Related
 

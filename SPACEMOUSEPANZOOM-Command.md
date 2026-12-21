@@ -1,6 +1,6 @@
 # SPACEMOUSEPANZOOM (Command)
 
-Sets the 3D mouse to pan and zoom.
+Sets the 3D mouse to 2D with zoom.
 
 | | |
 |---|---|
@@ -8,10 +8,10 @@ Sets the 3D mouse to pan and zoom.
 | **Web app** | Not available in the web app. |
 | **Since** | 2026.41 |
 
-`SPACEMOUSEPANZOOM` sets the 3D mouse navigation mode to **Pan and zoom**. Push or tilt the cap to pan; lift or press it to zoom. Twist is ignored and rotation stays fixed.
+`SPACEMOUSEPANZOOM` sets the 3D mouse to **2D** and turns **Zoom with lift and press in 2D** on. Push or tilt the cap to pan; lift or press it to zoom. Twist is ignored and rotation stays fixed.
 
 ## Notes
-- 3D mouse input works only in the Windows desktop app. You can also pick the mode in [`SPACEMOUSE`](SPACEMOUSE-Command).
+- 3D mouse input works in the Windows, macOS and Linux desktop apps. You can also pick the mode in [`SPACEMOUSE`](SPACEMOUSE-Command).
 
 ## Related
 

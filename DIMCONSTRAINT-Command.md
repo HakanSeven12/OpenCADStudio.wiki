@@ -28,6 +28,9 @@ Asks for a dimensional constraint type and then runs the matching constraint com
 | **Form** (`F`) | Runs [`DCFORM`](DCFORM-Command) to choose between annotational and dynamic constraints. |
 | **Convert** (`C`) | Runs [`DCCONVERT`](DCCONVERT-Command) to turn existing dimensions into dimensional constraints. |
 
+## Notes
+- A distance typed for a constraint takes unit names and arithmetic (`2m+45cm`); a parameter name or an expression of names still works; see [Typing numbers](Precision-Drawing#typing-numbers).
+
 ## Related
 
 [`DCLINEAR`](DCLINEAR-Command) · [`DCHORIZONTAL`](DCHORIZONTAL-Command) · [`DCVERTICAL`](DCVERTICAL-Command) · [`DCALIGNED`](DCALIGNED-Command) · [`DCANGULAR`](DCANGULAR-Command) · [`DCRADIUS`](DCRADIUS-Command) · [`DCDIAMETER`](DCDIAMETER-Command) · [`DCFORM`](DCFORM-Command) · [`DCCONVERT`](DCCONVERT-Command)

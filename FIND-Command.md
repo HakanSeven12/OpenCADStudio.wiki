@@ -5,7 +5,7 @@ Opens the Find and Replace dialog to search for text in the drawing and replace 
 | | |
 |---|---|
 | **Command** | `FIND` |
-| **Shortcut** | Ctrl+F · Ctrl+H |
+| **Shortcut** | Ctrl+F |
 | **Web app** | Available |
 | **Since** | 0.1.3 |
 
@@ -20,7 +20,7 @@ Opens the Find and Replace dialog to search for text in the drawing and replace 
 - The search is not case-sensitive.
 - It looks in single-line text, multiline text, attribute definitions, and the attribute values of block references. Text inside blocks is found too.
 - Matches in the current space come first.
-- The result list shows each match's type, layer and text. Click a row to zoom to it.
+- The result list shows each match's type, layer and text. Click a row to zoom to it. After a click on a row, the Up and Down arrow keys move through the list and zoom to each match, until you type in a field.
 - Text on locked layers is not replaced.
 - Each replace can be undone with one undo.
 

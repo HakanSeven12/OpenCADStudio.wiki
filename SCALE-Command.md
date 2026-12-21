@@ -26,10 +26,11 @@ Enlarges or reduces selected objects about a base point by a scale factor or by 
 ## Notes
 - The objects are scaled equally in every direction.
 - The last factor you used is offered as the default the next time.
+- The scale factor in angle brackets is a decimal number at the drawing's [`LUPREC`](LUPREC-System-Variable). The reference length uses the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)).
 
 ## Related
 
-[`ROTATE`](ROTATE-Command) · [`MOVE`](MOVE-Command) · [`STRETCH`](STRETCH-Command) · [`SCALETEXT`](SCALETEXT-Command)
+[`ROTATE`](ROTATE-Command) · [`MOVE`](MOVE-Command) · [`STRETCH`](STRETCH-Command) · [`SCALETEXT`](SCALETEXT-Command) · [`MOCORO`](MOCORO-Command)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

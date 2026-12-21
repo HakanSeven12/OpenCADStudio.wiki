@@ -26,6 +26,7 @@ Gathers several block multileaders into one group with a single leader, in a row
 - Only multileaders whose content is a block can be selected.
 - The layout carries over to the next run.
 - Multileaders on locked layers are skipped.
+- The default wrap width in angle brackets uses the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)).
 
 ## Related
 

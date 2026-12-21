@@ -27,6 +27,7 @@ Creates a series of dimensions that all start from the same first extension line
 - The spacing between the dimension lines comes from the dimension style's dimension line spacing.
 - [`DIMCONTINUEMODE`](DIMCONTINUEMODE-System-Variable) decides whether the new dimensions use the current dimension style (0) or the style of the base dimension (1).
 - [`DIM`](DIM-Command) offers the same series through its **Baseline** option, with an extra **Offset** option to change the spacing.
+- The default offset distance in angle brackets uses the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)).
 
 ## Related
 

@@ -41,6 +41,7 @@ Inserts a block into the drawing from the Blocks palette.
 ## Notes
 - When a block has more than one possible insertion point, the prompt says so and Ctrl cycles through them.
 - Scale factors must be nonzero.
+- A typed scale takes arithmetic (`=1/50`) but no unit names; see [Typing numbers](Precision-Drawing#typing-numbers).
 
 ## Related
 

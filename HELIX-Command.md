@@ -32,6 +32,7 @@ Creates a 3D helix, or a flat spiral when the height is zero.
 - The base and top radius cannot both be zero.
 - Without **Axis endpoint**, the helix rises along the Z axis of the current UCS.
 - The base radius, height, turns and twist you use become the defaults for the next helix.
+- The defaults in angle brackets use the drawing's units: the radii, diameters and heights use the length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)), and the number of turns is a decimal number with [`LUPREC`](LUPREC-System-Variable) places.
 
 ## Related
 

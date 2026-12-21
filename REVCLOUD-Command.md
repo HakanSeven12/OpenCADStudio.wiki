@@ -41,6 +41,7 @@ Draws a revision cloud along a rectangle, a polygon or a freehand path, turns an
 - The type you pick last (Rectangular, Polygonal or Freehand) is used the next time.
 - The settings `REVCLOUDCREATEMODE`, `REVCLOUDARCVARIANCE`, `REVCLOUDGRIPS` and `REVCLOUDAPPROXARCLEN` can also be typed at the command line.
 - Clouds are drawn on the current working plane.
+- The default arc length in angle brackets, and the minimum and maximum arc lengths in the settings line, use the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)).
 
 ## Related
 

@@ -13,7 +13,7 @@ The accepted range is 0 to 4.
 
 ## Related
 
-`MESHSMOOTH` · `MESHOPTIONS`
+[`MESHSMOOTH`](MESHSMOOTH-Command) · [`MESHOPTIONS`](MESHOPTIONS-Command)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

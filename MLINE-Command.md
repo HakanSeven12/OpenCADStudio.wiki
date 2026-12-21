@@ -33,6 +33,7 @@ While adding points:
 ## Notes
 - The defaults come from the drawing's current multiline style, scale and justification (`CMLSTYLE`, `CMLSCALE`, `CMLJUST`).
 - Edit crossings, corners and vertices afterwards with [`MLEDIT`](MLEDIT-Command). Manage styles with [`MLSTYLE`](MLSTYLE-Command).
+- The default scale in angle brackets is a decimal number with [`LUPREC`](LUPREC-System-Variable) places.
 
 ## Related
 

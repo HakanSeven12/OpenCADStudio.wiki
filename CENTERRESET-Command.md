@@ -1,6 +1,6 @@
 # CENTERRESET (Command)
 
-<img src="images/icons/line.svg" width="32" alt="">
+<img src="images/icons/centerline.svg" width="32" alt="">
 
 Resets center marks and centerlines to the current center settings, undoing length changes made with grips.
 

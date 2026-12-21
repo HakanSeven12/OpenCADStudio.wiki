@@ -20,7 +20,7 @@ Creates a radius dimension for a circle or an arc.
 |---|---|
 | **MText** (`M`) | Opens the text editor so you can replace or add to the measured text. `<>` stands for the measured value. |
 | **Text** (`T`) | Asks for the dimension text on the command line. Leave it blank to use the measured value. |
-| **Angle** (`A`) | Asks for the angle of the dimension text in degrees. |
+| **Angle** (`A`) | Asks for the angle of the dimension text, in the drawing's angle unit ([`AUNITS`](AUNITS-System-Variable)). |
 
 ## Notes
 - The dimension uses the current dimension style.

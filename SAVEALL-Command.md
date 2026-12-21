@@ -20,7 +20,7 @@ Saves every open drawing that already has a file, without closing any of them.
 
 ## Related
 
-[`SAVE`](SAVE-Command) · [`SAVEAS`](SAVEAS-Command) · `CLOSEALL`
+[`SAVE`](SAVE-Command) · [`SAVEAS`](SAVEAS-Command) · [`CLOSEALL`](CLOSEALL-Command)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

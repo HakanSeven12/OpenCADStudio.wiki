@@ -1,7 +1,5 @@
 # BSAVE (Command)
 
-<img src="images/icons/mt_ok.svg" width="32" alt="">
-
 Saves the changes to the block that is open in the Block Editor.
 
 | | |

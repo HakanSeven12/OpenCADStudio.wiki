@@ -25,6 +25,7 @@ Rounds the edges of a 3D solid with a fillet of a set radius.
 ## Notes
 - If you select a solid edge first, the command starts with that edge.
 - The whole fillet is one undo step.
+- The default radius in angle brackets uses the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)). An architectural drawing shows `<1'-6">` where a decimal drawing shows `<18.0000>`.
 
 ## Related
 

@@ -19,7 +19,7 @@ The Auto Trim button on the Surface tab switches it.
 
 ## Related
 
-`PROJECTGEOMETRY` · `SURFTRIM`
+[`PROJECTGEOMETRY`](PROJECTGEOMETRY-Command) · [`SURFTRIM`](SURFTRIM-Command)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

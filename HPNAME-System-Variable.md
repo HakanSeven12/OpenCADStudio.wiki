@@ -19,7 +19,7 @@ The name of a pattern in the pattern file, for example `ANSI31` or `SOLID`. Type
 
 ## Related
 
-[`HATCH`](HATCH-Command) · [`HPGAPTOL`](HPGAPTOL-System-Variable) · [`HPASSOC`](HPASSOC-System-Variable)
+[`HATCH`](HATCH-Command) · [`HPSCALE`](HPSCALE-System-Variable) · [`HPANG`](HPANG-System-Variable) · [`HPGAPTOL`](HPGAPTOL-System-Variable) · [`HPASSOC`](HPASSOC-System-Variable)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

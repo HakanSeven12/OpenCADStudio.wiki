@@ -20,7 +20,7 @@ Creates COGO points at the corridor's stations for the point codes you choose, i
 
 ## Related
 
-`CREATECORRIDOR` · [`CREATEPOINTGROUP`](CREATEPOINTGROUP-Command)
+[`CREATECORRIDOR`](CREATECORRIDOR-Command) · [`CREATEPOINTGROUP`](CREATEPOINTGROUP-Command)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

@@ -11,7 +11,7 @@ Opens the Plugin Manager, where you install, enable, disable, update and remove 
 ## Usage
 1. Start `PLUGINMANAGER`. The Plugin Manager opens.
 2. Use the search box to find a plugin.
-3. Select a plugin to read its description.
+3. Select a plugin to read its description. After a click on a plugin, the Up and Down arrow keys move through the plugins shown, until you type in a field.
 4. Use the buttons on a plugin card to act on it.
 
 ## Options

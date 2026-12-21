@@ -9,7 +9,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`ANGDIR`](ANGDIR-System-Variable) | 0 (Counterclockwise) | Sets whether positive angles run counterclockwise or clockwise. |
 | [`ANNOALLVISIBLE`](ANNOALLVISIBLE-System-Variable) | 1 (On) in model space; 0 (Off) in a paper layout | Shows or hides annotative objects that do not support the current annotation scale. |
 | [`ANNOAUTOSCALE`](ANNOAUTOSCALE-System-Variable) | -4 (Off; mode 4 is remembered) | Adds a newly set annotation scale to existing annotative objects, and selects which objects get it. |
-| [`ANNOMONITOR`](ANNOMONITOR-System-Variable) | — | — |
+| [`ANNOMONITOR`](ANNOMONITOR-System-Variable) | -2 (No badge) | Marks dimensions whose association to the drawing no longer resolves. |
 | [`APERTURE`](APERTURE-System-Variable) | 25 (pixels) | Sets how close, in screen pixels, the cursor must be to a point for object snap to catch it. |
 | [`APSTATE`](APSTATE-System-Variable) | 0 (Not shown) | Tells whether the Block Authoring Palettes are shown. |
 | [`ATTDIA`](ATTDIA-System-Variable) | 1 (Dialog) | Sets whether inserting a block asks for attribute values in a dialog or on the command line. |
@@ -21,6 +21,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`ATTREQ`](ATTREQ-System-Variable) | 1 (Ask) | Sets whether inserting a block asks for attribute values. |
 | [`AUNITS`](AUNITS-System-Variable) | 0 (Decimal degrees) | Sets the format used to show and read angles. |
 | [`AUPREC`](AUPREC-System-Variable) | 0 | Sets how many decimal places angles are shown with. |
+| [`AUTOCOMPLETEMODE`](AUTOCOMPLETEMODE-System-Variable) | 5 (On) | Turns the list of matching commands under the command line on or off. |
 | [`BACKGROUNDPLOT`](BACKGROUNDPLOT-System-Variable) | 1 (Single plots in the background) | Sets whether plots run in the background while you keep working. |
 | [`BACTIONBARMODE`](BACTIONBARMODE-System-Variable) | 1 (Action bars) | Sets whether the Block Editor shows actions in action bars. |
 | [`BACTIONCOLOR`](BACTIONCOLOR-System-Variable) | 7 | Sets the color of actions in the Block Editor. |
@@ -44,12 +45,13 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`BVMODE`](BVMODE-System-Variable) | 0 (Hide) | Sets how the Block Editor shows objects that are hidden in the current visibility state. |
 | [`CAMERADISPLAY`](CAMERADISPLAY-System-Variable) | 0 (Hidden) | Shows or hides camera glyphs in the drawing. |
 | [`CANNOSCALE`](CANNOSCALE-System-Variable) | 1:1 | Sets the current annotation scale, which sizes annotative objects. |
-| [`CANNOSCALEVALUE`](CANNOSCALEVALUE-System-Variable) | — | — |
+| [`CANNOSCALEVALUE`](CANNOSCALEVALUE-System-Variable) | 1 | Gives the value of the current annotation scale (read only). |
 | [`CCONSTRAINTFORM`](CCONSTRAINTFORM-System-Variable) | 0 (Dynamic) | Sets whether new dimensional constraints are dynamic or annotational. |
 | [`CDIMSTY`](CDIMSTY-System-Variable) | Standard | Sets the current dimension style, used by new dimensions. |
 | [`CECOLOR`](CECOLOR-System-Variable) | ByLayer | Sets the color that new objects get. |
 | [`CELTSCALE`](CELTSCALE-System-Variable) | 1.0 | Sets the linetype scale that new objects get. |
 | [`CELTYPE`](CELTYPE-System-Variable) | ByLayer | Shows the linetype that new objects get. |
+| [`CELWEIGHT`](CELWEIGHT-System-Variable) | -1 | Sets the lineweight that new objects get. |
 | [`CENTERCROSSGAP`](CENTERCROSSGAP-System-Variable) | 0.05x | Sets the gap between the center cross and the extension lines of new center marks. |
 | [`CENTERCROSSSIZE`](CENTERCROSSSIZE-System-Variable) | 0.1x | Sets the size of the center cross of new center marks. |
 | [`CENTEREXE`](CENTEREXE-System-Variable) | 0.12 in imperial drawings; 3.5 in metric drawings | Sets how far new center lines and the extension lines of new center marks reach past the geometry. |
@@ -61,6 +63,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`CETRANSPARENCY`](CETRANSPARENCY-System-Variable) | ByLayer | Sets the transparency that new objects get. |
 | [`CLAYER`](CLAYER-System-Variable) | 0 | Sets the current layer, the layer that new objects are placed on. |
 | [`CLIPROMPTLINES`](CLIPROMPTLINES-System-Variable) | 3 | Sets how many temporary prompt lines of the running command are shown above the command line. |
+| [`CMDDESCRIPTIONS`](CMDDESCRIPTIONS-System-Variable) | 1 (On) | Shows or hides the description beside each command in the list under the command line. |
 | [`CMLJUST`](CMLJUST-System-Variable) | 0 (Top) | Sets the justification that new multilines are drawn with. |
 | [`CMLSCALE`](CMLSCALE-System-Variable) | 1.0 | Sets the scale that new multilines are drawn with. |
 | [`CMLSTYLE`](CMLSTYLE-System-Variable) | Standard | Shows the multiline style that new multilines use. |
@@ -83,15 +86,87 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`CTABLESTYLE`](CTABLESTYLE-System-Variable) | Standard | Sets the table style that new tables use. |
 | [`CURSORSIZE`](CURSORSIZE-System-Variable) | 5 | Sets the length of the crosshair arms. |
 | [`CURSORTYPE`](CURSORTYPE-System-Variable) | 0 (Crosshair) | Sets the cursor shown over the drawing area. |
+| [`CVPORT`](CVPORT-System-Variable) | 2 (the Model tab with one viewport) | Names the current viewport by its number and makes another viewport current. |
 | [`DELOBJ`](DELOBJ-System-Variable) | 1 | Controls whether the source objects are deleted when you create solids or surfaces from them. |
 | [`DGNFRAME`](DGNFRAME-System-Variable) | 0 (Hidden) | Controls whether the frame of attached DGN underlays is shown and plotted. |
 | [`DGNIMPORTMODE`](DGNIMPORTMODE-System-Variable) | 0 (New drawing) | Sets where DGN import puts the imported content. |
 | [`DGNOSNAP`](DGNOSNAP-System-Variable) | 1 (On) | Controls whether object snaps find the geometry inside attached DGN underlays. |
+| [`DIMADEC`](DIMADEC-System-Variable) | The current dimension style's value | Sets the number of decimal places of angular dimensions. |
+| [`DIMALT`](DIMALT-System-Variable) | The current dimension style's value | Shows alternate units beside the primary measurement. |
+| [`DIMALTD`](DIMALTD-System-Variable) | The current dimension style's value | Sets the number of decimal places of alternate units. |
+| [`DIMALTF`](DIMALTF-System-Variable) | The current dimension style's value | Sets the factor that turns measurements into alternate units. |
+| [`DIMALTMZF`](DIMALTMZF-System-Variable) | The current dimension style's value | Sets the factor for alternate-unit values below one unit, shown in sub-units. |
+| [`DIMALTMZS`](DIMALTMZS-System-Variable) | The current dimension style's value | Sets the suffix of alternate-unit values shown in sub-units. |
+| [`DIMALTRND`](DIMALTRND-System-Variable) | The current dimension style's value | Rounds alternate-unit values to this increment; 0 does not round. |
+| [`DIMALTTD`](DIMALTTD-System-Variable) | The current dimension style's value | Sets the number of decimal places of alternate-unit tolerances. |
+| [`DIMALTTZ`](DIMALTTZ-System-Variable) | The current dimension style's value | Sets which zeros of alternate-unit tolerances are left out. |
+| [`DIMALTU`](DIMALTU-System-Variable) | The current dimension style's value | Sets the unit format of alternate units (scientific, decimal, engineering, architectural, fractional, ...). |
+| [`DIMALTZ`](DIMALTZ-System-Variable) | The current dimension style's value | Sets which zeros of alternate-unit values are left out. |
+| [`DIMAPOST`](DIMAPOST-System-Variable) | The current dimension style's value | Sets the text written before and after alternate-unit measurements; [] stands for the value. |
+| [`DIMARCSYM`](DIMARCSYM-System-Variable) | The current dimension style's value | Sets where the arc symbol of arc length dimensions goes: 0 before the text, 1 above it, 2 none. |
 | [`DIMASO`](DIMASO-System-Variable) | 1 (On) | Older switch for associative dimensions, kept for file compatibility. |
 | [`DIMASSOC`](DIMASSOC-System-Variable) | 2 (Associative) | Controls whether new dimensions are associative, plain dimension objects, or exploded into separate pieces. |
+| [`DIMASZ`](DIMASZ-System-Variable) | The current dimension style's value | Sets the size of dimension arrowheads. |
+| [`DIMATFIT`](DIMATFIT-System-Variable) | The current dimension style's value | Sets what moves outside the extension lines when text and arrowheads do not both fit between them. |
+| [`DIMAUNIT`](DIMAUNIT-System-Variable) | The current dimension style's value | Sets the unit format of angular dimensions (degrees, degrees-minutes-seconds, grads, radians). |
+| [`DIMAZIN`](DIMAZIN-System-Variable) | The current dimension style's value | Sets which zeros of angular values are left out. |
+| [`DIMCEN`](DIMCEN-System-Variable) | The current dimension style's value | Sets the centre mark of radius and diameter dimensions: its size, with centre lines when negative, none when 0. |
+| [`DIMCLRD`](DIMCLRD-System-Variable) | The current dimension style's value | Sets the colour of dimension lines and arrowheads, as a colour index. |
+| [`DIMCLRE`](DIMCLRE-System-Variable) | The current dimension style's value | Sets the colour of extension lines, as a colour index. |
+| [`DIMCLRT`](DIMCLRT-System-Variable) | The current dimension style's value | Sets the colour of dimension text, as a colour index. |
 | [`DIMCONTINUEMODE`](DIMCONTINUEMODE-System-Variable) | 1 (On) | Controls whether continued and baseline dimensions take the layer and dimension style of the dimension they start from. |
+| [`DIMDEC`](DIMDEC-System-Variable) | The current dimension style's value | Sets the number of decimal places of primary units. |
+| [`DIMDLE`](DIMDLE-System-Variable) | The current dimension style's value | Sets how far the dimension line runs past the extension lines when ticks replace arrowheads. |
+| [`DIMDLI`](DIMDLI-System-Variable) | The current dimension style's value | Sets the spacing between the dimension lines of baseline dimensions. |
+| [`DIMDSEP`](DIMDSEP-System-Variable) | The current dimension style's value | Sets the decimal separator of decimal values, as a character code (46 is a full stop, 44 a comma). |
+| [`DIMEXE`](DIMEXE-System-Variable) | The current dimension style's value | Sets how far extension lines run past the dimension line. |
+| [`DIMEXO`](DIMEXO-System-Variable) | The current dimension style's value | Sets how far extension lines start from the points they measure. |
+| [`DIMFRAC`](DIMFRAC-System-Variable) | The current dimension style's value | Sets how fractions are written: stacked horizontally, stacked diagonally, or not stacked. |
+| [`DIMFXL`](DIMFXL-System-Variable) | The current dimension style's value | Sets the length of extension lines when fixed-length extension lines are on (DIMFXLON). |
+| [`DIMFXLON`](DIMFXLON-System-Variable) | The current dimension style's value | Draws extension lines at the fixed length DIMFXL. |
+| [`DIMGAP`](DIMGAP-System-Variable) | The current dimension style's value | Sets the gap between the dimension text and the dimension line. |
+| [`DIMJOGANG`](DIMJOGANG-System-Variable) | The current dimension style's value | Sets the angle of the jog in jogged radius dimensions. |
+| [`DIMJUST`](DIMJUST-System-Variable) | The current dimension style's value | Sets where text sits along the dimension line (centred, at either extension line, or above one). |
 | [`DIMLAYER`](DIMLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new dimensions are placed on. |
+| [`DIMLFAC`](DIMLFAC-System-Variable) | The current dimension style's value | Sets the factor applied to linear measurements before they are shown. |
+| [`DIMLIM`](DIMLIM-System-Variable) | The current dimension style's value | Shows measurements as an upper and a lower limit. |
+| [`DIMLUNIT`](DIMLUNIT-System-Variable) | The current dimension style's value | Sets the unit format of linear dimensions (scientific, decimal, engineering, architectural, fractional, ...). |
+| [`DIMLWD`](DIMLWD-System-Variable) | The current dimension style's value | Sets the lineweight of dimension lines. |
+| [`DIMLWE`](DIMLWE-System-Variable) | The current dimension style's value | Sets the lineweight of extension lines. |
+| [`DIMMZF`](DIMMZF-System-Variable) | The current dimension style's value | Sets the factor for primary values below one unit, shown in sub-units. |
+| [`DIMMZS`](DIMMZS-System-Variable) | The current dimension style's value | Sets the suffix of primary values shown in sub-units. |
+| [`DIMPOST`](DIMPOST-System-Variable) | The current dimension style's value | Sets the text written before and after primary measurements; <> stands for the value. |
+| [`DIMRND`](DIMRND-System-Variable) | The current dimension style's value | Rounds measured distances to this increment; 0 does not round. |
+| [`DIMSAH`](DIMSAH-System-Variable) | The current dimension style's value | Uses separate arrowhead blocks for the two ends of the dimension line. |
+| [`DIMSCALE`](DIMSCALE-System-Variable) | The current dimension style's value | Scales every size of new dimensions (arrowheads, text, gaps and offsets) by one factor. |
+| [`DIMSD1`](DIMSD1-System-Variable) | The current dimension style's value | Leaves out the first half of the dimension line. |
+| [`DIMSD2`](DIMSD2-System-Variable) | The current dimension style's value | Leaves out the second half of the dimension line. |
+| [`DIMSE1`](DIMSE1-System-Variable) | The current dimension style's value | Leaves out the first extension line. |
+| [`DIMSE2`](DIMSE2-System-Variable) | The current dimension style's value | Leaves out the second extension line. |
 | [`DIMSHO`](DIMSHO-System-Variable) | 1 (On) | Controls whether dimensions update while you drag them. |
+| [`DIMSOXD`](DIMSOXD-System-Variable) | The current dimension style's value | Leaves out the dimension line outside the extension lines. |
+| [`DIMTAD`](DIMTAD-System-Variable) | The current dimension style's value | Sets where text sits vertically against the dimension line (centred, above, outside, ...). |
+| [`DIMTALN`](DIMTALN-System-Variable) | The current dimension style's value | Sets how stacked tolerance values line up: by their operators or by their decimal separators. |
+| [`DIMTDEC`](DIMTDEC-System-Variable) | The current dimension style's value | Sets the number of decimal places of tolerance values. |
+| [`DIMTFAC`](DIMTFAC-System-Variable) | The current dimension style's value | Sets the height of tolerance and fraction text relative to the dimension text. |
+| [`DIMTFILL`](DIMTFILL-System-Variable) | The current dimension style's value | Sets the background of dimension text: 0 none, 1 the drawing background, 2 the colour DIMTFILLCLR. |
+| [`DIMTFILLCLR`](DIMTFILLCLR-System-Variable) | The current dimension style's value | Sets the colour behind dimension text when DIMTFILL is 2, as a colour index. |
+| [`DIMTIH`](DIMTIH-System-Variable) | The current dimension style's value | Keeps text between the extension lines horizontal. |
+| [`DIMTIX`](DIMTIX-System-Variable) | The current dimension style's value | Places text between the extension lines even when it does not fit. |
+| [`DIMTM`](DIMTM-System-Variable) | The current dimension style's value | Sets the lower (minus) tolerance shown when tolerances are on. |
+| [`DIMTMOVE`](DIMTMOVE-System-Variable) | The current dimension style's value | Sets what happens when text is moved: the dimension line follows, a leader is added, or the text moves alone. |
+| [`DIMTOFL`](DIMTOFL-System-Variable) | The current dimension style's value | Draws the dimension line between the extension lines even when the text is outside them. |
+| [`DIMTOH`](DIMTOH-System-Variable) | The current dimension style's value | Keeps text outside the extension lines horizontal. |
+| [`DIMTOL`](DIMTOL-System-Variable) | The current dimension style's value | Turns tolerances on new dimensions on or off. |
+| [`DIMTOLJ`](DIMTOLJ-System-Variable) | The current dimension style's value | Sets the vertical alignment of tolerance values against the measurement (bottom, middle, top). |
+| [`DIMTP`](DIMTP-System-Variable) | The current dimension style's value | Sets the upper (plus) tolerance shown when tolerances are on. |
+| [`DIMTSZ`](DIMTSZ-System-Variable) | The current dimension style's value | Sets the size of the oblique ticks drawn instead of arrowheads; 0 draws arrowheads. |
+| [`DIMTVP`](DIMTVP-System-Variable) | The current dimension style's value | Sets how far text sits above or below the dimension line when DIMTAD is 0. |
+| [`DIMTXT`](DIMTXT-System-Variable) | The current dimension style's value | Sets the height of dimension text. |
+| [`DIMTXTDIRECTION`](DIMTXTDIRECTION-System-Variable) | The current dimension style's value | Sets the reading direction of dimension text: 0 left to right, 1 right to left. |
+| [`DIMTZIN`](DIMTZIN-System-Variable) | The current dimension style's value | Sets which zeros of tolerance values are left out. |
+| [`DIMUPT`](DIMUPT-System-Variable) | The current dimension style's value | Lets the pick that places the dimension line place the text as well. |
+| [`DIMZIN`](DIMZIN-System-Variable) | The current dimension style's value | Sets which zeros of primary values are left out (leading, trailing, zero feet or inches). |
 | [`DISPSILH`](DISPSILH-System-Variable) | 1 (On) | Controls whether silhouette edges of 3D solids are shown in wireframe and edge display modes. |
 | [`DIVMESHBOXHEIGHT`](DIVMESHBOXHEIGHT-System-Variable) | 3 | Sets the number of divisions along the height of a mesh box. |
 | [`DIVMESHBOXLENGTH`](DIVMESHBOXLENGTH-System-Variable) | 3 | Sets the number of divisions along the length of a mesh box. |
@@ -121,9 +196,10 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`DXEVAL`](DXEVAL-System-Variable) | 12 (Plot and Publish) | Controls when data extraction tables are checked against the drawing, and whether outdated tables are updated without asking. |
 | [`DYNCONSTRAINTDISPLAY`](DYNCONSTRAINTDISPLAY-System-Variable) | 1 (On) | Controls whether dynamic dimensional constraints are shown. |
 | [`DYNMODE`](DYNMODE-System-Variable) | 3 (On) | Turns Dynamic Input on or off. |
-| [`DYNPICOORDS`](DYNPICOORDS-System-Variable) | — | — |
-| [`DYNPIFORMAT`](DYNPIFORMAT-System-Variable) | — | — |
-| [`DYNPIVIS`](DYNPIVIS-System-Variable) | — | — |
+| [`DYNPICOORDS`](DYNPICOORDS-System-Variable) | 0 (Relative) | Sets whether a typed second point is relative to the last point or absolute. |
+| [`DYNPIFORMAT`](DYNPIFORMAT-System-Variable) | 0 (Polar) | Sets whether a typed second point is polar or Cartesian. |
+| [`DYNPIVIS`](DYNPIVIS-System-Variable) | 1 (When a point is asked for) | Sets when Dynamic Input shows its pointer input box. |
+| [`DYNPROMPT`](DYNPROMPT-System-Variable) | 1 (At the crosshairs) | Sets whether Dynamic Input shows command prompts and typed input at the crosshairs. |
 | [`ELEVATION`](ELEVATION-System-Variable) | 0.0 | Sets the current elevation, the height above the current UCS plane. |
 | [`ERSTATE`](ERSTATE-System-Variable) | 0 (Closed) | Shows whether the External References palette is open. |
 | [`EXPLMODE`](EXPLMODE-System-Variable) | 1 (On) | Controls whether EXPLODE and BURST break up block references that are not scaled evenly. |
@@ -142,8 +218,10 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`FRAMES1`](FRAMES1-System-Variable) | None (it is an action) | Shows and plots the frames of images, underlays, wipeouts, clipped references and point cloud clips. |
 | [`FRAMES2`](FRAMES2-System-Variable) | None (it is an action) | Shows the frames of images, underlays, wipeouts, clipped references and point cloud clips without plotting them. |
 | [`FRAMES3`](FRAMES3-System-Variable) | None (it is a state marker) | Marks the mixed state of the Frames list, when the frame variables have different values. |
+| [`GEOMETRYCLEANUPSTATE`](GEOMETRYCLEANUPSTATE-System-Variable) | 0 (Closed) | Tells whether the Geometry Cleanup palette is open. |
+| [`GEOMETRYCLEANUPZOOMPAN`](GEOMETRYCLEANUPZOOMPAN-System-Variable) | 1 (On) | Sets whether a pick of an error in the Geometry Cleanup palette zooms to it. |
 | [`GRIDMODE`](GRIDMODE-System-Variable) | 0 (Off) | Turns the grid on or off in the current viewport. |
-| [`GRIDUNIT`](GRIDUNIT-System-Variable) | 10,10 | Sets the X and Y spacing of the grid. |
+| [`GRIDUNIT`](GRIDUNIT-System-Variable) | 10,10 | Sets the X and Y spacing of the grid in the current viewport. |
 | [`GRIPCOLOR`](GRIPCOLOR-System-Variable) | 0 (Theme color) | Sets the color of grips that are not selected. |
 | [`GRIPDYNCOLOR`](GRIPDYNCOLOR-System-Variable) | 140 | Sets the color of the custom grips of dynamic blocks. |
 | [`GRIPHOT`](GRIPHOT-System-Variable) | 0 (Theme color) | Sets the color of a selected (hot) grip. |
@@ -154,21 +232,28 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`GROUPDISPLAYMODE`](GROUPDISPLAYMODE-System-Variable) | 2 (Center grip and box) | Controls how grips are shown when a whole group is selected. |
 | [`HALOGAP`](HALOGAP-System-Variable) | 0 | Sets the gap shown where one object passes behind another in 3D views, as a percentage. |
 | [`HATCHLAYER`](HATCHLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new hatches are placed on. |
+| [`HPANG`](HPANG-System-Variable) | 0 | Sets the angle a new hatch pattern starts with. |
 | [`HPASSOC`](HPASSOC-System-Variable) | 1 (On) | Controls whether new hatches are associative and follow their boundaries. |
 | [`HPDLGMODE`](HPDLGMODE-System-Variable) | 2 | Controls whether the Hatch settings panel is shown while HATCH runs. |
 | [`HPGAPTOL`](HPGAPTOL-System-Variable) | 0 (the boundary must be closed) | Sets the largest gap a hatch boundary may bridge when you pick a point inside an area that is not fully closed. |
+| [`HPLAYER`](HPLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new hatches are placed on. |
 | [`HPNAME`](HPNAME-System-Variable) | _SOLID (solid fill) | Sets the pattern a new hatch starts with. |
+| [`HPSCALE`](HPSCALE-System-Variable) | 1.0 | Sets the scale a new hatch pattern starts with. |
 | [`HYPERLINKBASE`](HYPERLINKBASE-System-Variable) | "" (empty: the folder of the drawing itself) | Sets the base folder or address that relative hyperlinks in the drawing are resolved against. |
 | [`IMAGEFRAME`](IMAGEFRAME-System-Variable) | 1 (shown and plotted) | Controls whether the frames of raster images are shown and plotted. |
+| [`INPUTSEARCHDELAY`](INPUTSEARCHDELAY-System-Variable) | 300 (milliseconds) | Sets how long the command line waits after a key before it lists the matching commands. |
 | [`INSBASE`](INSBASE-System-Variable) | 0,0,0 | Sets the base point of the current space, used as the insertion point when this drawing is inserted into another drawing. |
 | [`INSNAME`](INSNAME-System-Variable) | "" (none) | Holds the default block name offered by the command line form of INSERT. |
 | [`INSUNITS`](INSUNITS-System-Variable) | 6 (Meters) for a new drawing; 0 (Unitless) for a file that does not store it | Sets the drawing units, used to scale blocks and drawings inserted from a drawing with other units. |
+| [`INSUNITSDEFSOURCE`](INSUNITSDEFSOURCE-System-Variable) | 0 | Sets the units of an inserted block or drawing whose own insertion units are Unitless. |
+| [`INSUNITSDEFTARGET`](INSUNITSDEFTARGET-System-Variable) | 0 | Sets the units of the current drawing, for the scale of inserted content, when its INSUNITS is 0. |
 | [`ISAVEBAK`](ISAVEBAK-System-Variable) | 1 (On) | Controls whether a backup copy (.bak) of a file is made when you save over it. |
 | [`ISOLINES`](ISOLINES-System-Variable) | 8 for a new drawing; 4 for a file that does not store it | Sets how many isolines are drawn on each curved face of 3D solids and surfaces in wireframe display. |
-| [`LAYLOCKFADECTL`](LAYLOCKFADECTL-System-Variable) | — | — |
+| [`LAYLOCKFADECTL`](LAYLOCKFADECTL-System-Variable) | 50 | Sets how much objects on locked layers fade, in percent. |
 | [`LAYOUTCREATEVIEWPORT`](LAYOUTCREATEVIEWPORT-System-Variable) | 1 (On) | Controls whether a layout gets a viewport the first time it is opened. |
 | [`LAYOUTTAB`](LAYOUTTAB-System-Variable) | 1 (tabs shown) | Shows or hides the Model and layout tabs. |
 | [`LIMCHECK`](LIMCHECK-System-Variable) | 0 (Off) | Controls whether points outside the model space drawing limits are refused. |
+| [`LINESMOOTHING`](LINESMOOTHING-System-Variable) | 1 (on) | Controls whether lines are drawn with soft edges or with sharp pixels. |
 | [`LOGFILEMODE`](LOGFILEMODE-System-Variable) | 0 (Off) | Controls whether everything the command line shows is also written to a log file. |
 | [`LOGFILEPATH`](LOGFILEPATH-System-Variable) | "" (the logs folder inside the settings folder) | Sets the folder that command line log files are written to. |
 | [`LTSCALE`](LTSCALE-System-Variable) | 1.0 | Sets the global linetype scale for all objects in the drawing. |
@@ -177,7 +262,9 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`LWDISPLAY`](LWDISPLAY-System-Variable) | 0 (Off) | Controls whether objects are drawn with their lineweights. |
 | [`MATCHMODE`](MATCHMODE-System-Variable) | 261631 (every property except the plot style) | Sets which properties MATCHPROP copies from the source object, one bit for each property. |
 | [`MAXACTVP`](MAXACTVP-System-Variable) | 64 | Sets the largest number of layout viewports that may be active at one time. |
-| [`MEASUREMODE`](MEASUREMODE-System-Variable) | — | — |
+| [`MBUTTONPAN`](MBUTTONPAN-System-Variable) | 1 (Pan) | Sets what the middle mouse button (or wheel button) does in the drawing area. |
+| [`MEASUREMENT`](MEASUREMENT-System-Variable) | 1 (Metric) for a new drawing; 0 (Imperial) for a file that does not store it | Sets whether the drawing is imperial or metric, for the sizes of hatch patterns and linetypes from the program's library. |
+| [`MEASUREMODE`](MEASUREMODE-System-Variable) | 0 | Sets whether MEASUREGEOM starts in quick measure. |
 | [`MENUBAR`](MENUBAR-System-Variable) | 0 (hidden) | Shows or hides the menu bar. |
 | [`MIRRTEXT`](MIRRTEXT-System-Variable) | 0 (Off) | Controls whether MIRROR reverses text or keeps it readable. |
 | [`MLEADERLAYER`](MLEADERLAYER-System-Variable) | . (the current layer) | Sets the layer that new multileaders are placed on. |
@@ -206,15 +293,18 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`PDMODE`](PDMODE-System-Variable) | 0 (Dot) | Sets the shape used to draw point objects. |
 | [`PDSIZE`](PDSIZE-System-Variable) | 0 (5% of the viewport height) | Sets the display size of point objects. |
 | [`PELLIPSE`](PELLIPSE-System-Variable) | 0 (True ellipse) | Sets whether the ELLIPSE command creates a true ellipse or a polyline. |
+| [`PERSPECTIVE`](PERSPECTIVE-Command) | 0 (Parallel) | Switches the current view between parallel and perspective projection. |
 | [`PICKADD`](PICKADD-System-Variable) | 2 (Add) | Sets whether clicking an object adds it to the selection or replaces the selection. |
-| [`PICKAUTO`](PICKAUTO-System-Variable) | — | — |
+| [`PICKAUTO`](PICKAUTO-System-Variable) | 5 | Sets how a press on empty space or on an object starts a selection window. |
 | [`PICKBOX`](PICKBOX-System-Variable) | 3 | Sets the size of the pick box at the cursor and how close a click must be to select an object. |
 | [`PICKDRAG`](PICKDRAG-System-Variable) | 2 | Chooses how to start and finish an automatic selection area. |
-| [`PICKFIRST`](PICKFIRST-System-Variable) | — | — |
-| [`PICKLOCKED`](PICKLOCKED-System-Variable) | — | — |
+| [`PICKFIRST`](PICKFIRST-System-Variable) | 1 (On) | Sets whether objects can be selected before a command starts. |
+| [`PICKLOCKED`](PICKLOCKED-System-Variable) | 1 (Selectable) | Sets whether objects on locked layers can be selected. |
 | [`PICKSTYLE`](PICKSTYLE-System-Variable) | 1 (Group selection on) | Sets whether picking one member of a group selects the whole group. |
+| [`PLANLOCK`](PLANLOCK-System-Variable) | 0 (Off), or the option "Open drawings with the 2D lock on" | Locks the model view to the drafting plane, so that it stays a 2D plan view. |
 | [`PLIMCHECK`](PLIMCHECK-System-Variable) | 0 (Off) | Turns limits checking on or off for the current paper space layout. |
 | [`PLINEGEN`](PLINEGEN-System-Variable) | 0 (Off) | Drawing default for how linetype patterns run around the vertices of 2D polylines. |
+| [`PLINEWID`](PLINEWID-System-Variable) | 0.0000 | Sets the default width of new polylines. |
 | [`PLOTOFFSET`](PLOTOFFSET-System-Variable) | 0 (Printable area) | Sets where the plot offset is measured from. |
 | [`PLOTROTMODE`](PLOTROTMODE-System-Variable) | 2 | Plot rotation setting kept for page setups that use it. |
 | [`PLOTTRANSPARENCYOVERRIDE`](PLOTTRANSPARENCYOVERRIDE-System-Variable) | 1 (Use the plot setting) | Sets whether object transparency is used when you plot. |
@@ -247,17 +337,19 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`REVCLOUDARCVARIANCE`](REVCLOUDARCVARIANCE-System-Variable) | ON (1) | Sets whether the arcs of a revision cloud have different lengths. |
 | [`REVCLOUDCREATEMODE`](REVCLOUDCREATEMODE-System-Variable) | 1 (Rectangular) | Sets the shape a new revision cloud starts from in REVCLOUD. |
 | [`REVCLOUDGRIPS`](REVCLOUDGRIPS-System-Variable) | 1 (On) | Controls which grips a selected revision cloud shows. |
-| [`REVCLOUDLAYER`](REVCLOUDLAYER-System-Variable) | — | — |
+| [`REVCLOUDLAYER`](REVCLOUDLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new revision clouds are placed on. |
 | [`SAVEFILEPATH`](SAVEFILEPATH-System-Variable) | "" (empty: an autosave folder inside the program's settings folder) | Sets the folder where automatic save copies are written. |
 | [`SAVETIME`](SAVETIME-System-Variable) | 10 (minutes) | Sets the automatic save interval in minutes; 0 turns automatic save off. |
+| [`SCALEPICKMODE`](SCALEPICKMODE-System-Variable) | 0 | Sets how SCALE reads a point picked at its scale factor prompt. |
 | [`SDI`](SDI-System-Variable) | 0 (Off) | Controls whether one drawing or several drawings can be open at a time. |
-| [`SELECTIONANNODISPLAY`](SELECTIONANNODISPLAY-System-Variable) | — | — |
+| [`SELECTIONANNODISPLAY`](SELECTIONANNODISPLAY-System-Variable) | 1 | Sets whether a selected annotative object shows its other scale representations. |
 | [`SELECTIONAREA`](SELECTIONAREA-System-Variable) | 1 (On) | Controls whether selection windows are filled with a see-through color. |
 | [`SELECTIONAREAOPACITY`](SELECTIONAREAOPACITY-System-Variable) | 12 (percent) | Sets how strong the fill of selection windows is. |
 | [`SELECTIONCYCLING`](SELECTIONCYCLING-System-Variable) | 0 (Off) | Controls whether clicking where objects overlap opens a list to pick from. |
 | [`SELECTIONEFFECT`](SELECTIONEFFECT-System-Variable) | 1 (On) | Sets how selected objects are highlighted. |
 | [`SELECTIONEFFECTCOLOR`](SELECTIONEFFECTCOLOR-System-Variable) | 0 (theme color) | Sets the color of the highlight on selected objects. |
 | [`SELECTIONPREVIEW`](SELECTIONPREVIEW-System-Variable) | 3 (both) | Controls when objects light up as the cursor moves over them. |
+| [`SELECTIONPREVIEWLIMIT`](SELECTIONPREVIEWLIMIT-Command) | 20000 | Sets how many objects are highlighted at most while a selection box is open. |
 | [`SELECTSIMILARMODE`](SELECTSIMILARMODE-System-Variable) | 130 (layer and name) | Sets which properties, besides the object type, SELECTSIMILAR must match. |
 | [`SETBYLAYERMODE`](SETBYLAYERMODE-System-Variable) | 255 (all) | Sets which properties SETBYLAYER resets to ByLayer. |
 | [`SHADEDGE`](SHADEDGE-System-Variable) | 3 | Stores how faces and edges are shaded; kept for file exchange. |
@@ -282,7 +374,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`SSMPOLLTIME`](SSMPOLLTIME-System-Variable) | 60 (seconds) | Sets how often, in seconds, the status of sheets in the Sheet Set Manager is checked again. |
 | [`SSMSHEETSTATUS`](SSMSHEETSTATUS-System-Variable) | 2 (check regularly) | Controls how the Sheet Set Manager checks the status of sheets, such as a missing or already open drawing. |
 | [`SSMSTATE`](SSMSTATE-System-Variable) | 0 (closed) | Shows whether the Sheet Set Manager is open. |
-| [`STATUSBAR`](STATUSBAR-System-Variable) | — | — |
+| [`STATUSBAR`](STATUSBAR-System-Variable) | 1 (Shown) | Shows or hides the status bar. |
 | [`SURFACEASSOCIATIVITY`](SURFACEASSOCIATIVITY-System-Variable) | 1 (On) | Controls whether new surfaces stay linked to the objects they were made from. |
 | [`SURFACEAUTOTRIM`](SURFACEAUTOTRIM-System-Variable) | 0 | Sets whether PROJECTGEOMETRY trims a surface with the curves it projects onto it. |
 | [`SURFACEMODELINGMODE`](SURFACEMODELINGMODE-System-Variable) | 0 | Sets whether new surfaces are procedural or NURBS surfaces. |
@@ -291,7 +383,7 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`SURFTYPE`](SURFTYPE-System-Variable) | 6 (cubic B-spline) | Sets the kind of smoothing PEDIT Smooth surface applies to polygon meshes. |
 | [`SURFU`](SURFU-System-Variable) | 6 | Sets the surface density in the M direction when PEDIT smooths a polygon mesh. |
 | [`SURFV`](SURFV-System-Variable) | 6 | Sets the surface density in the N direction when PEDIT smooths a polygon mesh. |
-| [`TABLELAYER`](TABLELAYER-System-Variable) | — | — |
+| [`TABLELAYER`](TABLELAYER-System-Variable) | "." (use the current layer) | Sets the layer that new tables are placed on. |
 | [`TEXTFILL`](TEXTFILL-System-Variable) | 1 (filled) | Controls whether TrueType text is drawn filled or as outlines. |
 | [`TEXTLAYER`](TEXTLAYER-System-Variable) | "" (empty: the current layer) | Sets the layer that new text and multiline text are placed on. |
 | [`TEXTQLTY`](TEXTQLTY-System-Variable) | 50 | Stores the smoothness of TrueType text outlines; kept for file exchange. |
@@ -309,15 +401,31 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`UCSFOLLOW`](UCSFOLLOW-System-Variable) | 0 (Off) | Sets whether the view turns to the plan view of the UCS when the UCS changes. |
 | [`UCSORTHO`](UCSORTHO-System-Variable) | 1 (On) | Sets whether an orthographic view preset also sets the matching orthographic UCS. |
 | [`UCSVIEW`](UCSVIEW-System-Variable) | 1 (On) | Sets whether a saved named view keeps the current UCS. |
+| [`UNITMODE`](UNITMODE-System-Variable) | 0 | Sets whether feet, inches and fractions are shown in the form they are typed. |
 | [`UOSNAP`](UOSNAP-System-Variable) | 1 (On) | Turns object snaps to the geometry inside PDF, DWF and DGN underlays on or off, all at once. |
 | [`UOSNAP0`](UOSNAP0-System-Variable) | Not applicable | Turns off object snaps to underlay geometry; it sets UOSNAP to 0. |
 | [`UOSNAP1`](UOSNAP1-System-Variable) | Not applicable | Turns on object snaps to underlay geometry; it sets UOSNAP to 1. |
 | [`USERI`](USERI-System-Variable) | 0 | Stores your own whole numbers in five registers, USERI1 to USERI5. |
+| [`USERI1`](USERI1-System-Variable) | 0 | An integer kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERI2`](USERI2-System-Variable) | 0 | An integer kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERI3`](USERI3-System-Variable) | 0 | An integer kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERI4`](USERI4-System-Variable) | 0 | An integer kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERI5`](USERI5-System-Variable) | 0 | An integer kept in the drawing for your own use (scripts, macros, add-ons). |
 | [`USERR`](USERR-System-Variable) | 0 | Stores your own real numbers in five registers, USERR1 to USERR5. |
+| [`USERR1`](USERR1-System-Variable) | 0 | A real number kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERR2`](USERR2-System-Variable) | 0 | A real number kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERR3`](USERR3-System-Variable) | 0 | A real number kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERR4`](USERR4-System-Variable) | 0 | A real number kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERR5`](USERR5-System-Variable) | 0 | A real number kept in the drawing for your own use (scripts, macros, add-ons). |
+| [`USERS1`](USERS1-System-Variable) | "" (empty) | A text kept for your own use (scripts, macros, add-ons) while the drawing is open. |
+| [`USERS2`](USERS2-System-Variable) | "" (empty) | A text kept for your own use (scripts, macros, add-ons) while the drawing is open. |
+| [`USERS3`](USERS3-System-Variable) | "" (empty) | A text kept for your own use (scripts, macros, add-ons) while the drawing is open. |
+| [`USERS4`](USERS4-System-Variable) | "" (empty) | A text kept for your own use (scripts, macros, add-ons) while the drawing is open. |
+| [`USERS5`](USERS5-System-Variable) | "" (empty) | A text kept for your own use (scripts, macros, add-ons) while the drawing is open. |
 | [`USRTIMER`](USRTIMER-System-Variable) | 1 (On) | Turns the user elapsed timer on or off. |
-| [`VIEWPORTLAYER`](VIEWPORTLAYER-System-Variable) | — | — |
+| [`VIEWPORTLAYER`](VIEWPORTLAYER-System-Variable) | "." (use the current layer) | Sets the layer that new layout viewports are placed on. |
 | [`VISRETAIN`](VISRETAIN-System-Variable) | 1 (On) | Sets whether your changes to external reference layers survive a reload. |
-| [`VPCONTROL`](VPCONTROL-System-Variable) | — | — |
+| [`VPCONTROL`](VPCONTROL-System-Variable) | 1 (Shown) | Shows or hides the viewport controls in the drawing's corner. |
 | [`VPHIGHLIGHT`](VPHIGHLIGHT-System-Variable) | 1 (On) | Turns on or off the outline around the Model viewport under the cursor. |
 | [`VPHIGHLIGHTOPACITY`](VPHIGHLIGHTOPACITY-System-Variable) | 50 | Sets how strong the hover outline of Model viewports is, in percent. |
 | [`VSCURRENT`](VSCURRENT-System-Variable) | Wireframe 2D | Sets the visual style of the current view. |
@@ -332,6 +440,9 @@ System variables hold settings for the drawing and for the program. Type a varia
 | [`XDWGFADECTL`](XDWGFADECTL-System-Variable) | 50 | Sets how much external references fade toward the background, in percent. |
 | [`XEDIT`](XEDIT-System-Variable) | 1 (On) | Sets whether other drawings may edit this drawing in place when it is used as an external reference. |
 | [`XFADECTL`](XFADECTL-System-Variable) | 70 | Sets how much objects outside the reference being edited fade, in percent. |
+| [`XNOTIFYTIME`](XNOTIFYTIME-System-Variable) | 5 | Sets how many minutes pass between the checks for attached drawing references changed on disk. |
 | [`XREFLAYER`](XREFLAYER-System-Variable) | . (Current layer) | Sets the layer that new external references go on. |
+| [`XREFNOTIFY`](XREFNOTIFY-System-Variable) | 2 (Report changed references) | Sets whether you are told that an attached drawing reference changed on disk. |
+| [`XREFOVERRIDE`](XREFOVERRIDE-System-Variable) | 0 (Their own properties) | Sets whether the objects of an attached drawing reference draw with the properties of their layer. |
 | [`ZOOMFACTOR`](ZOOMFACTOR-System-Variable) | 60 | Sets how far one step of the mouse wheel zooms. |
 | [`ZOOMWHEEL`](ZOOMWHEEL-System-Variable) | 0 (Normal) | Sets the direction in which the mouse wheel zooms. |

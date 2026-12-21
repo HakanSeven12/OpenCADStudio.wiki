@@ -29,6 +29,7 @@ Rotates objects about an axis through a base point, with the axis set by X, Y, Z
 ## Notes
 - The angle is measured in the plane square to the chosen axis.
 - The last angle you used becomes the default for the next rotation.
+- The default angle uses the drawing's angle format ([`AUNITS`](AUNITS-System-Variable), [`AUPREC`](AUPREC-System-Variable)).
 - A preview of the rotated objects and an angle arc follow the cursor.
 
 ## Related

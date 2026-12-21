@@ -26,6 +26,7 @@ Creates a 3D solid pyramid with 3 to 32 sides, pointed or with a flat top.
 
 ## Notes
 - The values you use are remembered as the next defaults.
+- The default radius and height in angle brackets use the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)). An architectural drawing shows `<1'-6">` where a decimal drawing shows `<18.0000>`.
 
 ## Related
 

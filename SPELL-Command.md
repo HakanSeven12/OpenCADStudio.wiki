@@ -14,7 +14,7 @@ Checks the spelling of text, multiline text, block attributes and dimension text
 1. Start the command. The Check Spelling window opens.
 2. Choose where to check: **Entire drawing**, **Current space/layout** or **Selected objects**. For selected objects, click **Select objects**, pick them and press Enter.
 3. Click **Start**. The check stops at the first word that is not in the dictionary and selects the object that holds it.
-4. Pick a suggestion or type a replacement, then click a button to go on.
+4. Pick a suggestion or type a replacement, then click a button to go on. After a click on a suggestion, the Up and Down arrow keys move through the list, until you type in the field.
 5. When no more words are found, the window shows "Spelling check complete."
 
 ## Options

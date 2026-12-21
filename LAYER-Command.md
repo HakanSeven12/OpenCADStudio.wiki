@@ -6,7 +6,7 @@ Lists the drawing's layers on the command line, or changes layers with a typed s
 
 | | |
 |---|---|
-| **Command** | `-LAYER` |
+| **Command** | `LAYER` · `-LAYER` |
 | **Web app** | Available |
 | **Since** | 0.1.3 |
 

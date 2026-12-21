@@ -25,6 +25,7 @@ Sets the drawing limits rectangle of the current space, and turns limits checkin
 - `LIMITS` itself can always take points outside the old limits.
 - You can also type `LIMITS SET x1 y1 x2 y2`, `LIMITS ON` or `LIMITS OFF`.
 - The change can be undone.
+- The default corners in angle brackets use the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)).
 
 ## Related
 

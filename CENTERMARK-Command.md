@@ -1,6 +1,6 @@
 # CENTERMARK (Command)
 
-<img src="images/icons/line.svg" width="32" alt="">
+<img src="images/icons/centermark.svg" width="32" alt="">
 
 Adds an associative center mark to circles and arcs.
 

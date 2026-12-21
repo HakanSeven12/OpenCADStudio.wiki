@@ -19,7 +19,7 @@ Sets whether meshes converted to solids or surfaces are smooth or faceted, and w
 
 ## Related
 
-`CONVTOSOLID` · [`CONVTOSURFACE`](CONVTOSURFACE-Command)
+[`CONVTOSOLID`](CONVTOSOLID-Command) · [`CONVTOSURFACE`](CONVTOSURFACE-Command)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

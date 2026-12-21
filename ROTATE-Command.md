@@ -26,10 +26,11 @@ Rotates selected objects about a base point by an angle or by a reference angle.
 ## Notes
 - Angles are measured in the current UCS.
 - The last angle you used is offered as the default the next time.
+- The default angle and the reference angle use the drawing's angle format ([`AUNITS`](AUNITS-System-Variable), [`AUPREC`](AUPREC-System-Variable)). The reference angle is counted from [`ANGBASE`](ANGBASE-System-Variable), as you type it.
 
 ## Related
 
-[`MOVE`](MOVE-Command) · [`SCALE`](SCALE-Command) · [`MIRROR`](MIRROR-Command) · [`3DROTATE`](3DROTATE-Command)
+[`MOVE`](MOVE-Command) · [`SCALE`](SCALE-Command) · [`MIRROR`](MIRROR-Command) · [`3DROTATE`](3DROTATE-Command) · [`MOCORO`](MOCORO-Command)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

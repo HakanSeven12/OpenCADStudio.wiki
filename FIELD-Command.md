@@ -6,7 +6,7 @@ Opens the Field dialog and places the chosen field as multiline text that update
 
 | | |
 |---|---|
-| **Command** | `FIELD` |
+| **Command** | `FIELD` · `-FIELD` |
 | **Ribbon** | Insert tab › Data panel |
 | **Web app** | Available |
 | **Since** | 0.9.8 |
@@ -36,10 +36,12 @@ Opens the Field dialog and places the chosen field as multiline text that update
 **All** lists every field.
 
 ## Notes
+- The **Conversion factor** under the additional format takes arithmetic (`=1/25.4`), but not a unit name; the field keeps the number it reads as.
 - For an **Object** field, click **Select object** in the dialog, pick the object in the drawing, then choose the property to show.
 - For a **Formula** field, the **Average**, **Sum**, **Count** and **Cell** buttons let you pick a cell or a range of cells in a table.
 - The text is placed in the current text style.
 - Use [`UPDATEFIELD`](UPDATEFIELD-Command) to refresh field values.
+- The default text height in angle brackets uses the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)).
 
 ## Related
 

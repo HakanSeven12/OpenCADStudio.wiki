@@ -13,7 +13,7 @@ The accepted range is 2 to 32766.
 
 ## Related
 
-[`SURFTAB1`](SURFTAB1-System-Variable) · `REVSURF` · `EDGESURF`
+[`SURFTAB1`](SURFTAB1-System-Variable) · [`REVSURF`](REVSURF-Command) · [`EDGESURF`](EDGESURF-Command)
 
 ---
 [System Variables](System-Variables) · [Command Reference](Command-Reference)

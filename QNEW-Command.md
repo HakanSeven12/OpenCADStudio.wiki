@@ -5,7 +5,6 @@ Opens a new drawing tab from the default template, without asking for a template
 | | |
 |---|---|
 | **Command** | `QNEW` |
-| **Shortcut** | Ctrl+N |
 | **Web app** | Available |
 | **Since** | 2026.39 |
 

@@ -31,6 +31,7 @@ Creates a 3D solid cylinder with a circular or elliptical base.
 ## Notes
 - The base is placed on the current working plane (UCS).
 - The command remembers the last radius and height and offers them as defaults next time.
+- The default radius, diameter and height in angle brackets use the drawing's length format ([`LUNITS`](LUNITS-System-Variable), [`LUPREC`](LUPREC-System-Variable)). An architectural drawing shows `<1'-6">` where a decimal drawing shows `<18.0000>`.
 
 ## Related
 

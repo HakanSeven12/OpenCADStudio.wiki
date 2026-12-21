@@ -19,7 +19,7 @@ Converts meshes, polygon meshes, polyface meshes, 3D solids and regions to surfa
 
 ## Related
 
-`CONVTOSOLID` · [`THICKEN`](THICKEN-Command) · [`SMOOTHMESHCONVERT`](SMOOTHMESHCONVERT-System-Variable)
+[`CONVTOSOLID`](CONVTOSOLID-Command) · [`THICKEN`](THICKEN-Command) · [`SMOOTHMESHCONVERT`](SMOOTHMESHCONVERT-System-Variable)
 
 ---
 [Command Reference](Command-Reference) · [System Variables](System-Variables)

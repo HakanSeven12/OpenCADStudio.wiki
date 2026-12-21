@@ -6,7 +6,7 @@ Opens the plot dialog for the current layout, where you set the printer, paper s
 
 | | |
 |---|---|
-| **Command** | `PAGESETUP` |
+| **Command** | `PAGESETUP` · `-PAGESETUP` |
 | **Ribbon** | View tab › Plot panel; Layout tab › Plot panel |
 | **Web app** | Available |
 | **Since** | 0.1.2 |
